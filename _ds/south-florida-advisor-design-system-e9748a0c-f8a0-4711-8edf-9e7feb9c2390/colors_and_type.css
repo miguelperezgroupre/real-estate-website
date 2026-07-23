@@ -1,0 +1,143 @@
+/* ============================================================================
+   SOUTH FLORIDA ADVISOR — Design Tokens
+   Foundations distilled from the "MP Style Guidelines" (by Miguel Perez).
+   Brand: editorial luxury real estate. Palette — deep coastal teal, warm
+   metallic gold accent, crisp ivory paper. Wordmark: MP monogram inside the
+   Florida outline, with two palm fronds, set above "MIGUEL PEREZ /
+   SOUTH FLORIDA ELEVATED" (see assets/logo-teal.png, logo-gold.png, logo-white.png).
+   Type: Instrument Serif (headlines/display + italic subheads) + Raleway (body, UI).
+   ----------------------------------------------------------------------------
+   Load order:  <link rel="stylesheet" href="colors_and_type.css">
+   Fonts are pulled from Google Fonts (see @import).
+   ========================================================================== */
+
+/* Brand type: Instrument Serif (headlines + italic subheadings, the exact display face)
+   paired with Raleway (body, paragraphs, UI) — the reference editorial pairing. */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
+:root {
+  /* ---- BRAND (Miguel Perez Brand Identity System v5.1) ------------------ */
+  --ink:           #090A0C;   /* "Onyx" — PRIMARY, authority/sophistication/depth */
+  --ink-2:         #16181B;   /* secondary dark / near-black panel             */
+  --onyx:          #090A0C;   /* alias — Onyx                                  */
+  --navy:          #1F6970;   /* "Stormy Teal" — SF identity, water, trust     */
+  --navy-700:      #163F44;   /* darker teal (hover / pressed)                 */
+  --navy-300:      #6FA6AB;   /* tints for hover / muted teal                  */
+  --stormy-teal:   #1F6970;   /* alias — Stormy Teal                           */
+  --teal:          #1F6970;   /* SECONDARY — same family, working teal        */
+  --gold:          #D3AF37;   /* "Metallic Gold" — premium emphasis only       */
+  --gold-grad-start: #F3DD8C; /* shiny metallic gold gradient — highlight stop */
+  --gold-grad-mid:   #D3AF37; /* shiny metallic gold gradient — mid stop       */
+  --gold-grad-end:   #96772A; /* shiny metallic gold gradient — shadow stop    */
+  --gold-gradient: linear-gradient(135deg, var(--gold-grad-start), var(--gold-grad-mid) 55%, var(--gold-grad-end)); /* @kind other */
+  --gold-soft:     #E4CB7C;
+  --bronze:        #96772A;   /* alias — bronze accent (legacy)               */
+  --warm-stone:    #C9C2B7;   /* architecture, warmth, balance                 */
+  --sage:          #849E97;   /* muted sage-green — soft success / botanical */
+  --parchment:     #F5F4EF;   /* "Ivory" — editorial paper, clean space        */
+
+  /* ---- NEUTRALS (sun-bleached greys) ---------------------------------- */
+  --white:         #FFFFFF;
+  --paper:         #F5F4EF;   /* "Ivory" — default page background            */
+  --cloud:         #EFEEE8;   /* card / preview tile background              */
+  --mist:          #E9E7E0;   /* warm-stone-tinted info panel                 */
+  --line:          #DEDAD0;   /* hairline dividers                           */
+  --line-strong:   #C9C2B7;   /* "Warm Stone" — stronger dividers             */
+  --border:        #B9B2A5;   /* input / control borders                     */
+
+  --fg:            #222222;   /* primary text                                */
+  --fg-2:          #333333;
+  --fg-3:          #4F4F4F;   /* body copy on light                          */
+  --fg-muted:      #737373;   /* secondary text                             */
+  --fg-soft:       #828282;   /* placeholder / tertiary                      */
+  --fg-label:      #9FAABA;   /* blue-grey field & section labels            */
+
+  /* ---- STATE ---------------------------------------------------------- */
+  --success:       #27AE60;   /* functional positive (toggles, confirms)     */
+  --success-soft:  #849E97;
+  --info:          #2F80ED;   /* link / informational blue                   */
+  --error:         #EB5757;
+  --error-bg:      #FFF1E7;
+  --warning:       #F2994A;
+  --info-deep:     #1F6970;
+
+  /* ---- TYPE FAMILIES -------------------------------------------------- */
+  --font-display:  'Instrument Serif', 'Times New Roman', Georgia, serif; /* hero / headlines — the brand voice */
+  --font-serif:    'Instrument Serif', 'Times New Roman', Georgia, serif; /* editorial pull-quotes, italic subheads */
+  --font-sans:     'Raleway', system-ui, -apple-system, sans-serif; /* UI + body — the working font                */
+  --font-alt:      'Raleway', system-ui, sans-serif; /* secondary display / nav / labels                       */
+  --font-mono:     'Raleway', system-ui, sans-serif; /* numerals / labels                                      */
+
+  /* ---- TYPE SCALE (px / line-height), implemented in Inter ------------ */
+  --h1:    56px; --h1-lh:    62px;   /* Bold     */
+  --h2:    48px; --h2-lh:    53px;   /* Bold     */
+  --h3:    40px; --h3-lh:    44px;   /* Bold     */
+  --h4:    32px; --h4-lh:    35px;   /* Bold     */
+  --h5:    24px; --h5-lh:    26px;   /* Bold     */
+  --h6:    20px; --h6-lh:    22px;   /* SemiBold */
+  --text-lg:     20px; --text-lg-lh: 28px;
+  --text-md:     18px; --text-md-lh: 25px;
+  --text:        16px; --text-lh:    22px;   /* body default */
+  --text-sm:     14px; --text-sm-lh: 20px;
+
+  /* ---- SPACING (the guideline "Levels": 8-pt rhythm) ------------------ */
+  --sp-1:   8px;
+  --sp-2:  16px;
+  --sp-3:  24px;
+  --sp-4:  32px;
+  --sp-5:  40px;
+  --sp-6:  56px;
+  --sp-7:  72px;
+  --sp-8:  80px;
+  --sp-9:  96px;
+  --sp-10:120px;
+
+  /* ---- RADII (Layout System: 4px maximum corner radius) --------------- */
+  --r-input:  4px;    /* fields, dropdowns, small chips */
+  --r-btn:    4px;    /* buttons                        */
+  --r-card:   4px;    /* cards                          */
+  --r-lg:     4px;    /* swatch / large surfaces        */
+  --r-pill:  100px;   /* toggles, status pills (shape, not corner-rounding) */
+
+  /* ---- ELEVATION ------------------------------------------------------ */
+  --shadow-sm:   0 1px 3px rgba(31,105,112,0.10);
+  --shadow-card: 0 8px 24px rgba(31,105,112,0.16);
+  --shadow-lift: 0 16px 40px rgba(31,105,112,0.20);
+  --shadow-swatch: 0 4px 24px rgba(0,0,0,0.24);
+  --shadow-navy:  0 4px 24px rgba(31,105,112,0.40);  /* colored swatch glow */
+
+  /* ---- MOTION --------------------------------------------------------- */
+  --ease:        cubic-bezier(.4,0,.2,1);    /* @kind other */
+  --ease-out:    cubic-bezier(.16,1,.3,1);   /* @kind other */
+  --dur:         .22s;                       /* @kind other */
+}
+
+/* ============================================================================
+   SEMANTIC ELEMENT DEFAULTS — opt-in via class on a wrapper, or as a base.
+   ========================================================================== */
+
+.sfa, .sfa-type { color: var(--fg); font-family: var(--font-sans); }
+
+/* Headlines h1–h4: Instrument Serif, set at its native 400 (this face has no bold). */
+.sfa h1, .h1 { font-family: var(--font-display); font-weight: 400; font-size: var(--h1); line-height: var(--h1-lh); color: var(--navy); margin: 0; }
+.sfa h2, .h2 { font-family: var(--font-display); font-weight: 400; font-size: var(--h2); line-height: var(--h2-lh); color: var(--navy); margin: 0; }
+.sfa h3, .h3 { font-family: var(--font-display); font-weight: 400; font-size: var(--h3); line-height: var(--h3-lh); color: var(--fg-2); margin: 0; }
+.sfa h4, .h4 { font-family: var(--font-display); font-weight: 400; font-size: var(--h4); line-height: var(--h4-lh); color: var(--fg-2); margin: 0; }
+/* Subheadings h5–h6: Instrument Sans, the paired working sans. */
+.sfa h5, .h5 { font-family: var(--font-sans); font-weight: 600; font-size: var(--h5); line-height: var(--h5-lh); color: var(--fg-2); margin: 0; letter-spacing: -0.01em; }
+.sfa h6, .h6 { font-family: var(--font-sans); font-weight: 600; font-size: var(--h6); line-height: var(--h6-lh); color: var(--fg-2); margin: 0; letter-spacing: -0.01em; }
+
+/* Display — the brand voice. Instrument Serif set large; the italic is the signature accent. */
+.display      { font-family: var(--font-display); font-weight: 400; color: var(--navy); letter-spacing: 0; line-height: 1.02; }
+.display-italic { font-family: var(--font-display); font-weight: 400; font-style: italic; color: var(--navy); letter-spacing: 0; line-height: 1.02; }
+.display-cap  { font-family: var(--font-alt); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--navy); line-height: 1.1; }
+.serif-quote  { font-family: var(--font-serif); font-weight: 400; font-style: italic; color: var(--navy); line-height: 1.25; }
+
+.text-lg { font-size: var(--text-lg); line-height: var(--text-lg-lh); }
+.text-md { font-size: var(--text-md); line-height: var(--text-md-lh); }
+.text    { font-size: var(--text);    line-height: var(--text-lh); color: var(--fg-3); }
+.text-sm { font-size: var(--text-sm); line-height: var(--text-sm-lh); }
+
+/* Eyebrow / overline — recurring brand label, gold or label-grey, tracked caps. */
+.eyebrow { font-family: var(--font-sans); font-weight: 600; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+.label   { font-family: var(--font-sans); font-weight: 500; font-size: var(--text); color: var(--fg-label); }

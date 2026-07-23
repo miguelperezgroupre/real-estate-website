@@ -1,0 +1,252 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "Advisor.jsx",
+              "Hero.jsx",
+              "May Social/**",
+              "Reach.jsx",
+              "components/Icon/**",
+              "design-canvas.jsx",
+              "export/src/**",
+              "preview/**",
+              "tweaks-panel.jsx",
+              "ui_kits/website/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Instrument Serif|Raleway))/i]",
+        "message": "Font not provided by the design system. Available: Instrument Serif, Raleway."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Icon'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|size|stroke|style|key|ref|className|style|children)$/]",
+        "message": "<Icon> doesn't accept that prop. Declared props: name, size, stroke, style."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Icon": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--border",
+      "--bronze",
+      "--cloud",
+      "--dur",
+      "--ease",
+      "--ease-out",
+      "--error",
+      "--error-bg",
+      "--fg",
+      "--fg-2",
+      "--fg-3",
+      "--fg-label",
+      "--fg-muted",
+      "--fg-soft",
+      "--font-alt",
+      "--font-display",
+      "--font-mono",
+      "--font-sans",
+      "--font-serif",
+      "--gold",
+      "--gold-grad-end",
+      "--gold-grad-mid",
+      "--gold-grad-start",
+      "--gold-gradient",
+      "--gold-soft",
+      "--h1",
+      "--h1-lh",
+      "--h2",
+      "--h2-lh",
+      "--h3",
+      "--h3-lh",
+      "--h4",
+      "--h4-lh",
+      "--h5",
+      "--h5-lh",
+      "--h6",
+      "--h6-lh",
+      "--info",
+      "--info-deep",
+      "--ink",
+      "--ink-2",
+      "--line",
+      "--line-strong",
+      "--mist",
+      "--navy",
+      "--navy-300",
+      "--navy-700",
+      "--onyx",
+      "--paper",
+      "--parchment",
+      "--r-btn",
+      "--r-card",
+      "--r-input",
+      "--r-lg",
+      "--r-pill",
+      "--sage",
+      "--shadow-card",
+      "--shadow-lift",
+      "--shadow-navy",
+      "--shadow-sm",
+      "--shadow-swatch",
+      "--sp-1",
+      "--sp-10",
+      "--sp-2",
+      "--sp-3",
+      "--sp-4",
+      "--sp-5",
+      "--sp-6",
+      "--sp-7",
+      "--sp-8",
+      "--sp-9",
+      "--stormy-teal",
+      "--success",
+      "--success-soft",
+      "--teal",
+      "--text",
+      "--text-lg",
+      "--text-lg-lh",
+      "--text-lh",
+      "--text-md",
+      "--text-md-lh",
+      "--text-sm",
+      "--text-sm-lh",
+      "--warm-stone",
+      "--warning",
+      "--white"
+    ],
+    "tokenKinds": {
+      "--ink": "color",
+      "--ink-2": "color",
+      "--onyx": "color",
+      "--navy": "color",
+      "--navy-700": "color",
+      "--navy-300": "color",
+      "--stormy-teal": "color",
+      "--teal": "color",
+      "--gold": "color",
+      "--gold-grad-start": "color",
+      "--gold-grad-mid": "color",
+      "--gold-grad-end": "color",
+      "--gold-gradient": "other",
+      "--gold-soft": "color",
+      "--bronze": "color",
+      "--warm-stone": "color",
+      "--sage": "color",
+      "--parchment": "color",
+      "--white": "color",
+      "--paper": "color",
+      "--cloud": "color",
+      "--mist": "color",
+      "--line": "color",
+      "--line-strong": "color",
+      "--border": "color",
+      "--fg": "color",
+      "--fg-2": "color",
+      "--fg-3": "color",
+      "--fg-muted": "color",
+      "--fg-soft": "color",
+      "--fg-label": "color",
+      "--success": "color",
+      "--success-soft": "color",
+      "--info": "color",
+      "--error": "color",
+      "--error-bg": "color",
+      "--warning": "color",
+      "--info-deep": "color",
+      "--font-display": "font",
+      "--font-serif": "font",
+      "--font-sans": "font",
+      "--font-alt": "font",
+      "--font-mono": "font",
+      "--h1": "spacing",
+      "--h1-lh": "spacing",
+      "--h2": "spacing",
+      "--h2-lh": "spacing",
+      "--h3": "spacing",
+      "--h3-lh": "spacing",
+      "--h4": "spacing",
+      "--h4-lh": "spacing",
+      "--h5": "spacing",
+      "--h5-lh": "spacing",
+      "--h6": "spacing",
+      "--h6-lh": "spacing",
+      "--text-lg": "font",
+      "--text-lg-lh": "font",
+      "--text-md": "font",
+      "--text-md-lh": "font",
+      "--text": "font",
+      "--text-lh": "font",
+      "--text-sm": "font",
+      "--text-sm-lh": "font",
+      "--sp-1": "spacing",
+      "--sp-2": "spacing",
+      "--sp-3": "spacing",
+      "--sp-4": "spacing",
+      "--sp-5": "spacing",
+      "--sp-6": "spacing",
+      "--sp-7": "spacing",
+      "--sp-8": "spacing",
+      "--sp-9": "spacing",
+      "--sp-10": "spacing",
+      "--r-input": "spacing",
+      "--r-btn": "spacing",
+      "--r-card": "spacing",
+      "--r-lg": "spacing",
+      "--r-pill": "spacing",
+      "--shadow-sm": "shadow",
+      "--shadow-card": "shadow",
+      "--shadow-lift": "shadow",
+      "--shadow-swatch": "shadow",
+      "--shadow-navy": "shadow",
+      "--ease": "other",
+      "--ease-out": "other",
+      "--dur": "other"
+    },
+    "fontFamilies": [
+      "Instrument Serif",
+      "Raleway"
+    ]
+  }
+}
