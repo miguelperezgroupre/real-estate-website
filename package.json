@@ -1,0 +1,23 @@
+{
+  "name": "miguel-perez-real-estate",
+  "version": "1.0.0",
+  "description": "South Florida Luxury Real Estate Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8000 -o index.html",
+    "build": "echo 'Static site - no build required'",
+    "deploy": "echo 'Deploy to your hosting provider'"
+  },
+  "keywords": [
+    "real-estate",
+    "luxury",
+    "miami",
+    "florida",
+    "properties"
+  ],
+  "author": "Miguel Perez",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

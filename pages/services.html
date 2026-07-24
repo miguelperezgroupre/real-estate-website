@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Services - Miguel Perez Real Estate">
+  <title>Services - Miguel Perez Real Estate</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    .service-detail {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      margin: 100px 0;
+      padding: 60px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .service-detail:last-child {
+      border-bottom: none;
+    }
+
+    .service-detail h2 {
+      font-size: 48px;
+      margin-bottom: 24px;
+      color: var(--onyx);
+    }
+
+    .service-detail p {
+      font-size: 18px;
+      line-height: 1.8;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .service-list {
+      list-style: none;
+      padding: 0;
+      margin: 30px 0;
+    }
+
+    .service-list li {
+      padding: 12px 0;
+      padding-left: 30px;
+      position: relative;
+      font-size: 16px;
+      color: #666;
+    }
+
+    .service-list li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .service-image {
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--parchment);
+    }
+
+    .service-image img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a href="../index.html"><img src="../assets/logo-white.png" alt="Miguel Perez" class="logo"></a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="listings.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="btn">Request a viewing</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="section-dark" style="padding: 100px 48px; text-align: center;">
+    <div class="container">
+      <h1 style="color: white; font-size: 64px; margin-bottom: 24px;">How Can I Help You?</h1>
+      <p style="color: rgba(255, 255, 255, 0.8); font-size: 20px; max-width: 600px; margin: 0 auto;">Expert guidance for buyers, sellers, and investors across South Florida</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section-light">
+    <div class="container">
+      <!-- BUYERS SERVICE -->
+      <div class="service-detail">
+        <div>
+          <h2>For Buyers</h2>
+          <p>Whether you're a first-time buyer or an experienced investor, finding the perfect property requires market expertise and personal attention. I provide comprehensive buyer representation including:</p>
+          <ul class="service-list">
+            <li>Personalized property search and previews</li>
+            <li>Market analysis and pricing guidance</li>
+            <li>Negotiation and closing coordination</li>
+            <li>Lender introductions and pre-approval support</li>
+            <li>Home inspection coordination</li>
+            <li>Investment property analysis</li>
+          </ul>
+          <button class="btn">Start Your Search</button>
+        </div>
+        <div class="service-image">
+          <img src="../assets/skyline-miami.jpg" alt="Buyer Services">
+        </div>
+      </div>
+
+      <!-- SELLERS SERVICE -->
+      <div class="service-detail">
+        <div class="service-image">
+          <img src="../assets/sunny-isles-beach-skyline-mrnh4lrk-xpe4.png" alt="Seller Services">
+        </div>
+        <div>
+          <h2>For Sellers</h2>
+          <p>Selling your home is one of the most important financial decisions. I use proven marketing strategies and professional presentation to maximize your return:</p>
+          <ul class="service-list">
+            <li>Comprehensive market analysis and pricing</li>
+            <li>Professional photography and videography</li>
+            <li>National syndication and digital marketing</li>
+            <li>Qualified buyer network access</li>
+            <li>Negotiation expertise</li>
+            <li>Streamlined closing coordination</li>
+          </ul>
+          <button class="btn">List Your Property</button>
+        </div>
+      </div>
+
+      <!-- INVESTORS SERVICE -->
+      <div class="service-detail">
+        <div>
+          <h2>For Investors</h2>
+          <p>Building a real estate portfolio requires strategic thinking and market knowledge. I help investors identify opportunities and manage successful transactions:</p>
+          <ul class="service-list">
+            <li>Investment property identification</li>
+            <li>Cash flow and ROI analysis</li>
+            <li>Portfolio diversification strategy</li>
+            <li>Rental property management connections</li>
+            <li>Off-market deal access</li>
+            <li>Tax-efficient transaction planning</li>
+          </ul>
+          <button class="btn">Explore Investments</button>
+        </div>
+        <div class="service-image">
+          <img src="../assets/miami-mrxsi2va-5vzh.png" alt="Investment Services">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%); color: white; padding: 100px 48px; text-align: center;">
+    <div class="container">
+      <h2 style="font-size: 48px; margin-bottom: 24px;">Ready to Get Started?</h2>
+      <p style="font-size: 18px; max-width: 600px; margin: 0 auto 40px; opacity: 0.9;">Schedule a free consultation to discuss your real estate goals.</p>
+      <button class="btn">Schedule Consultation</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="../assets/logo-white.png" alt="Miguel Perez" class="footer-logo">
+        <p class="footer-desc">South Florida's boutique luxury real estate advisory.</p>
+        <div class="social-links">
+          <a href="#" title="Instagram"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+          <a href="#" title="Facebook"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="#" title="LinkedIn"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <a href="services.html">Buy</a>
+        <a href="services.html">Sell</a>
+        <a href="services.html">Invest</a>
+        <a href="#">Home Valuation</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="listings.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="#">Neighborhoods</a>
+        <a href="#">Blog</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Legal</h3>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Fair Housing</a>
+        <a href="#">Resources</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        © 2026 Miguel Perez, REALTOR® | Licensed Real Estate Salesperson. All rights reserved.
+      </div>
+      <div class="badges">
+        <span class="badge">REALTOR®</span>
+        <span class="badge">ABR</span>
+        <span class="badge">SRS</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

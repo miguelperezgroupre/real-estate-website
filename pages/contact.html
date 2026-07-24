@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact - Miguel Perez Real Estate">
+  <title>Contact - Miguel Perez Real Estate</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    .contact-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .contact-info {
+      background: var(--ink);
+      padding: 60px;
+      border-radius: 4px;
+      color: white;
+    }
+
+    .contact-info h2 {
+      color: var(--gold);
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .info-group {
+      margin-bottom: 40px;
+    }
+
+    .info-label {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .info-value {
+      font-size: 18px;
+      color: white;
+      line-height: 1.6;
+    }
+
+    .info-value a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .info-value a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--onyx);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      padding: 14px 16px;
+      border: 1px solid #ddd;
+      border-radius: 2px;
+      font-family: var(--primary-font);
+      font-size: 16px;
+      transition: border-color 0.3s ease;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(211, 175, 55, 0.1);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .checkbox-group {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin: 10px 0;
+    }
+
+    .checkbox-group label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+      text-transform: none;
+      font-weight: 400;
+    }
+
+    .checkbox-group input {
+      width: auto;
+      margin: 0;
+    }
+
+    .form-submit {
+      margin-top: 20px;
+    }
+
+    .form-submit .btn {
+      width: 100%;
+      padding: 16px;
+      font-size: 16px;
+    }
+
+    .success-message {
+      background: #d4edda;
+      color: #155724;
+      padding: 16px;
+      border-radius: 2px;
+      margin-bottom: 20px;
+      display: none;
+    }
+
+    .success-message.show {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a href="../index.html"><img src="../assets/logo-white.png" alt="Miguel Perez" class="logo"></a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="listings.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button class="btn">Request a viewing</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section style="background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%); color: white; padding: 80px 48px; text-align: center;">
+    <div class="container">
+      <h1 style="font-size: 64px; margin-bottom: 24px;">Get in Touch</h1>
+      <p style="font-size: 18px; max-width: 600px; margin: 0 auto; opacity: 0.9;">Have questions? Ready to start your real estate journey? Let's talk.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section-light">
+    <div class="container">
+      <div class="contact-section">
+        <!-- CONTACT INFO -->
+        <div class="contact-info">
+          <h2>Contact Information</h2>
+
+          <div class="info-group">
+            <div class="info-label">Phone</div>
+            <div class="info-value">
+              <a href="tel:7864601023">786-460-1023</a>
+            </div>
+          </div>
+
+          <div class="info-group">
+            <div class="info-label">Email</div>
+            <div class="info-value">
+              <a href="mailto:miguel@example.com">miguel@example.com</a>
+            </div>
+          </div>
+
+          <div class="info-group">
+            <div class="info-label">Office</div>
+            <div class="info-value">
+              Miami & Fort Lauderdale, FL<br>
+              South Florida
+            </div>
+          </div>
+
+          <div class="info-group">
+            <div class="info-label">Hours</div>
+            <div class="info-value">
+              Monday - Friday: 9am - 6pm<br>
+              Saturday: 10am - 4pm<br>
+              Sunday: By Appointment
+            </div>
+          </div>
+
+          <div class="info-group">
+            <div class="info-label">License</div>
+            <div class="info-value">
+              Florida Real Estate Salesperson<br>
+              License #AB1234567
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div>
+          <form class="contact-form" name="contact-form">
+            <div class="success-message" id="successMessage">
+              ✓ Thank you! Your message has been sent successfully. I'll get back to you soon.
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">First Name</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="lastname">Last Name</label>
+                <input type="text" id="lastname" name="lastname" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">How Can I Help?</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a topic</option>
+                <option value="buying">I'm looking to buy</option>
+                <option value="selling">I want to sell</option>
+                <option value="investment">Investment opportunity</option>
+                <option value="valuation">Home valuation</option>
+                <option value="other">Other inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>What interests you? (Select all that apply)</label>
+              <div class="checkbox-group">
+                <label>
+                  <input type="checkbox" name="interests" value="luxury">
+                  Luxury Homes
+                </label>
+                <label>
+                  <input type="checkbox" name="interests" value="waterfront">
+                  Waterfront
+                </label>
+                <label>
+                  <input type="checkbox" name="interests" value="investment">
+                  Investment
+                </label>
+                <label>
+                  <input type="checkbox" name="interests" value="newconstruction">
+                  New Construction
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about your real estate needs..." required></textarea>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="../assets/logo-white.png" alt="Miguel Perez" class="footer-logo">
+        <p class="footer-desc">South Florida's boutique luxury real estate advisory.</p>
+        <div class="social-links">
+          <a href="#" title="Instagram"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+          <a href="#" title="Facebook"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="#" title="LinkedIn"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <a href="services.html">Buy</a>
+        <a href="services.html">Sell</a>
+        <a href="services.html">Invest</a>
+        <a href="#">Home Valuation</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="listings.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="#">Neighborhoods</a>
+        <a href="#">Blog</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Legal</h3>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Fair Housing</a>
+        <a href="#">Resources</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        © 2026 Miguel Perez, REALTOR® | Licensed Real Estate Salesperson. All rights reserved.
+      </div>
+      <div class="badges">
+        <span class="badge">REALTOR®</span>
+        <span class="badge">ABR</span>
+        <span class="badge">SRS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const successMsg = document.getElementById('successMessage');
+      successMsg.classList.add('show');
+      this.reset();
+      setTimeout(() => {
+        successMsg.classList.remove('show');
+      }, 5000);
+    });
+  </script>
+</body>
+</html>
