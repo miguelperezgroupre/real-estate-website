@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Miguel Perez - South Florida Luxury Real Estate. Exceptional homes, exceptional results.">
+  <meta name="theme-color" content="#090A0C">
+  <title>Miguel Perez - South Florida Luxury Real Estate</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --gold: #D3AF37;
+      --gold-soft: #E8C854;
+      --teal: #1F6970;
+      --navy: #1A2A3A;
+      --navy-700: #0F1A26;
+      --onyx: #090A0C;
+      --paper: #F5F2ED;
+      --parchment: #EDEAE3;
+      --ink: #0B0C0E;
+      --white: #FFFFFF;
+    }
+
+    body {
+      margin: 0;
+      background: var(--onyx);
+      font-family: 'Raleway', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      color: #333;
+    }
+
+    a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--gold-soft);
+    }
+
+    h1, h2, h3 {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 48px;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--ink);
+      border-bottom: 1px solid rgba(211, 175, 55, 0.14);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      padding: 18px 56px;
+    }
+
+    .logo {
+      height: 60px;
+      width: auto;
+      display: block;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    nav a {
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 17px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    nav a.active {
+      color: var(--gold);
+      border-bottom: 1.5px solid var(--gold);
+      padding-bottom: 4px;
+      position: relative;
+    }
+
+    .btn {
+      background: var(--teal);
+      color: #fff;
+      border: none;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px 26px;
+      border-radius: 2px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: var(--navy-700);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid var(--gold);
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 20px 42px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(211, 175, 55, 0.1);
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      min-height: 1040px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(90deg, rgba(0,0,0,0.96) 0%, rgba(0,0,0,0.8) 35%, rgba(0,0,0,0.5) 70%, rgba(0,0,0,0.3) 100%),
+                  url('./assets/skyline-miami.jpg') center/cover;
+      background-attachment: fixed;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 48px;
+      color: #fff;
+    }
+
+    .eyebrow {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 44px;
+      height: 2px;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    .hero h1 {
+      color: #fff;
+      font-size: 124px;
+      line-height: 0.96;
+      margin-bottom: 44px;
+      max-width: 1100px;
+    }
+
+    .hero h1 .highlight {
+      color: var(--gold);
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+      background: rgba(9, 10, 12, 0.66);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      width: 100%;
+      max-width: 1000px;
+      border-radius: 2px;
+    }
+
+    .search-bar input,
+    .search-bar select {
+      border: 0;
+      outline: none;
+      background: transparent;
+      color: #fff;
+      font-family: 'Raleway', sans-serif;
+      font-size: 17px;
+      padding: 26px 22px;
+      cursor: pointer;
+    }
+
+    .search-bar input::placeholder {
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .search-bar input {
+      flex: 1.3;
+      font-size: 18px;
+    }
+
+    .search-bar select {
+      flex: 1;
+      border-left: 1px solid rgba(255, 255, 255, 0.14);
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .search-bar option {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .search-btn {
+      background: var(--teal);
+      color: #fff;
+      text-decoration: none;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0 40px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: none;
+      flex: 0 0 auto;
+    }
+
+    .search-btn:hover {
+      background: var(--navy-700);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 96px 48px;
+    }
+
+    .section-dark {
+      background: var(--onyx);
+      color: #fff;
+    }
+
+    .section-light {
+      background: var(--paper);
+      color: var(--onyx);
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 17px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-bottom: 26px;
+    }
+
+    .section-title::before {
+      content: '';
+      width: 44px;
+      height: 2px;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    /* MEET MIGUEL */
+    .meet-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .meet-image {
+      position: relative;
+      width: 82%;
+      margin: 0 auto;
+      aspect-ratio: 4/4.6;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .meet-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 12%;
+    }
+
+    .meet-info {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(9, 10, 12, 0.82);
+      padding: 26px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 1px solid rgba(211, 175, 55, 0.3);
+    }
+
+    .agent-name {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      color: #fff;
+    }
+
+    .agent-title {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 6px;
+    }
+
+    .stars {
+      display: flex;
+      gap: 5px;
+      color: var(--gold);
+      flex: none;
+    }
+
+    .star-icon {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+    }
+
+    .meet-content h2 {
+      font-size: 82px;
+      line-height: 1;
+      color: var(--onyx);
+      margin-bottom: 30px;
+    }
+
+    .meet-content p {
+      font-size: 26px;
+      line-height: 1.65;
+      color: var(--onyx);
+      max-width: 760px;
+      margin-bottom: 40px;
+    }
+
+    .contact-box {
+      border-radius: 3px;
+      padding: 26px 32px;
+      max-width: 760px;
+      margin-bottom: 34px;
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .contact-label {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .contact-items {
+      display: flex;
+      gap: 56px;
+      flex-wrap: wrap;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .contact-icon {
+      width: 20px;
+      height: 20px;
+      stroke: var(--gold);
+      flex: none;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* BY THE NUMBERS */
+    .numbers-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .stats-grid {
+      background: var(--onyx);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid rgba(211, 175, 55, 0.28);
+    }
+
+    .stat-box {
+      padding: 44px 46px;
+      border-right: 1px solid rgba(211, 175, 55, 0.22);
+      border-bottom: 1px solid rgba(211, 175, 55, 0.22);
+      color: #fff;
+    }
+
+    .stat-box:nth-child(2n) {
+      border-right: none;
+    }
+
+    .stat-box:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+
+    .stat-number {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 700;
+      font-size: 44px;
+      line-height: 1;
+      color: var(--gold);
+    }
+
+    .stat-label {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #fff;
+      margin-top: 18px;
+    }
+
+    .stat-sub {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.42);
+      margin-top: 8px;
+    }
+
+    .tag {
+      background: var(--teal);
+      border: 1px solid var(--teal);
+      color: #fff;
+      font-size: 15px;
+      padding: 11px 20px;
+      display: inline-block;
+      margin-right: 14px;
+      margin-bottom: 14px;
+    }
+
+    /* LISTINGS */
+    .listings-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 56px;
+    }
+
+    .listings-header h2 {
+      font-size: 64px;
+      line-height: 1;
+      margin-bottom: 18px;
+      color: var(--onyx);
+    }
+
+    .listings-header p {
+      font-size: 19px;
+      color: var(--onyx);
+      margin: 0;
+    }
+
+    .listings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+    }
+
+    .listing-card {
+      background: #fff;
+      border-radius: 2px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    .listing-image {
+      position: relative;
+      aspect-ratio: 16/11;
+      border-bottom: 3px solid var(--gold);
+      overflow: hidden;
+      background: var(--parchment);
+    }
+
+    .listing-image img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .listing-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: var(--gold);
+      color: var(--onyx);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      padding: 6px 12px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .listing-type {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(9, 10, 12, 0.78);
+      color: #fff;
+      font-size: 13px;
+      padding: 6px 12px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .listing-content {
+      padding: 26px 28px 30px;
+    }
+
+    .listing-price {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-size: 34px;
+      color: var(--onyx);
+      line-height: 1;
+    }
+
+    .listing-address {
+      font-family: 'Instrument Serif', serif;
+      font-variant: small-caps;
+      letter-spacing: 0.02em;
+      font-size: 20px;
+      color: #666;
+      margin-top: 16px;
+    }
+
+    .listing-city {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: #999;
+      font-size: 15px;
+      margin-top: 12px;
+    }
+
+    .location-icon {
+      width: 17px;
+      height: 17px;
+      stroke: var(--gold);
+    }
+
+    .listing-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      row-gap: 12px;
+      color: #999;
+      font-size: 15px;
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid #ddd;
+    }
+
+    .detail-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .detail-icon {
+      width: 19px;
+      height: 19px;
+      stroke: var(--gold);
+    }
+
+    .listing-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--onyx);
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-top: 26px;
+    }
+
+    /* SERVICES */
+    .services-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+
+    .services-header h2 {
+      font-size: 64px;
+      line-height: 1;
+      margin-bottom: 16px;
+      color: var(--white);
+    }
+
+    .services-header p {
+      font-size: 19px;
+      color: var(--white);
+      margin: 0;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+    }
+
+    .service-card {
+      background: #fff;
+      border-radius: 4px;
+      padding: 56px 44px;
+      text-align: center;
+      box-shadow: 0 14px 40px rgba(9, 10, 12, 0.06);
+    }
+
+    .service-icon {
+      color: var(--gold);
+      display: flex;
+      justify-content: center;
+      margin-bottom: 30px;
+      font-size: 46px;
+    }
+
+    .service-card h3 {
+      color: var(--onyx);
+      font-size: 32px;
+      margin-bottom: 18px;
+    }
+
+    .service-card p {
+      font-size: 17px;
+      line-height: 1.6;
+      color: #666;
+      margin-bottom: 28px;
+    }
+
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold);
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* CTA SECTION */
+    .cta-section {
+      position: relative;
+      overflow: hidden;
+      min-height: 500px;
+      background: linear-gradient(rgba(9, 10, 12, 0.55), rgba(9, 10, 12, 0.78)),
+                  url('./assets/aerial-coast.jpg') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cta-content {
+      position: relative;
+      z-index: 10;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 120px 48px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .cta-content h2 {
+      font-size: 76px;
+      line-height: 1.02;
+      margin-bottom: 24px;
+    }
+
+    .cta-content p {
+      font-size: 21px;
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 44px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 18px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--onyx);
+      padding: 80px 48px 44px;
+      border-top: 1px solid rgba(211, 175, 55, 0.14);
+      color: rgba(255, 255, 255, 0.62);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      gap: 48px;
+      max-width: 1440px;
+      margin: 0 auto;
+      margin-bottom: 52px;
+    }
+
+    .footer-col h3 {
+      color: var(--gold);
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-size: 20px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      font-weight: 400;
+    }
+
+    .footer-col a {
+      display: block;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 16px;
+      margin-bottom: 18px;
+      transition: color 0.3s;
+    }
+
+    .footer-col a:hover {
+      color: #fff;
+    }
+
+    .footer-logo {
+      height: 90px;
+      width: auto;
+      display: block;
+      margin-bottom: 24px;
+    }
+
+    .footer-desc {
+      font-size: 20px;
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.62);
+      max-width: 460px;
+      margin-bottom: 30px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 18px;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .social-links a {
+      color: inherit;
+      transition: color 0.3s;
+    }
+
+    .social-links a:hover {
+      color: var(--gold);
+    }
+
+    .social-icon {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      stroke-width: 1.75;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      row-gap: 24px;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+
+    .footer-legal {
+      font-size: 17px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .footer-legal .credit {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.4);
+      margin-top: 8px;
+    }
+
+    .footer-credit {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .badges {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .badge {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      padding: 8px 12px;
+    }
+
+    .footer-admin {
+      color: rgba(255, 255, 255, 0.4);
+      font-size: 14px;
+      margin-left: 8px;
+    }
+
+    .footer-admin:hover {
+      color: var(--gold);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .meet-grid,
+      .numbers-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .listings-grid,
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      nav {
+        gap: 20px;
+      }
+
+      .hero h1 {
+        font-size: 64px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 18px 24px;
+        flex-wrap: wrap;
+      }
+
+      nav {
+        flex-direction: column;
+        order: 3;
+        width: 100%;
+      }
+
+      nav a {
+        font-size: 14px;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .hero {
+        min-height: 600px;
+      }
+
+      .search-bar {
+        flex-direction: column;
+      }
+
+      .listings-grid,
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <img src="assets/logo-white.png" alt="Miguel Perez — South Florida Elevated" class="logo">
+      <nav>
+        <a href="#" class="active">Home</a>
+        <a href="#listings">Properties</a>
+        <a href="#services">Buyers</a>
+        <a href="#services">Sellers</a>
+        <a href="#services">Services</a>
+        <a href="#reach">Neighborhoods</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="btn">Request a viewing</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="section-title">South Florida Luxury Real Estate</div>
+      <h1>Extraordinary<br><span class="highlight">Homes.</span><br>Exceptional Results.</h1>
+
+      <div class="search-bar">
+        <input type="text" placeholder="City, neighborhood, ZIP, or address">
+        <select>
+          <option>Any Type</option>
+          <option>Single Family Residence</option>
+          <option>Condominium</option>
+          <option>Townhouse</option>
+        </select>
+        <select>
+          <option>Any Price</option>
+          <option>Under $500K</option>
+          <option>$500K – $1M</option>
+          <option>$1M – $3M</option>
+          <option>$3M+</option>
+        </select>
+        <select>
+          <option>Any Beds</option>
+          <option>1+</option>
+          <option>2+</option>
+          <option>3+</option>
+          <option>4+</option>
+        </select>
+        <button class="search-btn">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEET MIGUEL -->
+  <section class="section-light">
+    <div class="container">
+      <div class="meet-grid">
+        <div>
+          <div class="meet-image">
+            <img src="assets/advisor-portrait.jpg" alt="Miguel Perez">
+            <div class="meet-info">
+              <div>
+                <div class="agent-name">Miguel Perez</div>
+                <div class="agent-title">Realtor® | Licensed Real Estate Agent</div>
+              </div>
+              <div class="stars">
+                <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7 5.2.7a.5.5 0 0 1 .3.9l-3.8 3.6.9 5.1a.5.5 0 0 1-.8.6L12 16.4l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1L3.7 9.5a.5.5 0 0 1 .3-.9l5.2-.7z"></path></svg>
+                <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7 5.2.7a.5.5 0 0 1 .3.9l-3.8 3.6.9 5.1a.5.5 0 0 1-.8.6L12 16.4l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1L3.7 9.5a.5.5 0 0 1 .3-.9l5.2-.7z"></path></svg>
+                <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7 5.2.7a.5.5 0 0 1 .3.9l-3.8 3.6.9 5.1a.5.5 0 0 1-.8.6L12 16.4l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1L3.7 9.5a.5.5 0 0 1 .3-.9l5.2-.7z"></path></svg>
+                <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7 5.2.7a.5.5 0 0 1 .3.9l-3.8 3.6.9 5.1a.5.5 0 0 1-.8.6L12 16.4l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1L3.7 9.5a.5.5 0 0 1 .3-.9l5.2-.7z"></path></svg>
+                <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7 5.2.7a.5.5 0 0 1 .3.9l-3.8 3.6.9 5.1a.5.5 0 0 1-.8.6L12 16.4l-4.6 2.4a.5.5 0 0 1-.8-.6l.9-5.1L3.7 9.5a.5.5 0 0 1 .3-.9l5.2-.7z"></path></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="meet-content">
+          <h2>Meet Miguel Perez</h2>
+          <p>South Florida's dedicated licensed real estate salesperson with 4+ years of experience in the South Florida market. Known for unmatched market knowledge and white-glove service.</p>
+
+          <div class="contact-box">
+            <div class="contact-label">Contact</div>
+            <div class="contact-items">
+              <div class="contact-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+                786-460-1023
+              </div>
+              <div class="contact-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Miami & Fort Lauderdale
+              </div>
+            </div>
+          </div>
+
+          <div class="button-group">
+            <button class="btn">About Miguel</button>
+            <button class="btn-secondary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+              Contact
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BY THE NUMBERS -->
+  <section class="section-light" id="about">
+    <div class="container">
+      <div class="numbers-grid">
+        <div>
+          <div class="section-title">By the Numbers</div>
+          <h2>Elevating Your Experience</h2>
+          <p style="font-size: 21px; line-height: 1.6; color: rgba(9, 10, 12, 0.6); max-width: 560px; margin-bottom: 48px;">Miguel Perez delivers a refined real estate experience across South Florida, combining market knowledge, strategic guidance, and personalized service.</p>
+          <div style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 24px; letter-spacing: 0.02em; margin-bottom: 22px; color: var(--onyx);">Specializations</div>
+          <div>
+            <span class="tag">Luxury Homes</span>
+            <span class="tag">New Construction</span>
+            <span class="tag">Investment Properties</span>
+            <span class="tag">Waterfront</span>
+            <span class="tag">Condos</span>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-number">9</div>
+            <div class="stat-label">Locations</div>
+            <div class="stat-sub">Across South Florida</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">11</div>
+            <div class="stat-label">Years in Business</div>
+            <div class="stat-sub">Since 2013</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">$825M</div>
+            <div class="stat-label">Annual Sales Volume</div>
+            <div class="stat-sub">And Growing</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">$6B</div>
+            <div class="stat-label">Lifetime Sales Volume</div>
+            <div class="stat-sub">Total Transactions</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">650</div>
+            <div class="stat-label">Real Estate Agents</div>
+            <div class="stat-sub">Expert Team</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">2,000+</div>
+            <div class="stat-label">5-Star Reviews</div>
+            <div class="stat-sub">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED LISTINGS -->
+  <section class="section-light" id="listings">
+    <div class="container">
+      <div class="listings-header">
+        <div>
+          <h2>Properties</h2>
+          <p>Browse our current listings across South Florida</p>
+        </div>
+      </div>
+
+      <div class="listings-grid">
+        <!-- Sample listing cards -->
+        <div class="listing-card">
+          <div class="listing-image">
+            <img src="assets/skyline-miami.jpg" alt="Luxury home">
+            <span class="listing-badge">ACTIVE</span>
+            <span class="listing-type">Condo</span>
+          </div>
+          <div class="listing-content">
+            <div class="listing-price">$2,450,000</div>
+            <div class="listing-address">Brickell Avenue Residence</div>
+            <div class="listing-city">
+              <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              Miami, FL
+            </div>
+            <div class="listing-details">
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 4v16"></path><path d="M2 8h18a2 2 0 0 1 2 2v10"></path><path d="M2 17h20"></path><path d="M6 8v9"></path></svg>
+                3 Bed
+              </span>
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M10 4 8 6"></path><path d="M17 19v2"></path><path d="M2 12h20"></path><path d="M7 19v2"></path><path d="M9 5 7.5 3.5A1.5 1.5 0 0 0 5 4.5V12"></path><path d="M21 12v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4v-3"></path></svg>
+                2.5 Bath
+              </span>
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M8 3H5a2 2 0 0 0-2 2v3"></path><path d="M21 8V5a2 2 0 0 0-2-2h-3"></path><path d="M3 16v3a2 2 0 0 0 2 2h3"></path><path d="M16 21h3a2 2 0 0 0 2-2v-3"></path></svg>
+                1,850 SF
+              </span>
+            </div>
+            <a href="#" class="listing-link">
+              View Details
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="listing-card">
+          <div class="listing-image">
+            <img src="assets/sunny-isles-beach-skyline-mrnh4lrk-xpe4.png" alt="Luxury home">
+            <span class="listing-badge">ACTIVE</span>
+            <span class="listing-type">Villa</span>
+          </div>
+          <div class="listing-content">
+            <div class="listing-price">$3,750,000</div>
+            <div class="listing-address">Sunny Isles Beach Estate</div>
+            <div class="listing-city">
+              <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              Sunny Isles Beach, FL
+            </div>
+            <div class="listing-details">
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 4v16"></path><path d="M2 8h18a2 2 0 0 1 2 2v10"></path><path d="M2 17h20"></path><path d="M6 8v9"></path></svg>
+                5 Bed
+              </span>
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M10 4 8 6"></path><path d="M17 19v2"></path><path d="M2 12h20"></path><path d="M7 19v2"></path><path d="M9 5 7.5 3.5A1.5 1.5 0 0 0 5 4.5V12"></path><path d="M21 12v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4v-3"></path></svg>
+                5 Bath
+              </span>
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M8 3H5a2 2 0 0 0-2 2v3"></path><path d="M21 8V5a2 2 0 0 0-2-2h-3"></path><path d="M3 16v3a2 2 0 0 0 2 2h3"></path><path d="M16 21h3a2 2 0 0 0 2-2v-3"></path></svg>
+                4,250 SF
+              </span>
+            </div>
+            <a href="#" class="listing-link">
+              View Details
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="listing-card">
+          <div class="listing-image">
+            <img src="assets/miami-mrxsi2va-5vzh.png" alt="Luxury home">
+            <span class="listing-badge">ACTIVE</span>
+            <span class="listing-type">Penthouse</span>
+          </div>
+          <div class="listing-content">
+            <div class="listing-price">$5,200,000</div>
+            <div class="listing-address">Downtown Miami Penthouse</div>
+            <div class="listing-city">
+              <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              Miami, FL
+            </div>
+            <div class="listing-details">
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 4v16"></path><path d="M2 8h18a2 2 0 0 1 2 2v10"></path><path d="M2 17h20"></path><path d="M6 8v9"></path></svg>
+                4 Bed
+              </span>
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M10 4 8 6"></path><path d="M17 19v2"></path><path d="M2 12h20"></path><path d="M7 19v2"></path><path d="M9 5 7.5 3.5A1.5 1.5 0 0 0 5 4.5V12"></path><path d="M21 12v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4v-3"></path></svg>
+                4.5 Bath
+              </span>
+              <span class="detail-item">
+                <svg class="detail-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M8 3H5a2 2 0 0 0-2 2v3"></path><path d="M21 8V5a2 2 0 0 0-2-2h-3"></path><path d="M3 16v3a2 2 0 0 0 2 2h3"></path><path d="M16 21h3a2 2 0 0 0 2-2v-3"></path></svg>
+                3,500 SF
+              </span>
+            </div>
+            <a href="#" class="listing-link">
+              View Details
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section-dark" id="services">
+    <div class="container">
+      <div class="services-header">
+        <div class="section-title">How Can I Help You?</div>
+        <h2>How Can I Help You?</h2>
+        <p>Expert guidance for buyers, sellers, and investors</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>Buyers</h3>
+          <p>Expert representation and exclusive access to premier listings.</p>
+          <a href="#" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💰</div>
+          <h3>Sellers</h3>
+          <p>Premium marketing and negotiation to maximize your return.</p>
+          <a href="#" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📈</div>
+          <h3>Investors</h3>
+          <p>Strategic portfolio building in South Florida's top markets.</p>
+          <a href="#" class="service-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <div style="width: 44px; height: 2px; background: var(--gold); margin: 0 auto 30px;"></div>
+      <h2>Ready to Make Your Move?</h2>
+      <p>Schedule your free consultation and let's build your South Florida real estate strategy.</p>
+      <div class="cta-buttons">
+        <button class="btn">Schedule Consultation</button>
+        <button class="btn" style="background: transparent; border: 1px solid rgba(255, 255, 255, 0.6);">Free Home Valuation</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="assets/logo-white.png" alt="Miguel Perez" class="footer-logo">
+        <p class="footer-desc">South Florida's boutique luxury real estate advisory. Waterfront estates, sky-residences, and private representation.</p>
+        <div class="social-links">
+          <a href="#" title="Instagram"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+          <a href="#" title="Facebook"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="#" title="LinkedIn"><svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <a href="#">Buy</a>
+        <a href="#">Sell</a>
+        <a href="#">Invest</a>
+        <a href="#">Home Valuation</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="#listings">Properties</a>
+        <a href="#reach">Neighborhoods</a>
+        <a href="#">Blog</a>
+        <a href="#">Testimonials</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Legal</h3>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Fair Housing</a>
+        <a href="#">Resources</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        © 2026 Miguel Perez, REALTOR® | Licensed Real Estate Salesperson, State of Florida. All rights reserved. Equal Housing Opportunity.
+        <div class="credit">Website by <span class="footer-credit">Miguel Perez</span></div>
+      </div>
+      <div class="badges">
+        <span class="badge">REALTOR®</span>
+        <span class="badge">ABR</span>
+        <span class="badge">SRS</span>
+        <span class="badge">PSA</span>
+        <span class="badge">⊕ EHO</span>
+        <a href="#" class="footer-admin">Admin</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
