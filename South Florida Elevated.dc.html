@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/south-florida-advisor-design-system-e9748a0c-f8a0-4711-8edf-9e7feb9c2390/colors_and_type.css">
+  <link rel="stylesheet" href="_ds/south-florida-advisor-design-system-e9748a0c-f8a0-4711-8edf-9e7feb9c2390/styles.css">
+  <script src="_ds/south-florida-advisor-design-system-e9748a0c-f8a0-4711-8edf-9e7feb9c2390/_ds_bundle.js"></script>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#090A0C;font-family:'Raleway',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:var(--gold);text-decoration:none}
+    a:hover{color:var(--gold-soft)}
+    .sfe-eyebrow{font-family:'Raleway',sans-serif;font-weight:600;font-size:13px;letter-spacing:.24em;text-transform:uppercase}
+    .sfe-serif{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}
+    .sfe-nav a{color:rgba(255,255,255,.82);font-size:16px;letter-spacing:.14em;text-transform:uppercase;transition:color .2s}
+    .sfe-nav a:hover{color:#fff}
+    .sfe-rule{width:44px;height:2px;background:var(--gold);display:block}
+    .sfe-select{appearance:none}
+    @keyframes sfe-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @keyframes sfe-fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes sfe-cue{0%{transform:translateY(0);opacity:.9}50%{transform:translateY(9px);opacity:.35}100%{transform:translateY(0);opacity:.9}}
+    .sfe-market{transition:transform .45s cubic-bezier(.2,.7,.3,1),border-color .3s}
+    .sfe-market:hover{transform:translateY(-6px);border-color:rgba(211,175,55,.55)}
+    .sfe-market:hover .sfe-market-img{transform:scale(1.06)}
+    .sfe-market-img{position:absolute;inset:0;transition:transform .8s cubic-bezier(.2,.7,.3,1)}
+    .sfe-card{transition:transform .4s cubic-bezier(.2,.7,.3,1),box-shadow .4s}
+    .sfe-card:hover{transform:translateY(-8px);box-shadow:0 34px 70px rgba(0,0,0,.55)}
+    .sfe-more{position:relative}
+    .sfe-more-menu{position:absolute;top:calc(100% + 16px);right:0;min-width:236px;background:#0B0C0E;border:1px solid rgba(211,175,55,.28);padding:8px 0;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .2s,transform .2s,visibility .2s;z-index:40}
+    .sfe-more:hover .sfe-more-menu{opacity:1;visibility:visible;transform:translateY(0)}
+    .sfe-more-menu a{display:block;padding:12px 22px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+    .sfe-more-menu a:hover{background:rgba(211,175,55,.1);color:var(--gold)}
+    details>summary{list-style:none}
+    details>summary::-webkit-details-marker{display:none}
+  </style>
+  <script src="./image-slot.js"></script>
+</helmet>
+
+<div style="{{ rootStyle }}">
+
+<!-- ============ HEADER ============ -->
+<header style="background:#0B0C0E;border-bottom:1px solid rgba(211,175,55,.14);position:relative;z-index:20;order:-1">
+  <div style="width:100%;margin:0;padding:18px 56px;display:flex;align-items:center;justify-content:space-between;gap:32px">
+    <img src="assets/logo-white.png" alt="Miguel Perez — South Florida Elevated" style="height:60px;width:auto;display:block">
+    <nav class="sfe-nav" style="display:flex;align-items:center;gap:34px;flex:1;justify-content:space-between;width:100%">
+      <a href="index.html">Home</a>
+      <a href="#collection">Properties</a>
+      <a href="#markets" style="color:var(--gold);position:relative;padding-bottom:4px;border-bottom:1.5px solid var(--gold)">Neighborhoods</a>
+      <a href="#process">The Standard</a>
+      <a href="#intelligence">Market Data</a>
+      <a href="#advisor">About</a>
+      <div class="sfe-more">
+        <a href="#" style="display:inline-flex;align-items:center;gap:5px">More <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></a>
+        <div class="sfe-more-menu">
+          <a href="#">Free Home Valuation</a>
+          <a href="#journal">The Journal</a>
+          <a href="#">Mortgage Calculator</a>
+          <a href="#">Private Client Services</a>
+        </div>
+      </div>
+    </nav>
+    <button style="background:var(--teal);color:#fff;border:0;font-family:'Raleway',sans-serif;font-weight:600;font-size:15px;padding:14px 26px;border-radius:2px;cursor:pointer;white-space:nowrap" style-hover="background:var(--navy-700)">Request a viewing</button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<div class="sfe-block" data-block="hero" style="{{ blocks.hero }}">
+<section style="position:relative;min-height:1000px;overflow:hidden;display:flex">
+  <img src="assets/skyline-miami.jpg" alt="South Florida coastline at dusk" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,10,12,.86) 0%,rgba(9,10,12,.55) 42%,rgba(9,10,12,.92) 100%)"></div>
+  <div style="position:relative;width:100%;max-width:1440px;margin:0 auto;padding:120px 48px 96px;display:flex;flex-direction:column;justify-content:center;animation:sfe-fade .9s ease both">
+    <div class="sfe-eyebrow" style="color:var(--gold);display:flex;align-items:center;gap:14px;margin-bottom:30px"><span class="sfe-rule"></span>Miguel Perez · Private Real Estate Advisory</div>
+    <h1 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#fff;font-size:150px;line-height:.9;margin:0;max-width:1160px;letter-spacing:-.01em">South Florida<br><span style="color:var(--gold)">Elevated.</span></h1>
+    <p style="font-family:'Raleway',sans-serif;font-weight:300;font-size:24px;line-height:1.6;color:rgba(255,255,255,.78);max-width:660px;margin:44px 0 0">A curated approach to the coastline — waterfront estates, sky residences, and the quiet expertise required to move confidently between them.</p>
+    <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:52px">
+      <a href="#collection" style="background:var(--gold);color:#090A0C;font-family:'Raleway',sans-serif;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:19px 38px" style-hover="background:var(--gold-soft)">View the Collection</a>
+      <a href="#markets" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);font-family:'Raleway',sans-serif;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:19px 38px" style-hover="border-color:var(--gold);color:var(--gold)">Explore the Markets</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:16px;margin-top:96px;color:rgba(255,255,255,.5);font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation:sfe-cue 2.4s ease-in-out infinite"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg>
+      Scroll to begin
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ MANIFESTO ============ -->
+<div class="sfe-block" data-block="manifesto" style="{{ blocks.manifesto }}">
+<section style="background:var(--parchment);padding:150px 48px">
+  <div style="max-width:1440px;margin:0 auto">
+    <div style="max-width:1000px;margin:0 auto 110px;text-align:center">
+      <span class="sfe-rule" style="margin:0 auto 30px"></span>
+      <div class="sfe-eyebrow" style="color:var(--teal);margin-bottom:34px">The Philosophy</div>
+      <p style="font-family:'Instrument Serif',serif;font-weight:400;color:var(--onyx);font-size:58px;line-height:1.24;margin:0;letter-spacing:-.005em">A property is never only square footage. It is a <span class="sfe-serif" style="color:var(--teal)">vantage point</span> — on the water, on the skyline, on the next decade of your life.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(9,10,12,.14)">
+      <sc-for list="{{ principles }}" as="pr" hint-placeholder-count="3">
+        <div style="padding:64px 52px 8px;border-right:1px solid rgba(9,10,12,.14)">
+          <div style="color:var(--gold);margin-bottom:30px">{{ pr.icon }}</div>
+          <div class="sfe-serif" style="color:var(--onyx);font-size:36px;line-height:1.15;margin-bottom:20px">{{ pr.title }}</div>
+          <p style="font-family:'Raleway',sans-serif;font-size:18px;line-height:1.7;color:rgba(9,10,12,.62);margin:0;max-width:360px">{{ pr.body }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ MARKETS ============ -->
+<div class="sfe-block" data-block="markets" style="{{ blocks.markets }}">
+<sc-if value="{{ showMarkets }}" hint-placeholder-val="{{ true }}">
+<section id="markets" style="background:var(--onyx);padding:140px 56px">
+  <div style="max-width:1440px;margin:0 auto">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:48px;margin-bottom:70px;flex-wrap:wrap;row-gap:28px">
+      <div style="max-width:720px">
+        <span class="sfe-rule" style="margin-bottom:26px"></span>
+        <div class="sfe-eyebrow" style="color:var(--gold);margin-bottom:26px">The Markets</div>
+        <h2 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#fff;font-size:78px;line-height:1;margin:0 0 22px">Nine Coastlines,<br>One Standard</h2>
+        <p style="font-size:20px;line-height:1.65;color:rgba(255,255,255,.6);margin:0">From the barrier islands to the Gables canopy — select a market to filter the live collection below.</p>
+      </div>
+      <div style="text-align:right">
+        <div class="sfe-serif" style="color:var(--gold);font-size:64px;line-height:1">{{ marketCount }}</div>
+        <div class="sfe-eyebrow" style="color:rgba(255,255,255,.5);font-size:12px;margin-top:6px">Markets Covered</div>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
+      <sc-for list="{{ markets }}" as="m" hint-placeholder-count="6">
+        <a href="#collection" onClick="{{ m.select }}" class="sfe-market" style="{{ m.cardStyle }}">
+          <div style="position:relative;aspect-ratio:4/3;overflow:hidden">
+            <div class="sfe-market-img"><image-slot id="{{ m.slotId }}" shape="rect" placeholder="{{ m.placeholder }}"></image-slot></div>
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,10,12,0) 32%,rgba(9,10,12,.9) 100%);pointer-events:none"></div>
+            <div style="{{ m.badgeStyle }}">{{ m.badge }}</div>
+            <div style="position:absolute;left:28px;right:28px;bottom:24px;pointer-events:none">
+              <div class="sfe-serif" style="color:#fff;font-size:38px;line-height:1.05">{{ m.name }}</div>
+              <div class="sfe-eyebrow" style="color:var(--gold);font-size:11px;margin-top:10px">{{ m.sub }}</div>
+            </div>
+          </div>
+          <div style="padding:26px 28px 30px">
+            <p style="font-size:16px;line-height:1.65;color:rgba(255,255,255,.58);margin:0 0 22px;min-height:80px">{{ m.note }}</p>
+            <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(211,175,55,.2);padding-top:20px">
+              <span style="font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5)">{{ m.priceBand }}</span>
+              <span style="display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase">{{ m.cta }} <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+            </div>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+</sc-if>
+</div>
+
+<!-- ============ THE COLLECTION (LIVE IDX) ============ -->
+<div class="sfe-block" data-block="collection" style="{{ blocks.collection }}">
+<section id="collection" style="background:var(--parchment);padding:140px 56px">
+  <div style="max-width:1440px;margin:0 auto">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:44px;flex-wrap:wrap;row-gap:24px">
+      <div>
+        <span class="sfe-rule" style="margin-bottom:26px"></span>
+        <div class="sfe-eyebrow" style="color:var(--teal);margin-bottom:24px">Currently Available</div>
+        <h2 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--onyx);font-size:78px;line-height:1;margin:0 0 18px">The Collection</h2>
+        <p style="font-size:19px;color:rgba(9,10,12,.62);margin:0">{{ resultLabel }}</p>
+      </div>
+      <sc-if value="{{ filtersOn }}" hint-placeholder-val="{{ true }}">
+        <a href="#collection" onClick="{{ clearFilters }}" style="background:transparent;color:var(--onyx);border:1px solid rgba(9,10,12,.35);font-family:'Raleway',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:15px 28px" style-hover="border-color:var(--gold);color:var(--gold)">Reset filters</a>
+      </sc-if>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px">
+      <sc-for list="{{ marketChips }}" as="c" hint-placeholder-count="7">
+        <button onClick="{{ c.select }}" style="{{ c.style }}">{{ c.name }}</button>
+      </sc-for>
+    </div>
+
+    <div style="display:flex;align-items:stretch;gap:0;margin-bottom:56px;background:#fff;border:1px solid rgba(9,10,12,.16)">
+      <div style="display:flex;align-items:center;gap:14px;flex:1.4;padding:0 24px;color:rgba(9,10,12,.4)">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+        <input placeholder="Address, building, or street" value="{{ q }}" onInput="{{ onQ }}" style="border:0;outline:none;background:transparent;color:var(--onyx);font-family:'Raleway',sans-serif;font-size:17px;width:100%;padding:22px 0">
+      </div>
+      <div style="width:1px;background:rgba(9,10,12,.14)"></div>
+      <div style="flex:1;display:flex;align-items:center;padding:0 24px;position:relative">
+        <select class="sfe-select" value="{{ ftype }}" onChange="{{ onType }}" style="border:0;outline:none;background:transparent;color:var(--onyx);font-family:'Raleway',sans-serif;font-size:17px;width:100%;padding:22px 0;cursor:pointer">
+          <sc-for list="{{ typeOpts }}" as="o" hint-placeholder-count="4"><option value="{{ o }}">{{ o }}</option></sc-for>
+        </select>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(9,10,12,.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;right:20px;pointer-events:none"><path d="m6 9 6 6 6-6"></path></svg>
+      </div>
+      <div style="width:1px;background:rgba(9,10,12,.14)"></div>
+      <div style="flex:1;display:flex;align-items:center;padding:0 24px;position:relative">
+        <select class="sfe-select" value="{{ fprice }}" onChange="{{ onPrice }}" style="border:0;outline:none;background:transparent;color:var(--onyx);font-family:'Raleway',sans-serif;font-size:17px;width:100%;padding:22px 0;cursor:pointer">
+          <sc-for list="{{ priceOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for>
+        </select>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(9,10,12,.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;right:20px;pointer-events:none"><path d="m6 9 6 6 6-6"></path></svg>
+      </div>
+      <div style="width:1px;background:rgba(9,10,12,.14)"></div>
+      <div style="flex:.85;display:flex;align-items:center;padding:0 24px;position:relative">
+        <select class="sfe-select" value="{{ fbeds }}" onChange="{{ onBeds }}" style="border:0;outline:none;background:transparent;color:var(--onyx);font-family:'Raleway',sans-serif;font-size:17px;width:100%;padding:22px 0;cursor:pointer">
+          <sc-for list="{{ bedsOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for>
+        </select>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(9,10,12,.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;right:20px;pointer-events:none"><path d="m6 9 6 6 6-6"></path></svg>
+      </div>
+    </div>
+
+    <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
+      <div style="padding:90px 0;text-align:center;color:rgba(9,10,12,.5);font-size:22px;font-family:'Instrument Serif',serif;font-style:italic">Searching MIAMIRE IDX…</div>
+    </sc-if>
+    <sc-if value="{{ error }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:70px 40px;text-align:center;color:rgba(9,10,12,.6);font-size:17px;line-height:1.6">Live IDX search is temporarily unavailable ({{ error }}). <a href="#collection" onClick="{{ clearFilters }}" style="color:var(--teal);font-weight:600">Retry</a>.</div>
+    </sc-if>
+    <sc-if value="{{ noResults }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:90px 0;text-align:center;color:rgba(9,10,12,.5);font-size:22px;font-family:'Instrument Serif',serif;font-style:italic">No residences match this search. <a href="#collection" onClick="{{ clearFilters }}" style="color:var(--teal)">Reset filters</a>.</div>
+    </sc-if>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:34px">
+      <sc-for list="{{ filtered }}" as="l" hint-placeholder-count="3">
+        <div class="sfe-card" style="background:#fff;overflow:hidden;box-shadow:0 18px 44px rgba(9,10,12,.12)">
+          <div style="position:relative;aspect-ratio:16/11;border-bottom:3px solid var(--gold)">
+            <sc-if value="{{ l.photo }}" hint-placeholder-val="{{ true }}">
+              <img src="{{ l.photo }}" alt="{{ l.address }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            </sc-if>
+            <sc-if value="{{ l.noPhoto }}" hint-placeholder-val="{{ false }}">
+              <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--cloud)">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="rgba(211,175,55,.55)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="M9 22V12h6v10"></path></svg>
+              </div>
+            </sc-if>
+            <span style="position:absolute;top:16px;left:16px;background:var(--gold);color:#090A0C;font-size:11px;font-weight:700;letter-spacing:.14em;padding:7px 13px;z-index:2;pointer-events:none">ACTIVE</span>
+            <span style="position:absolute;top:16px;right:16px;background:rgba(9,10,12,.78);color:#fff;font-size:12px;letter-spacing:.06em;padding:7px 13px;z-index:2;pointer-events:none">{{ l.type }}</span>
+          </div>
+          <div style="padding:28px 30px 32px">
+            <div class="sfe-serif" style="font-size:36px;color:var(--onyx);line-height:1">{{ l.price }}</div>
+            <div style="font-family:'Instrument Serif',serif;font-variant:all-small-caps;letter-spacing:.02em;font-size:20px;color:var(--fg-2);margin-top:16px">{{ l.address }}</div>
+            <div style="display:flex;align-items:center;gap:9px;color:var(--fg-muted);font-size:15px;margin-top:12px">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              {{ l.city }}
+            </div>
+            <div style="height:1px;background:var(--line);margin:22px 0"></div>
+            <div style="display:flex;flex-wrap:wrap;gap:20px;row-gap:12px;color:var(--fg-3);font-size:15px">
+              <span style="display:flex;align-items:center;gap:8px"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"></path><path d="M2 8h18a2 2 0 0 1 2 2v10"></path><path d="M2 17h20"></path><path d="M6 8v9"></path></svg>{{ l.bed }} Bed</span>
+              <span style="display:flex;align-items:center;gap:8px"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4 8 6"></path><path d="M17 19v2"></path><path d="M7 19v2"></path><path d="M2 12h20v3a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"></path><path d="M9 5 7.5 3.5a2.12 2.12 0 0 0-3 3L6 8"></path></svg>{{ l.bath }} Bath</span>
+              <span style="display:flex;align-items:center;gap:8px"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"></path><path d="M21 8V5a2 2 0 0 0-2-2h-3"></path><path d="M3 16v3a2 2 0 0 0 2 2h3"></path><path d="M16 21h3a2 2 0 0 0 2-2v-3"></path></svg>{{ l.sf }} SF</span>
+            </div>
+            <a href="#collection" style="display:inline-flex;align-items:center;gap:10px;color:var(--onyx);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:28px" style-hover="color:var(--gold)">Private Showing <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+
+    <sc-if value="{{ hasMore }}" hint-placeholder-val="{{ true }}">
+      <div style="display:flex;justify-content:center;margin-top:60px">
+        <button onClick="{{ toggleAll }}" style="display:inline-flex;align-items:center;gap:12px;background:transparent;border:1px solid rgba(9,10,12,.35);color:var(--onyx);font-family:'Raleway',sans-serif;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:19px 42px;cursor:pointer" style-hover="border-color:var(--gold);color:var(--gold)">{{ viewAllLabel }}</button>
+      </div>
+    </sc-if>
+
+    <div style="margin-top:44px;font-size:13px;line-height:1.6;color:rgba(9,10,12,.42);max-width:900px">Listing data is delivered live from the MIAMIRE IDX feed and refreshes with each search. Information is deemed reliable but not guaranteed.</div>
+  </div>
+</section>
+</div>
+
+<!-- ============ MARKET INTELLIGENCE ============ -->
+<div class="sfe-block" data-block="intelligence" style="{{ blocks.intelligence }}">
+<sc-if value="{{ showIntelligence }}" hint-placeholder-val="{{ true }}">
+<section id="intelligence" style="background:var(--ink-2);padding:140px 56px">
+  <div style="max-width:1440px;margin:0 auto;display:grid;grid-template-columns:1fr 1.15fr;gap:90px;align-items:center">
+    <div>
+      <span class="sfe-rule" style="margin-bottom:26px"></span>
+      <div class="sfe-eyebrow" style="color:var(--gold);margin-bottom:26px">Market Intelligence</div>
+      <h2 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#fff;font-size:76px;line-height:1;margin:0 0 30px">The Numbers<br>Behind the View</h2>
+      <p style="font-size:20px;line-height:1.7;color:rgba(255,255,255,.6);margin:0 0 42px;max-width:520px">Pricing a coastal asset requires more than a comparable search. Every recommendation is built on absorption rates, days-on-market by tier, and the off-market activity that never reaches a public feed.</p>
+      <div style="height:1px;background:rgba(255,255,255,.14);max-width:520px;margin-bottom:36px"></div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;max-width:520px">
+        <span style="border:1px solid rgba(211,175,55,.4);color:var(--gold);font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:11px 18px">Waterfront</span>
+        <span style="border:1px solid rgba(211,175,55,.4);color:var(--gold);font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:11px 18px">New Development</span>
+        <span style="border:1px solid rgba(211,175,55,.4);color:var(--gold);font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:11px 18px">Sky Residences</span>
+        <span style="border:1px solid rgba(211,175,55,.4);color:var(--gold);font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:11px 18px">1031 Exchange</span>
+      </div>
+    </div>
+    <div style="background:var(--onyx);display:grid;grid-template-columns:1fr 1fr;border:1px solid rgba(211,175,55,.28)">
+      <sc-for list="{{ stats }}" as="s" hint-placeholder-count="6">
+        <div style="padding:46px 46px;border-right:1px solid rgba(211,175,55,.22);border-bottom:1px solid rgba(211,175,55,.22)">
+          <div style="font-family:'Raleway',sans-serif;font-weight:700;font-size:46px;line-height:1;color:{{ s.color }}">{{ s.n }}</div>
+          <div style="font-family:'Raleway',sans-serif;font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-top:18px">{{ s.label }}</div>
+          <div style="font-size:14px;color:rgba(255,255,255,.42);margin-top:8px">{{ s.sub }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+</sc-if>
+</div>
+
+<!-- ============ PULL QUOTE ============ -->
+<div class="sfe-block" data-block="quote" style="{{ blocks.quote }}">
+<section style="position:relative;overflow:hidden;background:var(--onyx)">
+  <img src="assets/estate-banner.jpg" alt="Waterfront estate at golden hour" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34">
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,10,12,.94) 0%,rgba(9,10,12,.72) 60%,rgba(9,10,12,.5) 100%)"></div>
+  <div style="position:relative;max-width:1100px;margin:0 auto;padding:150px 48px;text-align:center">
+    <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:36px"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"></path><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path></svg>
+    <p style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#fff;font-size:56px;line-height:1.28;margin:0 0 40px">Miguel found us a house we hadn't seen listed anywhere. Three weeks later we were on the water at sunrise, wondering how we'd ever considered anything else.</p>
+    <div class="sfe-eyebrow" style="color:var(--gold);font-size:13px">Private Client · Bal Harbour</div>
+  </div>
+</section>
+</div>
+
+<!-- ============ THE STANDARD (PROCESS) ============ -->
+<div class="sfe-block" data-block="process" style="{{ blocks.process }}">
+<sc-if value="{{ showProcess }}" hint-placeholder-val="{{ true }}">
+<section id="process" style="background:var(--parchment);padding:140px 56px">
+  <div style="max-width:1440px;margin:0 auto">
+    <div style="max-width:760px;margin-bottom:76px">
+      <span class="sfe-rule" style="margin-bottom:26px"></span>
+      <div class="sfe-eyebrow" style="color:var(--teal);margin-bottom:26px">The Elevated Standard</div>
+      <h2 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--onyx);font-size:78px;line-height:1;margin:0 0 22px">Four Movements</h2>
+      <p style="font-size:20px;line-height:1.7;color:rgba(9,10,12,.62);margin:0">Every engagement follows the same disciplined sequence — whether the assignment is an $800K pied-à-terre or a $30M oceanfront compound.</p>
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <sc-for list="{{ steps }}" as="st" hint-placeholder-count="4">
+        <div style="{{ st.rowStyle }}">
+          <div style="display:grid;grid-template-columns:150px 1fr 1.25fr;gap:56px;align-items:flex-start;padding:52px 0">
+            <div class="sfe-serif" style="color:{{ st.numColor }};font-size:76px;line-height:.9">{{ st.num }}</div>
+            <div>
+              <div class="sfe-serif" style="color:var(--onyx);font-size:42px;line-height:1.1;margin-bottom:14px">{{ st.title }}</div>
+              <div class="sfe-eyebrow" style="color:var(--teal);font-size:11px">{{ st.tag }}</div>
+            </div>
+            <div>
+              <p style="font-size:19px;line-height:1.75;color:rgba(9,10,12,.66);margin:0 0 22px">{{ st.body }}</p>
+              <div style="display:flex;flex-wrap:wrap;gap:10px">
+                <sc-for list="{{ st.items }}" as="it" hint-placeholder-count="3">
+                  <span style="display:inline-flex;align-items:center;gap:9px;background:rgba(9,10,12,.05);color:rgba(9,10,12,.7);font-size:14px;padding:10px 16px">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>{{ it }}
+                  </span>
+                </sc-for>
+              </div>
+            </div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+</sc-if>
+</div>
+
+<!-- ============ ADVISOR ============ -->
+<div class="sfe-block" data-block="advisor" style="{{ blocks.advisor }}">
+<section id="advisor" style="background:var(--onyx);padding:140px 56px">
+  <div style="max-width:1440px;margin:0 auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:88px;align-items:center">
+    <div style="position:relative">
+      <img src="assets/advisor-portrait.jpg" alt="Miguel Perez, REALTOR®" style="width:100%;display:block;aspect-ratio:4/5;object-fit:cover">
+      <div style="position:absolute;inset:14px;border:1px solid rgba(211,175,55,.5);pointer-events:none"></div>
+      <div style="position:absolute;left:0;bottom:-1px;background:var(--gold);color:#090A0C;padding:22px 30px">
+        <div class="sfe-serif" style="font-size:30px;line-height:1">Miguel Perez</div>
+        <div style="font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-top:7px">REALTOR® · Florida</div>
+      </div>
+    </div>
+    <div>
+      <span class="sfe-rule" style="margin-bottom:26px"></span>
+      <div class="sfe-eyebrow" style="color:var(--gold);margin-bottom:26px">The Advisor</div>
+      <h2 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#fff;font-size:74px;line-height:1.02;margin:0 0 32px">Representation,<br>Not Transaction</h2>
+      <p style="font-size:20px;line-height:1.75;color:rgba(255,255,255,.66);margin:0 0 26px;max-width:600px">Miguel Perez advises a deliberately small number of buyers, sellers, and investors across South Florida's coastal markets. The practice is built on discretion, on knowing which building's board will actually approve your file, and on saying no to the wrong property before you fall for it.</p>
+      <p style="font-size:20px;line-height:1.75;color:rgba(255,255,255,.66);margin:0 0 44px;max-width:600px">Fluent in the mechanics of waterfront due diligence — seawalls, dock permits, flood tiers, and the milestone-inspection reports now reshaping condo pricing.</p>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;margin-bottom:44px">
+        <a href="pages/contact.html" style="background:var(--teal);color:#fff;font-family:'Raleway',sans-serif;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:19px 38px" style-hover="background:var(--navy-700)">Book a Consultation</a>
+        <a href="tel:7864601023" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);font-family:'Raleway',sans-serif;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:19px 38px" style-hover="border-color:var(--gold);color:var(--gold)">786 · 460 · 1023</a>
+      </div>
+      <div style="display:flex;gap:52px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding-top:34px">
+        <sc-for list="{{ credentials }}" as="cr" hint-placeholder-count="3">
+          <div>
+            <div class="sfe-serif" style="color:var(--gold);font-size:38px;line-height:1">{{ cr.n }}</div>
+            <div class="sfe-eyebrow" style="color:rgba(255,255,255,.5);font-size:11px;margin-top:8px">{{ cr.label }}</div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ THE JOURNAL ============ -->
+<div class="sfe-block" data-block="journal" style="{{ blocks.journal }}">
+<sc-if value="{{ showJournal }}" hint-placeholder-val="{{ true }}">
+<section id="journal" style="background:var(--ink-2);padding:140px 56px">
+  <div style="max-width:1440px;margin:0 auto">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:64px;flex-wrap:wrap;row-gap:24px">
+      <div>
+        <span class="sfe-rule" style="margin-bottom:26px"></span>
+        <div class="sfe-eyebrow" style="color:var(--gold);margin-bottom:26px">The Journal</div>
+        <h2 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#fff;font-size:74px;line-height:1;margin:0">Notes from the Coast</h2>
+      </div>
+      <a href="#journal" style="display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase">All Entries <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:34px">
+      <sc-for list="{{ articles }}" as="a" hint-placeholder-count="3">
+        <a href="#journal" class="sfe-card" style="display:block;background:var(--onyx);border:1px solid rgba(211,175,55,.18);overflow:hidden;color:inherit">
+          <div style="position:relative;aspect-ratio:16/10;overflow:hidden">
+            <div style="position:absolute;inset:0"><image-slot id="{{ a.slotId }}" shape="rect" placeholder="{{ a.placeholder }}"></image-slot></div>
+            <span style="position:absolute;top:18px;left:18px;background:var(--gold);color:#090A0C;font-size:11px;font-weight:700;letter-spacing:.14em;padding:7px 13px;z-index:2;pointer-events:none">{{ a.badge }}</span>
+          </div>
+          <div style="padding:30px 30px 34px">
+            <div class="sfe-eyebrow" style="color:rgba(255,255,255,.42);font-size:11px;margin-bottom:16px">{{ a.date }} · {{ a.read }}</div>
+            <div class="sfe-serif" style="color:#fff;font-size:30px;line-height:1.2;margin-bottom:16px">{{ a.title }}</div>
+            <p style="font-size:16px;line-height:1.7;color:rgba(255,255,255,.55);margin:0 0 24px">{{ a.excerpt }}</p>
+            <span style="display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase">Read <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+</sc-if>
+</div>
+
+<!-- ============ CTA ============ -->
+<div class="sfe-block" data-block="cta" style="{{ blocks.cta }}">
+<section style="position:relative;overflow:hidden">
+  <div id="sfe-cta-bg" style="position:absolute;inset:-20% 0;background:linear-gradient(rgba(9,10,12,.62),rgba(9,10,12,.86)),url(&quot;./miami-mrxsi2va-5vzh.png&quot;) center / cover no-repeat;will-change:transform"></div>
+  <div style="position:relative;max-width:980px;margin:0 auto;padding:150px 48px;text-align:center">
+    <span class="sfe-rule" style="margin:0 auto 32px"></span>
+    <h2 style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#fff;font-size:84px;line-height:1.02;margin:0 0 26px">Let's Find Your<br>Vantage Point</h2>
+    <p style="font-size:21px;line-height:1.7;color:rgba(255,255,255,.78);margin:0 0 48px;max-width:640px;margin-left:auto;margin-right:auto">A private conversation, a market briefing tailored to your search, and access to what hasn't reached the feed yet.</p>
+    <div style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap">
+      <a href="pages/contact.html" style="background:var(--gold);color:#090A0C;font-family:'Raleway',sans-serif;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:20px 42px" style-hover="background:var(--gold-soft)">Schedule a Consultation</a>
+      <a href="#collection" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);font-family:'Raleway',sans-serif;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:20px 42px" style-hover="border-color:var(--gold);color:var(--gold)">Browse the Collection</a>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer style="background:#090A0C;padding:88px 48px 44px;border-top:1px solid rgba(211,175,55,.14);order:1000">
+  <div style="max-width:1440px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px">
+      <div>
+        <img src="assets/logo-white.png" alt="Miguel Perez" style="height:90px;width:auto;display:block;margin-bottom:24px">
+        <p style="font-size:19px;line-height:1.7;color:rgba(255,255,255,.6);max-width:460px;margin:0 0 30px">South Florida's boutique luxury real estate advisory. Waterfront estates, sky residences, and private representation.</p>
+        <div style="display:flex;gap:18px;color:rgba(255,255,255,.5)">
+          <a href="#" aria-label="Instagram" style="color:inherit" style-hover="color:var(--gold)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><path d="M17.5 6.5h.01"></path></svg></a>
+          <a href="#" aria-label="Facebook" style="color:inherit" style-hover="color:var(--gold)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="#" aria-label="LinkedIn" style="color:inherit" style-hover="color:var(--gold)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        </div>
+      </div>
+      <div>
+        <div class="sfe-serif" style="color:var(--gold);font-size:20px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px">Services</div>
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <a href="pages/services.html" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Buy</a>
+          <a href="pages/services.html" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Sell</a>
+          <a href="pages/services.html" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Invest</a>
+          <a href="#" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Home Valuation</a>
+        </div>
+      </div>
+      <div>
+        <div class="sfe-serif" style="color:var(--gold);font-size:20px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px">Explore</div>
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <a href="#collection" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">The Collection</a>
+          <a href="#markets" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Markets</a>
+          <a href="#journal" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">The Journal</a>
+          <a href="#intelligence" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Market Data</a>
+        </div>
+      </div>
+      <div>
+        <div class="sfe-serif" style="color:var(--gold);font-size:20px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px">Legal</div>
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <a href="#" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Privacy Policy</a>
+          <a href="#" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Terms of Use</a>
+          <a href="#" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Fair Housing</a>
+          <a href="#" style="color:rgba(255,255,255,.6);font-size:16px" style-hover="color:#fff">Accessibility</a>
+        </div>
+      </div>
+    </div>
+    <div style="height:1px;background:rgba(255,255,255,.1);margin:52px 0 32px"></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;row-gap:24px">
+      <div style="flex:1 1 100%">
+        <div style="font-size:16px;color:rgba(255,255,255,.6)">© 2026 Miguel Perez, REALTOR® | Licensed Real Estate Salesperson, State of Florida. All rights reserved. Equal Housing Opportunity.</div>
+        <div style="font-size:14px;color:rgba(255,255,255,.4);margin-top:8px">Listing data courtesy of MIAMIRE IDX. Deemed reliable but not guaranteed.</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <span style="border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.5);font-size:12px;letter-spacing:.06em;padding:8px 12px">REALTOR®</span>
+        <span style="border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.5);font-size:12px;letter-spacing:.06em;padding:8px 12px">ABR</span>
+        <span style="border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.5);font-size:12px;letter-spacing:.06em;padding:8px 12px">SRS</span>
+        <span style="border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.5);font-size:12px;letter-spacing:.06em;padding:8px 12px">PSA</span>
+        <span style="border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.5);font-size:12px;letter-spacing:.06em;padding:8px 12px">⊕ EHO</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ PAGE EDITOR ============ -->
+<button onClick="{{ togglePanel }}" style="position:fixed;right:24px;bottom:24px;z-index:9001;background:var(--gold);color:#090A0C;border:0;font-family:'Raleway',sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:14px 22px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.45)">Edit Page</button>
+<div style="{{ panelStyle }}">
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px">
+    <div class="sfe-serif" style="font-size:28px;color:#fff">Page Editor</div>
+    <button onClick="{{ togglePanel }}" style="background:transparent;border:0;color:rgba(255,255,255,.6);font-size:26px;line-height:1;cursor:pointer">×</button>
+  </div>
+  <div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px">Reorder &amp; Hide Sections</div>
+  <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:30px">
+    <sc-for list="{{ editSections }}" as="sec" hint-placeholder-count="10">
+      <div style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)">
+        <span style="flex:1;font-size:14px;color:#fff">{{ sec.name }}</span>
+        <button onClick="{{ sec.up }}" style="background:rgba(255,255,255,.08);border:0;color:#fff;width:30px;height:30px;cursor:pointer;font-size:15px" style-hover="background:rgba(211,175,55,.25)">↑</button>
+        <button onClick="{{ sec.down }}" style="background:rgba(255,255,255,.08);border:0;color:#fff;width:30px;height:30px;cursor:pointer;font-size:15px" style-hover="background:rgba(211,175,55,.25)">↓</button>
+        <button onClick="{{ sec.toggle }}" style="background:transparent;border:1px solid rgba(211,175,55,.4);color:var(--gold);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;cursor:pointer;min-width:56px">{{ sec.hideLabel }}</button>
+      </div>
+    </sc-for>
+  </div>
+  <div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px">Accent Color</div>
+  <div style="display:flex;gap:12px;margin-bottom:30px">
+    <sc-for list="{{ accents }}" as="c" hint-placeholder-count="5">
+      <button onClick="{{ c.apply }}" title="{{ c.value }}" style="width:40px;height:40px;border:2px solid {{ c.ring }};border-radius:50%;background:{{ c.value }};cursor:pointer"></button>
+    </sc-for>
+  </div>
+  <div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px">Heading Theme</div>
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <sc-for list="{{ textThemes }}" as="th" hint-placeholder-count="3">
+      <button onClick="{{ th.apply }}" style="text-align:left;background:{{ th.bg }};border:1px solid {{ th.ring }};color:{{ th.fg }};font-size:13px;padding:11px 14px;cursor:pointer">{{ th.name }}</button>
+    </sc-for>
+  </div>
+  <div style="margin-top:26px;font-size:12px;line-height:1.5;color:rgba(255,255,255,.45)">Accent recolors gold throughout the page. Heading theme recolors dark-section headlines. Individual words remain editable inline.</div>
+</div>
+
+</div>
+</x-dc>
+
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900},&quot;showMarkets&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;showIntelligence&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;showProcess&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;showJournal&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
+class Component extends DCLogic {
+  state = {
+    panelOpen: false,
+    order: ["hero","manifesto","markets","collection","intelligence","quote","process","advisor","journal","cta"],
+    hidden: {},
+    accent: "#D3AF37",
+    headColor: null,
+    market: "All Markets",
+    q: "", ftype: "Any Type", fprice: "Any Price", fbeds: "Any Beds",
+    results: [], loading: true, total: 0, error: null, showAll: false
+  };
+
+  componentDidMount() {
+    this._hs = document.createElement("style");
+    document.head.appendChild(this._hs);
+    this._applyHead();
+    this.fetchListings();
+    this._initParallax();
+  }
+
+  componentDidUpdate() { this._applyHead(); }
+
+  componentWillUnmount() {
+    clearTimeout(this._ft);
+    cancelAnimationFrame(this._pf);
+    if (this._hs && this._hs.parentNode) this._hs.parentNode.removeChild(this._hs);
+  }
+
+  _applyHead() {
+    if (!this._hs) return;
+    const c = this.state.headColor;
+    this._hs.textContent = c ? ".sfe-block h1,.sfe-block h2{color:" + c + " !important}" : "";
+  }
+
+  _initParallax() {
+    const run = () => {
+      const el = document.getElementById("sfe-cta-bg");
+      if (el && el.parentElement) {
+        const r = el.parentElement.getBoundingClientRect();
+        const vh = window.innerHeight || 800;
+        const prog = (vh - r.top) / (vh + r.height);
+        el.style.transform = "translateY(" + (Math.max(0, Math.min(1, prog)) * 20 - 10).toFixed(2) + "%)";
+      }
+      this._pf = requestAnimationFrame(run);
+    };
+    this._pf = requestAnimationFrame(run);
+  }
+
+  // ---------- MIAMIRE IDX ----------
+  fetchListings() {
+    const token = "eff3194549440a84628dc9f3e1b43617";
+    const base = "https://api.bridgedataoutput.com/api/v2/OData/miamire/Property";
+    const bands = { "Under $1M": [0, 1000000], "$1M – $3M": [1000000, 3000000], "$3M – $10M": [3000000, 10000000], "$10M+": [10000000, null] };
+    const cities = {
+      "Miami Beach": ["Miami Beach"],
+      "Sunny Isles Beach": ["Sunny Isles Beach"],
+      "Coral Gables": ["Coral Gables"],
+      "Key Biscayne": ["Key Biscayne"],
+      "Bal Harbour": ["Bal Harbour"],
+      "Aventura": ["Aventura"],
+      "Coconut Grove": ["Miami"],
+      "Fort Lauderdale": ["Fort Lauderdale"],
+      "Palmetto Bay": ["Palmetto Bay"]
+    };
+
+    const f = ["StandardStatus eq 'Active'"];
+    const q = this.state.q.trim().replace(/'/g, "''");
+    if (q) f.push("contains(UnparsedAddress,'" + q + "')");
+    if (this.state.ftype !== "Any Type") f.push("PropertySubType eq '" + this.state.ftype + "'");
+    if (this.state.fprice !== "Any Price") {
+      const b = bands[this.state.fprice];
+      if (b) { f.push("ListPrice ge " + b[0]); if (b[1]) f.push("ListPrice lt " + b[1]); }
+    }
+    if (this.state.fbeds !== "Any Beds") f.push("BedroomsTotal ge " + parseInt(this.state.fbeds, 10));
+    if (this.state.market !== "All Markets") {
+      const list = cities[this.state.market];
+      if (list) f.push("(" + list.map(c => "City eq '" + c.replace(/'/g, "''") + "'").join(" or ") + ")");
+    }
+
+    const p = new URLSearchParams();
+    p.set("access_token", token);
+    p.set("$filter", f.join(" and "));
+    p.set("$select", "ListingKey,ListPrice,BedroomsTotal,BathroomsTotalInteger,LivingArea,UnparsedAddress,PropertySubType,City,Media");
+    p.set("$orderby", "ListPrice desc");
+    p.set("$top", "24");
+    p.set("$count", "true");
+
+    const rid = (this._rid = (this._rid || 0) + 1);
+    this.setState({ loading: true, error: null });
+
+    fetch(base + "?" + p.toString())
+      .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(d => {
+        if (rid !== this._rid) return;
+        const results = (d.value || []).map(it => {
+          const media = it.Media || [];
+          const cover = media.length ? media[0].MediaURL : null;
+          return {
+            photo: cover, noPhoto: !cover,
+            type: it.PropertySubType || "Residence",
+            price: it.ListPrice != null ? "$" + Number(it.ListPrice).toLocaleString() : "Price upon request",
+            address: it.UnparsedAddress || "Address upon request",
+            city: it.City ? it.City + ", FL" : "South Florida",
+            bed: it.BedroomsTotal != null ? String(it.BedroomsTotal) : "—",
+            bath: it.BathroomsTotalInteger != null ? String(it.BathroomsTotalInteger) : "—",
+            sf: it.LivingArea ? Number(it.LivingArea).toLocaleString() : "—"
+          };
+        });
+        this.setState({ results, total: d["@odata.count"] != null ? d["@odata.count"] : results.length, loading: false });
+      })
+      .catch(e => { if (rid !== this._rid) return; this.setState({ loading: false, error: String(e.message || e) }); });
+  }
+
+  scheduleFetch(delay) {
+    clearTimeout(this._ft);
+    this._ft = setTimeout(() => this.fetchListings(), delay == null ? 350 : delay);
+  }
+
+  selectMarket(name) {
+    this.setState(s => ({ market: s.market === name ? "All Markets" : name, showAll: false }));
+    this.scheduleFetch(0);
+  }
+
+  moveBlock(id, dir) {
+    this.setState(s => {
+      const o = [...s.order];
+      const i = o.indexOf(id), j = i + dir;
+      if (j < 0 || j >= o.length) return null;
+      [o[i], o[j]] = [o[j], o[i]];
+      return { order: o };
+    });
+  }
+
+  toggleHidden(id) { this.setState(s => ({ hidden: { ...s.hidden, [id]: !s.hidden[id] } })); }
+
+  renderVals() {
+    const p = this.props;
+    const icon = (...paths) => React.createElement(
+      "svg",
+      { width: 40, height: 40, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.4, strokeLinecap: "round", strokeLinejoin: "round" },
+      ...paths.map((d, i) => React.createElement("path", { key: i, d }))
+    );
+
+    // ---- Section ordering / visibility ----
+    const names = {
+      hero: "Hero", manifesto: "Philosophy", markets: "The Markets", collection: "The Collection",
+      intelligence: "Market Intelligence", quote: "Pull Quote", process: "The Standard",
+      advisor: "The Advisor", journal: "The Journal", cta: "Call to Action"
+    };
+    const order = this.state.order, hidden = this.state.hidden;
+    const blocks = {};
+    order.forEach((id, i) => { blocks[id] = "order:" + (i + 1) + (hidden[id] ? ";display:none" : ""); });
+    const editSections = order.map(id => ({
+      id, name: names[id], hidden: !!hidden[id], hideLabel: hidden[id] ? "Show" : "Hide",
+      up: () => this.moveBlock(id, -1), down: () => this.moveBlock(id, 1), toggle: () => this.toggleHidden(id)
+    }));
+
+    const accents = ["#D3AF37", "#1F6970", "#96772A", "#F3DD8C", "#C9C2B7"].map(v => ({
+      value: v, ring: this.state.accent === v ? "#fff" : "rgba(255,255,255,.3)", apply: () => this.setState({ accent: v })
+    }));
+    const textThemes = [
+      { name: "Default headings", val: null, bg: "rgba(255,255,255,.04)", fg: "#fff", ring: "rgba(255,255,255,.12)" },
+      { name: "Gold headings", val: "#D3AF37", bg: "rgba(211,175,55,.12)", fg: "#D3AF37", ring: "rgba(211,175,55,.4)" },
+      { name: "Teal headings", val: "#6FA6AB", bg: "rgba(31,105,112,.15)", fg: "#6FA6AB", ring: "rgba(31,105,112,.5)" }
+    ].map(th => ({ name: th.name, bg: th.bg, fg: th.fg, ring: th.ring, apply: () => this.setState({ headColor: th.val }) }));
+
+    // ---- Markets ----
+    const marketData = [
+      { name: "Miami Beach", sub: "Barrier Island · Oceanfront", badge: "SIGNATURE", slotId: "market-miami-beach", placeholder: "Miami Beach oceanfront tower", priceBand: "$1.2M – $40M", note: "North Bay Road estates, La Gorce, and the oceanfront towers along Collins. Deepwater dockage and the shortest run to Government Cut." },
+      { name: "Sunny Isles Beach", sub: "Vertical Living · Direct Ocean", badge: "TOWERS", slotId: "market-sunny-isles", placeholder: "Sunny Isles Beach skyline", priceBand: "$900K – $25M", note: "A skyline of branded residences on a two-mile stretch of sand. The strongest inventory of new-construction sky residences in the county." },
+      { name: "Coral Gables", sub: "Canopy Streets · Historic", badge: "HERITAGE", slotId: "market-coral-gables", placeholder: "Coral Gables tree-lined street", priceBand: "$1M – $30M", note: "Mediterranean architecture under a banyan canopy, Cocoplum's gated waterfront, and the county's most protected historic districts." },
+      { name: "Key Biscayne", sub: "Island Village · Gated", badge: "PRIVATE", slotId: "market-key-biscayne", placeholder: "Key Biscayne beach and palms", priceBand: "$1.5M – $35M", note: "A causeway-length from Brickell and a world away. Village-scale living, tennis, and a resident-only rhythm to the island." },
+      { name: "Bal Harbour", sub: "Discretion · Yacht Access", badge: "QUIET", slotId: "market-bal-harbour", placeholder: "Bal Harbour waterfront residence", priceBand: "$1.8M – $50M", note: "Ninety-six acres of restraint. Full-service oceanfront buildings, Bal Harbour Shops, and the most discreet closings in the market." },
+      { name: "Coconut Grove", sub: "Bayfront · Sailing", badge: "GROVE", slotId: "market-coconut-grove", placeholder: "Coconut Grove bayfront marina", priceBand: "$800K – $28M", note: "Miami's oldest neighborhood — sailing clubs, hardwood hammock, and a new generation of boutique waterfront buildings." },
+      { name: "Aventura", sub: "Intracoastal · Country Club", badge: "FAMILY", slotId: "market-aventura", placeholder: "Aventura intracoastal towers", priceBand: "$500K – $12M", note: "Intracoastal frontage, a walkable core, and one of the strongest public-school draws in northeast Miami-Dade." },
+      { name: "Fort Lauderdale", sub: "Las Olas Isles · Deepwater", badge: "YACHTING", slotId: "market-fort-lauderdale", placeholder: "Las Olas Isles waterfront homes", priceBand: "$900K – $30M", note: "The yachting capital. Las Olas Isles, Rio Vista, and Harbor Beach — where dockage often outvalues the house behind it." },
+      { name: "Palmetto Bay", sub: "Acreage · South Dade", badge: "ESTATE", slotId: "market-palmetto-bay", placeholder: "Palmetto Bay estate with acreage", priceBand: "$700K – $9M", note: "Half-acre-and-up lots, mature avocado and mango, and the quiet estate pockets buyers discover after they've priced the Gables." }
+    ];
+    const activeMarket = this.state.market;
+    const markets = marketData.map(m => {
+      const on = activeMarket === m.name;
+      return {
+        ...m,
+        cta: on ? "Filtering" : "View listings",
+        cardStyle: "display:block;color:inherit;background:" + (on ? "rgba(211,175,55,.07)" : "var(--ink-2)") +
+          ";border:1px solid " + (on ? "var(--gold)" : "rgba(211,175,55,.18)") + ";overflow:hidden",
+        badgeStyle: "position:absolute;top:18px;left:18px;z-index:2;pointer-events:none;font-size:11px;font-weight:700;letter-spacing:.16em;padding:7px 13px;background:" +
+          (on ? "var(--gold)" : "rgba(9,10,12,.72)") + ";color:" + (on ? "#090A0C" : "#fff"),
+        select: e => { if (e && e.preventDefault) e.preventDefault(); this.selectMarket(m.name); }
+      };
+    });
+
+    const chipNames = ["All Markets", ...marketData.map(m => m.name)];
+    const marketChips = chipNames.map(name => {
+      const on = activeMarket === name;
+      return {
+        name,
+        style: "font-family:'Raleway',sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:13px 20px;cursor:pointer;border:1px solid " +
+          (on ? "var(--gold)" : "rgba(9,10,12,.2)") + ";background:" + (on ? "var(--gold)" : "transparent") +
+          ";color:" + (on ? "#090A0C" : "rgba(9,10,12,.62)"),
+        select: () => { if (name === "All Markets") { this.setState({ market: "All Markets", showAll: false }); this.scheduleFetch(0); } else this.selectMarket(name); }
+      };
+    });
+
+    // ---- Listings ----
+    const allResults = this.state.results || [];
+    const showAll = this.state.showAll;
+    const results = showAll ? allResults : allResults.slice(0, 6);
+    const hasMore = allResults.length > 6;
+    const loading = this.state.loading, error = this.state.error, total = this.state.total;
+    const filtersOn = !!(this.state.q || this.state.ftype !== "Any Type" || this.state.fprice !== "Any Price" || this.state.fbeds !== "Any Beds" || activeMarket !== "All Markets");
+    const scope = activeMarket === "All Markets" ? "across South Florida" : "in " + activeMarket;
+    const resultLabel = loading
+      ? "Searching MIAMIRE IDX…"
+      : (Number(total).toLocaleString() + (total === 1 ? " active residence " : " active residences ") + scope);
+
+    const rootStyle = "background:#090A0C;display:flex;flex-direction:column;--gold:" + this.state.accent;
+    const panelStyle = "position:fixed;top:0;right:0;bottom:0;width:330px;background:#0B0C0E;border-left:1px solid rgba(211,175,55,.3);box-shadow:-20px 0 60px rgba(0,0,0,.6);z-index:9000;padding:28px 24px;overflow-y:auto;transition:transform .3s;transform:translateX(" + (this.state.panelOpen ? "0" : "105%") + ")";
+
+    // ---- Process ----
+    const stepData = [
+      { num: "01", title: "Positioning", tag: "Weeks 1–2", body: "Before a single photograph is taken, we define the story the property tells and the buyer it is told to. Pricing follows positioning — never the reverse.", items: ["Comparable analysis", "Buyer profiling", "Pricing strategy"] },
+      { num: "02", title: "Presentation", tag: "Weeks 2–4", body: "Architectural photography at the right hour, cinematic film, drone work cleared for the coastline, and a print piece that earns a place on the table.", items: ["Editorial photography", "Cinematic film", "Print collateral"] },
+      { num: "03", title: "Placement", tag: "Launch", body: "National syndication across premier publications, targeted digital campaigns, and a private network of advisors who represent the buyers who matter.", items: ["National syndication", "Private network", "Targeted media"] },
+      { num: "04", title: "Performance", tag: "Contract to close", body: "Negotiation, inspection strategy, appraisal defense, and a closing calendar managed to the day — with weekly written reporting throughout.", items: ["Negotiation", "Appraisal defense", "Weekly reporting"] }
+    ];
+    const steps = stepData.map((st, i) => ({
+      ...st,
+      numColor: i === 0 ? "var(--gold)" : "rgba(9,10,12,.22)",
+      rowStyle: "border-top:1px solid rgba(9,10,12,.14)" + (i === stepData.length - 1 ? ";border-bottom:1px solid rgba(9,10,12,.14)" : "")
+    }));
+
+    return {
+      blocks, rootStyle, panelStyle, editSections, accents, textThemes,
+      togglePanel: () => this.setState(s => ({ panelOpen: !s.panelOpen })),
+
+      showMarkets: p.showMarkets ?? true,
+      showIntelligence: p.showIntelligence ?? true,
+      showProcess: p.showProcess ?? true,
+      showJournal: p.showJournal ?? true,
+
+      markets, marketChips, marketCount: String(marketData.length),
+
+      filtered: results, resultLabel, filtersOn, loading, error,
+      noResults: !loading && !error && results.length === 0,
+      hasMore, showAll,
+      viewAllLabel: showAll ? "Show fewer" : "View all " + allResults.length + " residences",
+      toggleAll: () => this.setState(s => ({ showAll: !s.showAll })),
+
+      q: this.state.q, ftype: this.state.ftype, fprice: this.state.fprice, fbeds: this.state.fbeds,
+      typeOpts: ["Any Type", "Single Family Residence", "Condominium", "Townhouse", "Villa", "Land"],
+      priceOpts: ["Any Price", "Under $1M", "$1M – $3M", "$3M – $10M", "$10M+"],
+      bedsOpts: ["Any Beds", "1+", "2+", "3+", "4+", "5+"],
+      onQ: e => { this.setState({ q: e.target.value }); this.scheduleFetch(); },
+      onType: e => { this.setState({ ftype: e.target.value }); this.scheduleFetch(0); },
+      onPrice: e => { this.setState({ fprice: e.target.value }); this.scheduleFetch(0); },
+      onBeds: e => { this.setState({ fbeds: e.target.value }); this.scheduleFetch(0); },
+      clearFilters: e => {
+        if (e && e.preventDefault) e.preventDefault();
+        this.setState({ q: "", ftype: "Any Type", fprice: "Any Price", fbeds: "Any Beds", market: "All Markets", showAll: false });
+        this.scheduleFetch(0);
+      },
+
+      principles: [
+        { title: "Typography, then photography", body: "The story leads. Images support the narrative rather than shouting over it — the same discipline a magazine applies to a cover.", icon: icon("M4 7V4h16v3", "M9 20h6", "M12 4v16") },
+        { title: "One message per room", body: "A property is presented the way it is experienced: one clear idea at a time, with the white space required to let it land.", icon: icon("M3 3h7v7H3z", "M14 3h7v7h-7z", "M14 14h7v7h-7z", "M3 14h7v7H3z") },
+        { title: "Restraint as a signal", body: "Gold is used sparingly — a divider, a rule, a single word. Restraint is what separates a luxury brand from an advertisement for one.", icon: icon("M12 2v20", "M2 12h20", "m5 5 14 14", "m19 5-14 14") }
+      ],
+
+      stats: [
+        { n: "$1.42M", label: "Median Waterfront", sub: "Miami-Dade & Broward", color: "var(--gold)" },
+        { n: "38", label: "Avg. Days on Market", sub: "Luxury segment", color: "#fff" },
+        { n: "98.2%", label: "List-to-Sale Ratio", sub: "Represented listings", color: "#fff" },
+        { n: "$825M", label: "Annual Volume", sub: "Brokerage-wide", color: "var(--gold)" },
+        { n: "9", label: "Coastal Markets", sub: "Actively covered", color: "#fff" },
+        { n: "11", label: "Years Advising", sub: "Since 2013", color: "#fff" }
+      ],
+
+      steps,
+
+      credentials: [
+        { n: "11", label: "Years in Practice" },
+        { n: "$6B", label: "Lifetime Volume" },
+        { n: "2,000+", label: "Five-Star Reviews" }
+      ],
+
+      articles: [
+        { slotId: "journal-1", placeholder: "Seawall / dock inspection photo", badge: "DUE DILIGENCE", date: "August 2026", read: "6 min read", title: "What a Seawall Report Actually Tells You", excerpt: "The single line item that moves waterfront negotiations more than any inspection finding — and how to read it before you write the offer." },
+        { slotId: "journal-2", placeholder: "Condo tower / market chart", badge: "MARKET UPDATE", date: "July 2026", read: "8 min read", title: "Milestone Inspections Are Repricing the Coastline", excerpt: "Reserve studies and structural milestones have split the condo market in two. Where the discounts are real, and where they are a trap." },
+        { slotId: "journal-3", placeholder: "Sky residence interior at dusk", badge: "BUYER GUIDE", date: "June 2026", read: "5 min read", title: "Buying Pre-Construction Without Buying a Rendering", excerpt: "Deposit schedules, developer track records, and the contract clauses that decide whether you close on what you were shown." }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
