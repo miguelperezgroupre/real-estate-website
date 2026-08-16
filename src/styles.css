@@ -1,0 +1,31 @@
+/* Scoped to the experience mount — the rest of index.html is untouched. */
+
+#sfe-experience {
+  position: relative;
+  display: block;
+  background: #111111;
+}
+
+/* Shown only when WebGL is unavailable: a still, branded panel rather than an
+   empty hole. main.tsx clears the attribute once the canvas mounts. */
+#sfe-experience[data-fallback] {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 6vw 16vh;
+  background:
+    radial-gradient(120% 90% at 50% 30%, rgba(15, 108, 115, 0.28) 0%, rgba(17, 17, 17, 0) 60%),
+    linear-gradient(180deg, #111111 0%, #16232a 55%, #111111 100%);
+}
+
+#sfe-experience canvas {
+  display: block;
+  touch-action: pan-y;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #sfe-experience * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

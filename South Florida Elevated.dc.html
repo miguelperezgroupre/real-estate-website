@@ -19,6 +19,11 @@
 <link rel="stylesheet" href="_ds/south-florida-elevated-fc857563-04fd-4600-9624-7772ac80c6a5/styles.css">
 <script src="_ds/south-florida-elevated-fc857563-04fd-4600-9624-7772ac80c6a5/_ds_bundle.js"></script>
 <script src="./image-slot.js"></script>
+<!-- Cinematic 3D sequence. Built from src/ by Vite into assets/experience/;
+     the bundle is committed so this page stays statically hostable. It mounts
+     into #sfe-experience below and manages that subtree itself. -->
+<link rel="stylesheet" href="assets/experience/experience.css">
+<script type="module" src="assets/experience/experience.js"></script>
 <style>
   html { scroll-behavior: smooth; }
   body { margin: 0; background: #111111; color: #FFF4E5; font-family: 'Cairo', sans-serif; -webkit-font-smoothing: antialiased; }
@@ -70,6 +75,13 @@
       <a href="#contact" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">Contact</a>
     </div>
   </sc-if>
+
+  <!-- CINEMATIC 3D SEQUENCE — WebGL opening movement.
+       Rendered by assets/experience/experience.js into this element. Left
+       empty in the template on purpose: the DC runtime renders it childless,
+       so React never reconciles away the canvas mounted inside it.
+       data-fallback shows a branded still until WebGL initialises. -->
+  <div id="sfe-experience" data-fallback></div>
 
   <section id="top" data-sfe-hero data-screen-label="Hero" style="position:relative;height:240vh">
     <div style="position:sticky;top:0;height:100vh;overflow:hidden;z-index:1">
