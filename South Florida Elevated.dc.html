@@ -92,7 +92,7 @@
       <div data-sfe-heromedia style="position:absolute;inset:-8%;transform:scale(1);will-change:transform;backface-visibility:hidden">
         <image-slot id="hero-bg" shape="rect" fit="cover" placeholder="Drop the hero still — Miami skyline / Biscayne Bay at sunset (also the video poster)"></image-slot>
         <video data-sfe-herovideo muted loop playsinline autoplay preload="metadata" aria-hidden="true"
-               style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:0;transition:opacity 1.1s ease;pointer-events:none"></video>
+               poster="assets/hero-poster.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:0;transition:opacity 1.1s ease;pointer-events:none"></video>
       </div>
 
       <!-- Atmospheric depth. Deep-onyx top/bottom for type legibility, a whisper of
@@ -609,8 +609,8 @@ const ease = (t) => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 // else is already wired. Empty means the image-slot carries the hero alone.
 // Expected: ~8–12s silent loop, H.264 MP4 (+ WebM), long edge 1920, upright,
 // no recording UI in frame. See assets/README-hero-video.md.
-const HERO_VIDEO_SRC = "";
-const HERO_VIDEO_SRC_WEBM = "";
+const HERO_VIDEO_SRC = "assets/hero-south-florida.mp4";
+const HERO_VIDEO_SRC_WEBM = "assets/hero-south-florida.webm";
 
 class Component extends DCLogic {
   state = {

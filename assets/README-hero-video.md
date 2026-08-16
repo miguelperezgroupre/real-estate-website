@@ -1,25 +1,43 @@
 # Hero film — `South Florida Elevated.dc.html`
 
-The hero is fully built and wired. It needs one thing: the optimised video.
+The hero is built, wired and live.
 
-## Wiring it up
+## Wiring
 
-In the `<script type="text/x-dc">` block, set:
+In the `<script type="text/x-dc">` block:
 
 ```js
 const HERO_VIDEO_SRC      = "assets/hero-south-florida.mp4";
-const HERO_VIDEO_SRC_WEBM = "assets/hero-south-florida.webm";  // optional
+const HERO_VIDEO_SRC_WEBM = "assets/hero-south-florida.webm";
 ```
 
-Both are empty by default, which is why the hero currently renders from the
-`hero-bg` image-slot alone and the console stays clean. Setting `HERO_VIDEO_SRC`
-is the only change required — the media layer, scroll choreography, poster
-fallback, reduced-motion path and mobile tuning are already in place.
+Set either to `""` to fall back to the `hero-bg` image-slot alone. The
+`<video>` reveals itself on `canplay` and stays hidden on `error`, so a
+missing or slow asset degrades to the still rather than to a black
+rectangle.
 
-The `<video>` reveals itself on `canplay` and stays hidden on `error`, so a
-missing or slow asset degrades to the still rather than to a black rectangle.
+## Shipped
 
-## Blocked: the clip supplied so far is not licensed
+`hero-south-florida.mp4` (2.7 MB, H.264) + `hero-south-florida.webm`
+(2.0 MB, VP9) + `hero-poster.jpg`, wired via `HERO_VIDEO_SRC` /
+`HERO_VIDEO_SRC_WEBM`. Encoded from the undistorted 720x1280 original — not
+the 800x1200 ezgif resize, which changed the aspect from 9:16 to 2:3 and
+stretched the picture 1.19x horizontally while adding no detail.
+
+Verified in headless Chromium: canplay fires, readyState 4, 720x1280,
+playback advancing, opacity reveal firing. Note that Chromium ships without
+an H.264 decoder, so the WebM is what made that verification possible — it
+is also ~27% smaller and is listed first in the source order.
+
+Known limitation: the source is 720px wide, so a full-bleed desktop hero
+upscales it ~2.4-2.7x under object-fit: cover and keeps only ~35% of the
+frame. It is a near-perfect fit on mobile (portrait to portrait, no
+upscale). If a higher-resolution master turns up, re-run the pipeline below
+and nothing else needs to change.
+
+Provenance is the owner's to confirm; it carries no attribution mark.
+
+## Earlier clips: not licensed, not used
 
 `south_florida_motion_final.mov` (Aug 2026) is aerial drone footage of South
 Beach, Biscayne Bay and the marina, carrying a burned-in `@YonnBurgos`
