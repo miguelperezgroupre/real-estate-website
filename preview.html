@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>South Florida Elevated — 3D sequence preview</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Cairo:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/experience/experience.css">
+<style>
+  body { margin:0; background:#111111; }
+  .note { position:fixed; z-index:60; top:12px; right:12px; font:11px/1.5 Cairo,system-ui,sans-serif;
+          letter-spacing:.14em; text-transform:uppercase; color:rgba(255,244,229,.5);
+          border:1px solid rgba(255,244,229,.18); padding:8px 12px; pointer-events:none; }
+  .after { min-height:70vh; background:#111111; color:#FFF4E5; padding:12vh 6vw;
+           font-family:'Instrument Serif',Georgia,serif; font-size:clamp(28px,4vw,56px);
+           font-style:italic; line-height:1.2; }
+</style>
+</head>
+<body>
+<!--
+  DEVELOPMENT PREVIEW HARNESS — not part of the site.
+
+  "South Florida Elevated.dc.html" is a Design Component: it only mounts inside
+  the Claude Design editor, so it cannot be opened directly in a browser. This
+  page loads the same built bundle standalone so the 3D sequence can be scrolled,
+  profiled and screenshotted locally.
+
+      npm start   →   http://localhost:8000/preview.html
+      add ?debug  →   camera / model / lighting / fps inspector (dev builds)
+
+  The production mount lives in the .dc.html; this file is a convenience only
+  and can be deleted without affecting the site.
+-->
+<div class="note">Preview harness · not the site</div>
+<div id="sfe-experience" data-fallback></div>
+<div class="after">Miami · Sunny Isles · Brickell · Fort Lauderdale</div>
+<script type="module" src="assets/experience/experience.js"></script>
+</body>
+</html>
