@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Miguel Perez | South Florida Luxury Real Estate</title>
+<meta name="description" content="Miguel Perez provides elevated luxury real estate representation across Miami, Fort Lauderdale, and Palm Beach, specializing in waterfront homes, luxury condos, new developments, and relocation.">
+<meta property="og:title" content="Miguel Perez | South Florida Luxury Real Estate">
+<meta property="og:description" content="Extraordinary Homes. Exceptional Results. Elevated representation across Miami, Fort Lauderdale, and Palm Beach.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Cairo:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="_ds/south-florida-elevated-fc857563-04fd-4600-9624-7772ac80c6a5/styles.css">
+<script src="_ds/south-florida-elevated-fc857563-04fd-4600-9624-7772ac80c6a5/_ds_bundle.js"></script>
+<script src="./image-slot.js"></script>
+<!-- Cinematic 3D sequence. Built from src/ by Vite into assets/experience/;
+     the bundle is committed so this page stays statically hostable. It mounts
+     into #sfe-experience below and manages that subtree itself. -->
+<link rel="stylesheet" href="assets/experience/experience.css">
+<script type="module" src="assets/experience/experience.js"></script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #111111; color: #FFF4E5; font-family: 'Cairo', sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #D9B382; text-decoration: none; }
+  a:hover { color: #FFF4E5; }
+  input, textarea, button { font-family: inherit; }
+  input::placeholder, textarea::placeholder { color: rgba(255,244,229,0.34); }
+  ::selection { background: #D9B382; color: #111111; }
+  @media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+</style>
+</helmet>
+
+<div style="position:relative;background:#111111;overflow-x:hidden">
+
+  <div data-sfe-cursor style="position:fixed;top:0;left:0;width:8px;height:8px;border-radius:50%;background:#D9B382;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .35s cubic-bezier(.22,.61,.36,1),height .35s cubic-bezier(.22,.61,.36,1),background .35s ease,opacity .3s ease;opacity:0;display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:.18em;color:#111111;overflow:hidden"></div>
+
+  <nav data-sfe-nav style="position:fixed;top:0;left:0;right:0;z-index:900;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 5%;background:transparent;border-bottom:1px solid rgba(255,244,229,0);transition:background .5s cubic-bezier(.4,0,.2,1),backdrop-filter .5s ease,padding .5s ease,border-color .5s ease">
+    <a href="#top" style="display:flex;flex-direction:column;gap:2px;color:#FFF4E5">
+      <span style="font-family:'Instrument Serif',serif;font-size:20px;letter-spacing:.02em;line-height:1">South Florida Elevated</span>
+      <span style="font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#D9B382">Miguel Perez</span>
+    </a>
+    <div style="display:none;gap:30px;align-items:center" data-sfe-navlinks>
+      <a href="#collection" style="font-size:14px;color:#FFF4E5;opacity:.85">Buy</a>
+      <a href="#valuation" style="font-size:14px;color:#FFF4E5;opacity:.85">Sell</a>
+      <a href="#map" style="font-size:14px;color:#FFF4E5;opacity:.85">Communities</a>
+      <a href="#developments" style="font-size:14px;color:#FFF4E5;opacity:.85">New Developments</a>
+      <a href="#ai" style="font-size:14px;color:#FFF4E5;opacity:.85">AI Experience</a>
+      <a href="#market" style="font-size:14px;color:#FFF4E5;opacity:.85">Market Reports</a>
+      <a href="#about" style="font-size:14px;color:#FFF4E5;opacity:.85">About</a>
+      <a href="#contact" style="font-size:14px;color:#FFF4E5;opacity:.85">Contact</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:22px">
+      <a href="tel:+17864601023" style="font-size:14px;color:#FFF4E5;letter-spacing:.02em">786-460-1023</a>
+      <a href="#contact" data-cursor="ASK" style="display:none;border:1px solid #D9B382;color:#D9B382;font-size:11px;letter-spacing:.22em;padding:14px 26px;text-transform:uppercase" data-sfe-cta>Request Viewing</a>
+      <button type="button" onClick="{{ toggleMenu }}" data-sfe-burger style="background:none;border:1px solid rgba(255,244,229,.3);color:#FFF4E5;padding:10px 14px;font-size:11px;letter-spacing:.2em;cursor:pointer">MENU</button>
+    </div>
+  </nav>
+
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position:fixed;inset:0;z-index:950;background:#111111;display:flex;flex-direction:column;justify-content:center;padding:8vw;gap:6px">
+      <button type="button" onClick="{{ toggleMenu }}" style="position:absolute;top:26px;right:5%;background:none;border:1px solid rgba(255,244,229,.3);color:#FFF4E5;padding:10px 14px;font-size:11px;letter-spacing:.2em;cursor:pointer">CLOSE</button>
+      <a href="#collection" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">Buy</a>
+      <a href="#valuation" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">Sell</a>
+      <a href="#map" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">Communities</a>
+      <a href="#developments" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">New Developments</a>
+      <a href="#ai" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">AI Experience</a>
+      <a href="#market" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">Market Reports</a>
+      <a href="#about" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">About</a>
+      <a href="#contact" onClick="{{ toggleMenu }}" style="font-family:'Instrument Serif',serif;font-size:40px;color:#FFF4E5">Contact</a>
+    </div>
+  </sc-if>
+
+  <!-- CINEMATIC 3D SEQUENCE — WebGL opening movement.
+       Rendered by assets/experience/experience.js into this element. Left
+       empty in the template on purpose: the DC runtime renders it childless,
+       so React never reconciles away the canvas mounted inside it.
+       data-fallback shows a branded still until WebGL initialises. -->
+  <div id="sfe-experience" data-fallback></div>
+
+  <section id="top" data-sfe-hero data-screen-label="Hero" style="position:relative;height:240vh">
+    <div style="position:sticky;top:0;height:100vh;overflow:hidden;z-index:1">
+
+      <!-- MEDIA LAYER — image-slot is the poster/fallback and stays editor-fillable.
+           The video sits above it and only reveals itself once it can actually play,
+           so the hero is complete with or without the film. -->
+      <div data-sfe-heromedia style="position:absolute;inset:-8%;transform:scale(1);will-change:transform;backface-visibility:hidden">
+        <image-slot id="hero-bg" shape="rect" fit="cover" placeholder="Drop the hero still — Miami skyline / Biscayne Bay at sunset (also the video poster)"></image-slot>
+        <video data-sfe-herovideo muted loop playsinline autoplay preload="metadata" aria-hidden="true"
+               poster="assets/hero-poster.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:0;transition:opacity 1.1s ease;pointer-events:none"></video>
+      </div>
+
+      <!-- Atmospheric depth. Deep-onyx top/bottom for type legibility, a whisper of
+           Florida teal at the waterline. Deliberately light so the sunset stays itself. -->
+      <div data-sfe-heroscrim style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg, rgba(17,17,17,.72) 0%, rgba(22,48,61,.26) 44%, rgba(17,17,17,.84) 100%)"></div>
+      <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 80% at 50% 42%, rgba(0,0,0,0) 42%, rgba(0,0,0,.55) 100%)"></div>
+
+      <div data-sfe-herocopy style="position:absolute;left:5%;right:5%;bottom:16vh;pointer-events:none;transform-origin:0% 100%;will-change:transform,opacity">
+        <div data-sfe-heroeyebrow style="font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:#D9B382;margin-bottom:26px">Miguel Perez</div>
+        <h1 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(52px,9vw,158px);line-height:.88;letter-spacing:-.03em;color:#FFF4E5;margin:0 0 30px;text-wrap:balance">South Florida<br><em style="font-style:italic">Elevated</em></h1>
+        <div data-sfe-herosub>
+          <div style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,244,229,.72);margin-bottom:34px">Miami &middot; Sunny Isles &middot; Fort Lauderdale</div>
+          <div style="display:flex;flex-wrap:wrap;gap:16px;pointer-events:auto">
+            <a href="#collection" data-cursor="VIEW" style="display:inline-flex;align-items:center;gap:14px;background:#D9B382;color:#111111;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Explore South Florida <span>&#8594;</span></a>
+            <a href="#contact" style="display:inline-flex;align-items:center;gap:14px;border:1px solid rgba(255,244,229,.4);color:#FFF4E5;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Schedule Consultation</a>
+          </div>
+        </div>
+      </div>
+
+      <div data-sfe-heroindicator style="position:absolute;left:50%;bottom:34px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;pointer-events:none;will-change:opacity">
+        <span style="font-size:10px;letter-spacing:.34em;color:rgba(255,244,229,.5)">SCROLL</span>
+        <span style="width:1px;height:54px;background:linear-gradient(180deg,#D9B382,rgba(217,179,130,0))"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL HANDOFF — rises over the hero rather than butting against it.
+       Negative margin puts it inside the hero's final scroll phase; z-index lifts
+       it above the sticky viewport so the hero is covered, not cut. -->
+  <section data-sfe-overlap data-screen-label="South Florida" style="position:relative;z-index:2;margin-top:-50vh;background:#111111;padding:clamp(96px,13vw,190px) 5% clamp(80px,10vw,140px);border-radius:28px 28px 0 0;box-shadow:0 -60px 120px rgba(17,17,17,.92);will-change:transform">
+    <div style="max-width:1180px;margin:0 auto">
+      <div data-reveal style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#D9B382;margin-bottom:30px">South Florida</div>
+      <h2 data-reveal style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(38px,5.6vw,92px);line-height:1.04;letter-spacing:-.02em;margin:0 0 clamp(56px,7vw,96px);color:#FFF4E5;max-width:20ch;text-wrap:balance">A different perspective on where you <em style="font-style:italic">live</em>, invest, and move.</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:rgba(255,244,229,.14);border-top:1px solid rgba(255,244,229,.14);border-bottom:1px solid rgba(255,244,229,.14)">
+        <sc-for list="{{ overlapPlaces }}" as="pl" hint-placeholder-count="4">
+          <a href="#map" data-reveal data-cursor="VIEW" style="background:#111111;display:block;padding:clamp(30px,3.4vw,46px) 4px;color:inherit">
+            <div style="font-size:10px;letter-spacing:.26em;color:rgba(255,244,229,.42);margin-bottom:14px">{{ pl.n }}</div>
+            <div style="font-family:'Instrument Serif',serif;font-size:clamp(24px,2.5vw,34px);line-height:1.1;color:#FFF4E5">{{ pl.name }}</div>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai" data-screen-label="AI Property Search" style="position:relative;background:#111111;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:1180px;margin:0 auto;text-align:center">
+      <div data-reveal style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#D9B382;margin-bottom:28px">AI Property Search</div>
+      <h2 data-reveal style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(42px,6.4vw,104px);line-height:.95;letter-spacing:-.02em;margin:0 0 26px;color:#FFF4E5">Describe Your <em style="font-style:italic;color:#D9B382">Dream Home</em></h2>
+      <p data-reveal style="max-width:640px;margin:0 auto 56px;font-size:17px;line-height:1.75;color:rgba(255,244,229,.66)">Tell Miguel AI exactly what you're looking for in plain language. Instantly surface South Florida homes that match.</p>
+
+      <div data-reveal style="display:flex;flex-wrap:wrap;align-items:stretch;gap:0;border-bottom:1px solid rgba(255,244,229,.22);text-align:left">
+        <textarea rows="2" value="{{ query }}" onChange="{{ onQuery }}" placeholder="I am looking for a waterfront home in Fort Lauderdale with 4 bedrooms, a private dock, and a pool under $5M." style="flex:1 1 460px;min-width:0;background:transparent;border:none;outline:none;resize:none;color:#FFF4E5;font-size:19px;line-height:1.6;padding:22px 16px 22px 0"></textarea>
+        <button type="button" onClick="{{ onSearch }}" data-cursor="ASK" style="align-self:center;background:#D9B382;color:#111111;border:none;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 38px;cursor:pointer">Search &#8594;</button>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px">
+        <sc-for list="{{ prompts }}" as="p" hint-placeholder-count="3">
+          <button type="button" onClick="{{ p.use }}" style="background:transparent;border:1px solid rgba(255,244,229,.16);color:rgba(255,244,229,.62);font-size:12px;letter-spacing:.04em;padding:10px 16px;cursor:pointer">{{ p.text }}</button>
+        </sc-for>
+      </div>
+
+      <sc-if value="{{ isWorking }}" hint-placeholder-val="{{ false }}">
+        <div style="margin-top:60px;display:flex;align-items:center;justify-content:center;gap:16px">
+          <span style="width:6px;height:6px;border-radius:50%;background:#D9B382"></span>
+          <span style="font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,244,229,.7)">{{ statusText }}</span>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ hasResults }}" hint-placeholder-val="{{ false }}">
+        <div style="margin-top:64px;text-align:left">
+          <p style="font-size:16px;line-height:1.7;color:rgba(255,244,229,.72);max-width:760px;margin:0 0 34px">{{ aiSummary }}</p>
+          <div style="display:grid;gap:1px;background:rgba(255,244,229,.14);border-top:1px solid rgba(255,244,229,.14);border-bottom:1px solid rgba(255,244,229,.14)">
+            <sc-for list="{{ results }}" as="r" hint-placeholder-count="3">
+              <div onClick="{{ r.open }}" data-cursor="VIEW" style="background:#111111;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:18px;padding:28px 4px;cursor:pointer">
+                <div style="flex:1 1 320px">
+                  <div style="font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#D9B382;margin-bottom:10px">{{ r.tag }} &middot; {{ r.location }}</div>
+                  <div style="font-family:'Instrument Serif',serif;font-size:30px;line-height:1.1;color:#FFF4E5">{{ r.title }}</div>
+                </div>
+                <div style="display:flex;gap:26px;align-items:baseline;font-size:13px;color:rgba(255,244,229,.6)">
+                  <span>{{ r.beds }} BD</span><span>{{ r.baths }} BA</span><span>{{ r.sqft }} SF</span>
+                  <span style="font-family:'Instrument Serif',serif;font-size:26px;color:#FFF4E5">{{ r.price }}</span>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <p style="margin-top:22px;font-size:12px;color:rgba(255,244,229,.4)">Sample inventory shown for demonstration. Live MLS/IDX data is not yet connected.</p>
+        </div>
+      </sc-if>
+    </div>
+  </section>
+
+  <section id="collection" data-screen-label="Featured Listings" style="background:#FFF4E5;color:#111111;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:1600px;margin:0 auto">
+      <div data-reveal style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#B08C55;margin-bottom:26px">The Collection</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:end;margin-bottom:66px">
+        <h2 data-reveal style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,6.2vw,100px);line-height:.92;letter-spacing:-.02em;margin:0;color:#111111">Featured Listings</h2>
+        <p data-reveal style="font-size:17px;line-height:1.8;color:#5A7381;margin:0;max-width:520px;justify-self:end">A curated selection of South Florida's most extraordinary residences — represented with editorial precision and white-glove discretion.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:34px">
+        <article data-reveal onClick="{{ openLaGorce }}" data-cursor="VIEW" style="position:relative;aspect-ratio:4/5;overflow:hidden;cursor:pointer;background:#16303D">
+          <image-slot id="listing-1" shape="rect" fit="cover" placeholder="Drop listing photo — La Gorce Island Waterfront"></image-slot>
+          <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(17,17,17,.30) 0%,rgba(17,17,17,0) 34%,rgba(17,17,17,.86) 100%)"></div>
+          <div style="position:absolute;top:26px;left:26px;background:#D9B382;color:#111111;font-size:10px;letter-spacing:.24em;padding:9px 14px;pointer-events:none">WATERFRONT</div>
+          <div style="position:absolute;left:30px;right:30px;bottom:30px;pointer-events:none">
+            <div style="font-size:10px;letter-spacing:.26em;color:rgba(255,244,229,.72);margin-bottom:12px">MIAMI BEACH, FL</div>
+            <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(30px,3vw,46px);line-height:1;color:#FFF4E5;margin:0 0 22px">La Gorce Island Waterfront</h3>
+            <div style="height:1px;background:rgba(255,244,229,.28);margin-bottom:18px"></div>
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:14px">
+              <span style="font-family:'Instrument Serif',serif;font-size:30px;color:#FFF4E5">$18,500,000</span>
+              <span style="font-size:12px;letter-spacing:.14em;color:rgba(255,244,229,.72)">6 BED &nbsp; 8 BATH &nbsp; 12,400 SQ FT</span>
+            </div>
+          </div>
+        </article>
+
+        <article data-reveal onClick="{{ openPalmBeach }}" data-cursor="VIEW" style="position:relative;aspect-ratio:4/5;overflow:hidden;cursor:pointer;background:#16303D">
+          <image-slot id="listing-2" shape="rect" fit="cover" placeholder="Drop listing photo — Palm Beach Oceanfront Estate"></image-slot>
+          <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(17,17,17,.30) 0%,rgba(17,17,17,0) 34%,rgba(17,17,17,.86) 100%)"></div>
+          <div style="position:absolute;top:26px;left:26px;background:#D9B382;color:#111111;font-size:10px;letter-spacing:.24em;padding:9px 14px;pointer-events:none">OCEANFRONT</div>
+          <div style="position:absolute;left:30px;right:30px;bottom:30px;pointer-events:none">
+            <div style="font-size:10px;letter-spacing:.26em;color:rgba(255,244,229,.72);margin-bottom:12px">PALM BEACH, FL</div>
+            <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(30px,3vw,46px);line-height:1;color:#FFF4E5;margin:0 0 22px">Palm Beach Oceanfront Estate</h3>
+            <div style="height:1px;background:rgba(255,244,229,.28);margin-bottom:18px"></div>
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:14px">
+              <span style="font-family:'Instrument Serif',serif;font-size:30px;color:#FFF4E5">$32,750,000</span>
+              <span style="font-size:12px;letter-spacing:.14em;color:rgba(255,244,229,.72)">7 BED &nbsp; 10 BATH &nbsp; 16,200 SQ FT</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Lifestyle Collections" style="background:#111111;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:1600px;margin:0 auto">
+      <div data-reveal style="text-align:center;margin-bottom:70px">
+        <div style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#D9B382;margin-bottom:24px">Lifestyle Collections</div>
+        <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,6.4vw,104px);line-height:.95;margin:0;color:#FFF4E5">Live By Design</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:56px;align-items:center">
+        <div style="position:relative;aspect-ratio:3/4;overflow:hidden;background:#16303D">
+          <div style="position:absolute;inset:0;opacity:{{ opC1 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="collection-1" shape="rect" fit="cover" placeholder="Waterfront Living"></image-slot></div>
+          <div style="position:absolute;inset:0;opacity:{{ opC2 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="collection-2" shape="rect" fit="cover" placeholder="Luxury Condos"></image-slot></div>
+          <div style="position:absolute;inset:0;opacity:{{ opC3 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="collection-3" shape="rect" fit="cover" placeholder="Beachfront Estates"></image-slot></div>
+          <div style="position:absolute;inset:0;opacity:{{ opC4 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="collection-4" shape="rect" fit="cover" placeholder="Golf Communities"></image-slot></div>
+          <div style="position:absolute;inset:0;opacity:{{ opC5 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="collection-5" shape="rect" fit="cover" placeholder="Private Islands"></image-slot></div>
+          <div style="position:absolute;inset:0;opacity:{{ opC6 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="collection-6" shape="rect" fit="cover" placeholder="Boating Lifestyle"></image-slot></div>
+          <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(17,17,17,0) 45%,rgba(17,17,17,.88) 100%)"></div>
+          <div style="position:absolute;left:34px;right:34px;bottom:34px;pointer-events:none">
+            <div style="font-size:10px;letter-spacing:.28em;color:#D9B382;margin-bottom:12px">{{ collectionCount }} LISTINGS</div>
+            <div style="font-family:'Instrument Serif',serif;font-size:clamp(30px,3.4vw,52px);line-height:1;color:#FFF4E5">{{ collectionName }}</div>
+            <p style="font-size:15px;line-height:1.7;color:rgba(255,244,229,.7);margin:16px 0 0;max-width:420px">{{ collectionDesc }}</p>
+          </div>
+        </div>
+        <div>
+          <sc-for list="{{ collections }}" as="c" hint-placeholder-count="6">
+            <div onMouseEnter="{{ c.select }}" onClick="{{ c.select }}" data-cursor="VIEW" style="display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:26px 0;border-bottom:1px solid rgba(255,244,229,.14);cursor:pointer">
+              <span style="font-family:'Instrument Serif',serif;font-size:clamp(26px,2.6vw,40px);line-height:1;color:{{ c.color }};transition:color .4s ease">{{ c.name }}</span>
+              <span style="font-size:12px;letter-spacing:.2em;color:{{ c.num }}">{{ c.index }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="map" data-screen-label="Map" style="background:#16303D;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:1600px;margin:0 auto">
+      <div data-reveal style="text-align:center;margin-bottom:70px">
+        <div style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#D9B382;margin-bottom:24px">The Cartographer</div>
+        <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(42px,6vw,96px);line-height:.95;margin:0 0 24px;color:#FFF4E5">South Florida, Mapped</h2>
+        <p style="max-width:560px;margin:0 auto;font-size:17px;line-height:1.75;color:rgba(255,244,229,.62)">Explore the region's most sought-after communities. Select a pin to reveal its market report.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:34px;align-items:stretch">
+        <div style="position:relative;aspect-ratio:1/1.05;background:#111C22;border:1px solid rgba(255,244,229,.12);overflow:hidden">
+          <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,244,229,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,244,229,.05) 1px,transparent 1px);background-size:9% 9%"></div>
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%">
+            <polyline points="{{ coastline }}" fill="none" stroke="#285C70" stroke-width="0.7" opacity="0.85"></polyline>
+            <polyline points="{{ coastline }}" fill="none" stroke="#5A7381" stroke-width="2.4" opacity="0.16"></polyline>
+          </svg>
+          <sc-for list="{{ communities }}" as="c" hint-placeholder-count="12">
+            <button type="button" onClick="{{ c.select }}" style="position:absolute;left:{{ c.x }}%;top:{{ c.y }}%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;background:none;border:none;padding:6px;cursor:pointer">
+              <span style="width:{{ c.dot }};height:{{ c.dot }};border-radius:50%;background:{{ c.fill }};border:1px solid #D9B382;box-shadow:{{ c.glow }};transition:all .4s ease;display:block"></span>
+              <span style="font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:{{ c.label }};white-space:nowrap;transition:color .4s ease">{{ c.name }}</span>
+            </button>
+          </sc-for>
+        </div>
+        <div style="background:#111C22;border:1px solid rgba(255,244,229,.12);padding:clamp(28px,3vw,48px);display:flex;flex-direction:column;justify-content:center">
+          <div style="font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#D9B382;margin-bottom:16px">{{ areaCounty }}</div>
+          <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(34px,3.8vw,58px);line-height:1;margin:0 0 14px;color:#FFF4E5">{{ areaName }}</h3>
+          <p style="font-size:16px;line-height:1.75;color:rgba(255,244,229,.66);margin:0 0 34px">{{ areaProfile }}</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:rgba(255,244,229,.12);border:1px solid rgba(255,244,229,.12)">
+            <div style="background:#111C22;padding:20px"><div style="font-size:10px;letter-spacing:.2em;color:rgba(255,244,229,.5);margin-bottom:10px">AVG PRICE</div><div style="font-family:'Instrument Serif',serif;font-size:26px;color:#FFF4E5">{{ areaPrice }}</div></div>
+            <div style="background:#111C22;padding:20px"><div style="font-size:10px;letter-spacing:.2em;color:rgba(255,244,229,.5);margin-bottom:10px">ACTIVITY</div><div style="font-family:'Instrument Serif',serif;font-size:26px;color:#FFF4E5">{{ areaActivity }}</div></div>
+            <div style="background:#111C22;padding:20px"><div style="font-size:10px;letter-spacing:.2em;color:rgba(255,244,229,.5);margin-bottom:10px">INVENTORY</div><div style="font-family:'Instrument Serif',serif;font-size:26px;color:#FFF4E5">{{ areaInventory }}</div></div>
+            <div style="background:#111C22;padding:20px"><div style="font-size:10px;letter-spacing:.2em;color:rgba(255,244,229,.5);margin-bottom:10px">DAYS ON MARKET</div><div style="font-family:'Instrument Serif',serif;font-size:26px;color:#FFF4E5">{{ areaDom }}</div></div>
+          </div>
+          <a href="#contact" style="margin-top:34px;display:inline-flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#D9B382">Get the full report <span>&#8599;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="developments" data-screen-label="New Developments" style="background:#FFF4E5;color:#111111;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:1600px;margin:0 auto">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:end;margin-bottom:66px">
+        <div data-reveal>
+          <div style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#B08C55;margin-bottom:24px">New Developments</div>
+          <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,6.2vw,100px);line-height:.92;margin:0;color:#111111">Rising Icons</h2>
+        </div>
+        <p data-reveal style="font-size:17px;line-height:1.8;color:#5A7381;margin:0;max-width:520px;justify-self:end">The future of South Florida luxury — branded residences and landmark developments.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:56px;align-items:center">
+        <div style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#16303D">
+          <div style="position:absolute;inset:0;opacity:{{ opD1 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="dev-1" shape="rect" fit="cover" placeholder="Bentley Residences"></image-slot></div>
+          <div style="position:absolute;inset:0;opacity:{{ opD2 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="dev-2" shape="rect" fit="cover" placeholder="St. Regis Residences"></image-slot></div>
+          <div style="position:absolute;inset:0;opacity:{{ opD3 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="dev-3" shape="rect" fit="cover" placeholder="Villa Miami"></image-slot></div>
+          <div style="position:absolute;inset:0;opacity:{{ opD4 }};transition:opacity .8s cubic-bezier(.4,0,.2,1)"><image-slot id="dev-4" shape="rect" fit="cover" placeholder="Ombelle Residences"></image-slot></div>
+          <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(17,17,17,0) 48%,rgba(17,17,17,.86) 100%)"></div>
+          <div style="position:absolute;top:26px;left:26px;background:rgba(217,179,130,.92);color:#111111;font-size:10px;letter-spacing:.24em;padding:9px 14px;pointer-events:none">RESERVATIONS OPEN</div>
+          <div style="position:absolute;left:32px;right:32px;bottom:32px;pointer-events:none">
+            <div style="font-size:10px;letter-spacing:.26em;color:rgba(255,244,229,.72);margin-bottom:12px">{{ devLocation }}</div>
+            <div style="font-family:'Instrument Serif',serif;font-size:clamp(32px,3.6vw,56px);line-height:1;color:#FFF4E5">{{ devName }}</div>
+            <div style="display:flex;flex-wrap:wrap;gap:26px;margin-top:20px;font-size:13px;color:rgba(255,244,229,.74)"><span>Developer — {{ devDeveloper }}</span><span style="color:#D9B382">From {{ devPrice }}</span></div>
+          </div>
+        </div>
+        <div>
+          <sc-for list="{{ developments }}" as="d" hint-placeholder-count="4">
+            <div onMouseEnter="{{ d.select }}" onClick="{{ d.select }}" data-cursor="VIEW" style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 0;border-bottom:1px solid rgba(17,17,17,.14);cursor:pointer">
+              <div>
+                <div style="font-family:'Instrument Serif',serif;font-size:clamp(24px,2.4vw,36px);line-height:1.05;color:{{ d.color }};transition:color .4s ease">{{ d.name }}</div>
+                <div style="font-size:14px;color:#5A7381;margin-top:8px">{{ d.location }} &middot; From {{ d.price }}</div>
+              </div>
+              <span style="font-size:18px;color:{{ d.arrow }};transition:color .4s ease">&#8599;</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" data-screen-label="About Miguel" style="background:#111111;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:1600px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:clamp(40px,5vw,90px);align-items:start">
+      <div data-reveal data-sfe-portrait style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#16303D">
+        <image-slot id="portrait" shape="rect" fit="cover" placeholder="Drop Miguel's portrait"></image-slot>
+      </div>
+      <div>
+        <div data-reveal style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#D9B382;margin-bottom:24px">About Miguel</div>
+        <h2 data-reveal style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(42px,5.4vw,86px);line-height:.95;margin:0 0 34px;color:#FFF4E5">The Key to the Coast.</h2>
+        <p data-reveal style="font-size:17px;line-height:1.85;color:rgba(255,244,229,.7);margin:0 0 44px;max-width:640px">Miguel Perez is a luxury real estate advisor with Luxe Properties, specializing in waterfront homes, branded residences, and relocation across Miami-Dade, Broward, and Palm Beach counties. His practice is built on market fluency and discretion — representation that begins long before the first showing and continues well after closing.</p>
+        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:rgba(255,244,229,.14);border-top:1px solid rgba(255,244,229,.14);border-bottom:1px solid rgba(255,244,229,.14)">
+          <div style="background:#111111;padding:26px 4px"><div style="font-family:'Instrument Serif',serif;font-size:30px;color:#FFF4E5">SL3515849</div><div style="font-size:10px;letter-spacing:.22em;color:rgba(255,244,229,.5);margin-top:10px">FL LICENSE #</div></div>
+          <div style="background:#111111;padding:26px 4px"><div style="font-family:'Instrument Serif',serif;font-size:30px;color:#FFF4E5">Luxe Properties</div><div style="font-size:10px;letter-spacing:.22em;color:rgba(255,244,229,.5);margin-top:10px">BROKERAGE</div></div>
+          <div style="background:#111111;padding:26px 4px"><div style="font-family:'Instrument Serif',serif;font-size:30px;color:#FFF4E5">ABR&reg; &middot; SRS</div><div style="font-size:10px;letter-spacing:.22em;color:rgba(255,244,229,.5);margin-top:10px">PSA &middot; SFR&reg;</div></div>
+          <div style="background:#111111;padding:26px 4px"><div style="font-family:'Instrument Serif',serif;font-size:30px;color:#FFF4E5">Tri-County</div><div style="font-size:10px;letter-spacing:.22em;color:rgba(255,244,229,.5);margin-top:10px">MIAMI &middot; FTL &middot; PB</div></div>
+        </div>
+        <div data-reveal style="margin-top:52px;display:grid;gap:28px">
+          <div style="display:grid;grid-template-columns:70px 1fr;gap:26px;align-items:start"><span style="font-family:'Instrument Serif',serif;font-size:24px;color:#D9B382">2012</span><p style="margin:0;font-size:15px;line-height:1.8;color:rgba(255,244,229,.68)">Licensed in Florida, beginning a practice focused on waterfront and new-development inventory.</p></div>
+          <div style="display:grid;grid-template-columns:70px 1fr;gap:26px;align-items:start"><span style="font-family:'Instrument Serif',serif;font-size:24px;color:#D9B382">2018</span><p style="margin:0;font-size:15px;line-height:1.8;color:rgba(255,244,229,.68)">Earned the ABR&reg;, SRS, PSA and SFR&reg; designations; joined Luxe Properties.</p></div>
+          <div style="display:grid;grid-template-columns:70px 1fr;gap:26px;align-items:start"><span style="font-family:'Instrument Serif',serif;font-size:24px;color:#D9B382">Today</span><p style="margin:0;font-size:15px;line-height:1.8;color:rgba(255,244,229,.68)">Advising buyers, sellers, and relocating professionals across Miami, Fort Lauderdale, and Palm Beach.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="market" data-screen-label="Market Intelligence" style="background:#FFF4E5;color:#111111;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:1600px;margin:0 auto">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:end;margin-bottom:60px">
+        <div data-reveal>
+          <div style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#B08C55;margin-bottom:24px">Market Intelligence</div>
+          <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,6.2vw,100px);line-height:.92;margin:0;color:#111111">The Data, Decoded.</h2>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:0;justify-self:end">
+          <sc-for list="{{ markets }}" as="m" hint-placeholder-count="3">
+            <button type="button" onClick="{{ m.select }}" style="background:{{ m.bg }};color:{{ m.fg }};border:1px solid rgba(17,17,17,.16);font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:18px 28px;cursor:pointer;transition:background .4s ease,color .4s ease">{{ m.name }}</button>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;align-items:stretch">
+        <div style="display:grid;gap:14px;align-content:start">
+          <div style="border:1px solid rgba(17,17,17,.14);padding:28px;display:flex;justify-content:space-between;align-items:flex-end;background:#FAF6EC"><div><div style="font-size:10px;letter-spacing:.22em;color:#5A7381;margin-bottom:12px">MEDIAN SALE PRICE</div><div style="font-family:'Instrument Serif',serif;font-size:40px;line-height:1">{{ mPrice }}</div></div><span style="font-size:14px;color:#B08C55">{{ mPriceDelta }}</span></div>
+          <div style="border:1px solid rgba(17,17,17,.14);padding:28px;display:flex;justify-content:space-between;align-items:flex-end;background:#FAF6EC"><div><div style="font-size:10px;letter-spacing:.22em;color:#5A7381;margin-bottom:12px">DAYS ON MARKET</div><div style="font-family:'Instrument Serif',serif;font-size:40px;line-height:1">{{ mDom }}</div></div><span style="font-size:14px;color:#285C70">{{ mDomDelta }}</span></div>
+          <div style="border:1px solid rgba(17,17,17,.14);padding:28px;display:flex;justify-content:space-between;align-items:flex-end;background:#FAF6EC"><div><div style="font-size:10px;letter-spacing:.22em;color:#5A7381;margin-bottom:12px">MONTHS OF INVENTORY</div><div style="font-family:'Instrument Serif',serif;font-size:40px;line-height:1">{{ mInv }}</div></div><span style="font-size:14px;color:#285C70">{{ mInvDelta }}</span></div>
+          <div style="border:1px solid rgba(17,17,17,.14);padding:28px;display:flex;justify-content:space-between;align-items:flex-end;background:#FAF6EC"><div><div style="font-size:10px;letter-spacing:.22em;color:#5A7381;margin-bottom:12px">LUXURY SALES YOY</div><div style="font-family:'Instrument Serif',serif;font-size:40px;line-height:1">{{ mYoY }}</div></div><span style="font-size:14px;color:#B08C55">{{ mYoYDelta }}</span></div>
+        </div>
+        <div data-sfe-chart style="background:#111111;color:#FFF4E5;padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;min-height:420px">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:28px">
+            <div><div style="font-size:10px;letter-spacing:.26em;color:#D9B382;margin-bottom:12px">MEDIAN PRICE TREND</div><div style="font-family:'Instrument Serif',serif;font-size:36px;line-height:1">{{ mName }}</div></div>
+            <a href="#contact" style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#D9B382">Full report &#8599;</a>
+          </div>
+          <svg viewBox="0 0 600 300" preserveAspectRatio="none" style="flex:1;width:100%;min-height:220px">
+            <defs><linearGradient id="sfeFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D9B382" stop-opacity="0.34"></stop><stop offset="100%" stop-color="#D9B382" stop-opacity="0"></stop></linearGradient></defs>
+            <line x1="0" y1="75" x2="600" y2="75" stroke="rgba(255,244,229,.10)" stroke-dasharray="3 6"></line>
+            <line x1="0" y1="150" x2="600" y2="150" stroke="rgba(255,244,229,.10)" stroke-dasharray="3 6"></line>
+            <line x1="0" y1="225" x2="600" y2="225" stroke="rgba(255,244,229,.10)" stroke-dasharray="3 6"></line>
+            <polygon points="{{ chartArea }}" fill="url(#sfeFill)"></polygon>
+            <polyline data-sfe-line points="{{ chartLine }}" fill="none" stroke="#D9B382" stroke-width="2" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:{{ chartOffset }};transition:stroke-dashoffset 1.6s cubic-bezier(.4,0,.2,1)"></polyline>
+          </svg>
+          <div style="display:flex;justify-content:space-between;font-size:12px;color:rgba(255,244,229,.5);margin-top:18px"><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span></div>
+        </div>
+      </div>
+      <p style="margin-top:22px;font-size:12px;color:#5A7381">Illustrative figures for layout purposes — not current market statistics. The panel is built to read from a live market-data feed once connected.</p>
+    </div>
+  </section>
+
+  <section id="valuation" data-screen-label="Home Valuation" style="position:relative;background:#16303D;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:900px;margin:0 auto;text-align:center">
+      <div data-reveal style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#D9B382;margin-bottom:24px">Home Valuation</div>
+      <h2 data-reveal style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(42px,6vw,92px);line-height:.95;margin:0 0 24px;color:#FFF4E5">What's Your Home Worth?</h2>
+      <p data-reveal style="max-width:560px;margin:0 auto 54px;font-size:17px;line-height:1.75;color:rgba(255,244,229,.64)">Receive a considered valuation and a bespoke market analysis of your South Florida property.</p>
+      <div data-reveal style="background:rgba(255,244,229,.06);border:1px solid rgba(255,244,229,.14);padding:clamp(28px,4vw,54px);text-align:left;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:34px">
+        <label style="display:block"><span style="font-size:10px;letter-spacing:.24em;color:rgba(255,244,229,.55)">PROPERTY ADDRESS</span><input placeholder="e.g. 1 Ocean Dr, Miami Beach" style="width:100%;box-sizing:border-box;margin-top:12px;background:transparent;border:none;border-bottom:1px solid rgba(255,244,229,.24);color:#FFF4E5;font-size:17px;padding:12px 0;outline:none"></label>
+        <label style="display:block"><span style="font-size:10px;letter-spacing:.24em;color:rgba(255,244,229,.55)">PROPERTY TYPE</span><input placeholder="Single Family / Condo" style="width:100%;box-sizing:border-box;margin-top:12px;background:transparent;border:none;border-bottom:1px solid rgba(255,244,229,.24);color:#FFF4E5;font-size:17px;padding:12px 0;outline:none"></label>
+        <label style="display:block"><span style="font-size:10px;letter-spacing:.24em;color:rgba(255,244,229,.55)">BEDROOMS</span><input placeholder="4" style="width:100%;box-sizing:border-box;margin-top:12px;background:transparent;border:none;border-bottom:1px solid rgba(255,244,229,.24);color:#FFF4E5;font-size:17px;padding:12px 0;outline:none"></label>
+        <label style="display:block"><span style="font-size:10px;letter-spacing:.24em;color:rgba(255,244,229,.55)">SQUARE FEET</span><input placeholder="3,500" style="width:100%;box-sizing:border-box;margin-top:12px;background:transparent;border:none;border-bottom:1px solid rgba(255,244,229,.24);color:#FFF4E5;font-size:17px;padding:12px 0;outline:none"></label>
+        <button type="button" onClick="{{ onValuation }}" style="grid-column:1/-1;background:#111111;color:#D9B382;border:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:22px;cursor:pointer">{{ valuationLabel }}</button>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Client Stories" style="background:#111111;padding:clamp(90px,12vw,170px) 5%">
+    <div style="max-width:1500px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(40px,5vw,80px);align-items:center">
+      <div style="position:relative;aspect-ratio:1/1;overflow:hidden;background:#16303D">
+        <div style="position:absolute;inset:0;opacity:{{ opS1 }};transition:opacity .9s cubic-bezier(.4,0,.2,1)"><image-slot id="story-1" shape="rect" fit="cover" placeholder="Client story 1"></image-slot></div>
+        <div style="position:absolute;inset:0;opacity:{{ opS2 }};transition:opacity .9s cubic-bezier(.4,0,.2,1)"><image-slot id="story-2" shape="rect" fit="cover" placeholder="Client story 2"></image-slot></div>
+        <div style="position:absolute;inset:0;opacity:{{ opS3 }};transition:opacity .9s cubic-bezier(.4,0,.2,1)"><image-slot id="story-3" shape="rect" fit="cover" placeholder="Client story 3"></image-slot></div>
+      </div>
+      <div>
+        <div style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#D9B382;margin-bottom:24px">Client Stories</div>
+        <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,78px);line-height:.98;margin:0 0 44px;color:#FFF4E5">In Their Words</h2>
+        <blockquote style="margin:0;font-family:'Instrument Serif',serif;font-size:clamp(24px,2.6vw,38px);line-height:1.35;color:#FFF4E5">{{ storyQuote }}</blockquote>
+        <div style="margin-top:34px;font-size:14px;color:rgba(255,244,229,.7)">{{ storyName }}</div>
+        <div style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#D9B382;margin-top:8px">{{ storyDetail }}</div>
+        <div style="display:flex;gap:14px;margin-top:44px">
+          <button type="button" onClick="{{ prevStory }}" style="width:52px;height:52px;background:none;border:1px solid rgba(255,244,229,.26);color:#FFF4E5;cursor:pointer">&#8592;</button>
+          <button type="button" onClick="{{ nextStory }}" style="width:52px;height:52px;background:none;border:1px solid rgba(255,244,229,.26);color:#FFF4E5;cursor:pointer">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" data-screen-label="Final CTA" style="position:relative;overflow:hidden;padding:clamp(100px,14vw,200px) 5%">
+    <div data-sfe-ctabg style="position:absolute;inset:-8%"><image-slot id="cta-bg" shape="rect" fit="cover" placeholder="Drop a closing image — coastline at dusk"></image-slot></div>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.86),rgba(22,48,61,.9));pointer-events:none"></div>
+    <div style="position:relative;max-width:900px;margin:0 auto;text-align:center">
+      <h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,6.6vw,110px);line-height:.94;margin:0 0 28px;color:#FFF4E5">Your Next Chapter<br>Starts Here.</h2>
+      <p style="max-width:560px;margin:0 auto 46px;font-size:17px;line-height:1.75;color:rgba(255,244,229,.72)">Whether you're buying, selling, investing, or relocating, let's make your move strategic.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center">
+        <a href="#collection" style="background:#D9B382;color:#111111;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Explore Properties</a>
+        <a href="mailto:Miguelperez@southfloridaelevated.com" style="border:1px solid rgba(255,244,229,.4);color:#FFF4E5;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Schedule a Private Consultation</a>
+      </div>
+      <div style="margin-top:44px;display:flex;flex-wrap:wrap;gap:26px;justify-content:center;font-size:15px;color:rgba(255,244,229,.72)">
+        <a href="tel:+17864601023" style="color:#FFF4E5">786-460-1023</a>
+        <a href="mailto:Miguelperez@southfloridaelevated.com" style="color:#FFF4E5">Miguelperez@southfloridaelevated.com</a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#0B0B0B;padding:clamp(60px,8vw,110px) 5% 44px">
+    <div style="max-width:1600px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:44px">
+      <div>
+        <div style="font-family:'Instrument Serif',serif;font-size:26px;color:#FFF4E5">South Florida Elevated</div>
+        <div style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#D9B382;margin-top:10px">Miguel Perez</div>
+        <p style="font-size:14px;line-height:1.8;color:rgba(255,244,229,.55);margin:20px 0 0">Powered by Luxe Properties.<br>Miami &middot; Fort Lauderdale &middot; Palm Beach</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <a href="#collection" style="font-size:14px;color:rgba(255,244,229,.7)">Buy</a>
+        <a href="#valuation" style="font-size:14px;color:rgba(255,244,229,.7)">Sell</a>
+        <a href="#map" style="font-size:14px;color:rgba(255,244,229,.7)">Communities</a>
+        <a href="#developments" style="font-size:14px;color:rgba(255,244,229,.7)">New Developments</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <a href="#ai" style="font-size:14px;color:rgba(255,244,229,.7)">AI Experience</a>
+        <a href="#market" style="font-size:14px;color:rgba(255,244,229,.7)">Market Reports</a>
+        <a href="#about" style="font-size:14px;color:rgba(255,244,229,.7)">About</a>
+        <a href="#contact" style="font-size:14px;color:rgba(255,244,229,.7)">Contact</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <a href="#contact" style="font-size:14px;color:rgba(255,244,229,.7)">Instagram</a>
+        <a href="#contact" style="font-size:14px;color:rgba(255,244,229,.7)">YouTube</a>
+        <a href="#contact" style="font-size:14px;color:rgba(255,244,229,.7)">LinkedIn</a>
+      </div>
+    </div>
+    <div style="max-width:1600px;margin:56px auto 0;padding-top:26px;border-top:1px solid rgba(255,244,229,.12);display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;font-size:12px;color:rgba(255,244,229,.42)">
+      <span>&copy; 2026 South Florida Elevated. Miguel Perez, licensed Florida real estate advisor (SL3515849), Luxe Properties. All rights reserved.</span>
+      <span style="display:flex;gap:22px"><a href="#contact" style="color:rgba(255,244,229,.42)">Privacy</a><a href="#contact" style="color:rgba(255,244,229,.42)">Terms</a><span>Equal Housing Opportunity</span></span>
+    </div>
+  </footer>
+
+  <sc-if value="{{ hasOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position:fixed;inset:0;z-index:980;background:rgba(11,11,11,.94);overflow-y:auto;padding:clamp(24px,5vw,70px)">
+      <div style="max-width:1100px;margin:0 auto;background:#111111;border:1px solid rgba(255,244,229,.14)">
+        <div style="position:relative;aspect-ratio:16/9;background:#16303D;overflow:hidden">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.26em;color:rgba(255,244,229,.4)">{{ openTag }}</div>
+        </div>
+        <div style="padding:clamp(28px,4vw,56px)">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start">
+            <div>
+              <div style="font-size:10px;letter-spacing:.26em;color:#D9B382;margin-bottom:14px">{{ openLocation }}</div>
+              <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(32px,4vw,58px);line-height:1;margin:0;color:#FFF4E5">{{ openTitle }}</h3>
+            </div>
+            <button type="button" onClick="{{ closeProperty }}" style="background:none;border:1px solid rgba(255,244,229,.3);color:#FFF4E5;padding:12px 18px;font-size:11px;letter-spacing:.2em;cursor:pointer">CLOSE</button>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:34px;margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,244,229,.14);align-items:baseline">
+            <span style="font-family:'Instrument Serif',serif;font-size:38px;color:#FFF4E5">{{ openPrice }}</span>
+            <span style="font-size:13px;letter-spacing:.16em;color:rgba(255,244,229,.65)">{{ openBeds }} BED &nbsp; {{ openBaths }} BATH &nbsp; {{ openSqft }} SQ FT</span>
+          </div>
+          <p style="font-size:17px;line-height:1.85;color:rgba(255,244,229,.72);margin:30px 0 0;max-width:720px">{{ openDescription }}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:28px">
+            <sc-for list="{{ openTags }}" as="t" hint-placeholder-count="3">
+              <span style="border:1px solid rgba(255,244,229,.2);color:rgba(255,244,229,.7);font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:9px 14px">{{ t.text }}</span>
+            </sc-for>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:44px">
+            <a href="mailto:Miguelperez@southfloridaelevated.com" style="background:#D9B382;color:#111111;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Request a Private Viewing</a>
+            <a href="tel:+17864601023" style="border:1px solid rgba(255,244,229,.4);color:#FFF4E5;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">786-460-1023</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+const GOLD = "#D9B382", IVORY = "#FFF4E5", DIM = "rgba(255,244,229,.55)", INK = "#111111", ASH = "#5A7381";
+
+const LISTINGS = [
+  { id: "lagorce", title: "La Gorce Island Waterfront", location: "Miami Beach, FL", tag: "Waterfront", price: "$18,500,000", num: 18500000, beds: 6, baths: 8, sqft: "12,400", type: "estate",
+    tags: ["Private dock", "Guest house", "Infinity pool", "Gated island"],
+    description: "A contemporary waterfront residence on La Gorce Island with 130 feet of protected dockage, a double-height great room opening to Biscayne Bay, and a resort-scale pool terrace shielded by mature palms." },
+  { id: "palmbeach", title: "Palm Beach Oceanfront Estate", location: "Palm Beach, FL", tag: "Oceanfront", price: "$32,750,000", num: 32750000, beds: 7, baths: 10, sqft: "16,200", type: "estate",
+    tags: ["Direct ocean", "Staff quarters", "Tennis court", "Elevator"],
+    description: "A landmark oceanfront estate on Palm Beach's north end — formal loggias, a 60-foot pool aligned to the Atlantic, and separate staff and guest wings behind a walled motor court." },
+  { id: "brickell", title: "Brickell Skyline Residence", location: "Brickell, Miami, FL", tag: "Condo", price: "$2,350,000", num: 2350000, beds: 3, baths: 3, sqft: "2,180", type: "condo",
+    tags: ["Bay views", "Walk to dining", "Full-service building"],
+    description: "A high-floor corner residence with wraparound glass over Biscayne Bay, a chef's kitchen in European cabinetry, and full building services steps from Brickell's restaurant row." },
+  { id: "lasolas", title: "Las Olas Isles Dockage Home", location: "Fort Lauderdale, FL", tag: "Waterfront", price: "$4,750,000", num: 4750000, beds: 4, baths: 5, sqft: "4,600", type: "house",
+    tags: ["Private dock", "Pool", "No fixed bridges"],
+    description: "A modern Las Olas Isles home with 100 feet of deep-water dockage and no fixed bridges to the Intracoastal — glass walls, a summer kitchen, and a heated saltwater pool." },
+  { id: "sunnyisles", title: "Sunny Isles Oceanfront Condo", location: "Sunny Isles Beach, FL", tag: "Oceanfront", price: "$2,950,000", num: 2950000, beds: 3, baths: 4, sqft: "2,640", type: "condo",
+    tags: ["Direct ocean", "Beach service", "Spa"],
+    description: "Direct oceanfront living with a 40-foot terrace, private elevator entry, and a full amenity deck including beach service, spa, and residents-only dining." },
+  { id: "gables", title: "Coral Gables Village Estate", location: "Coral Gables, FL", tag: "Historic", price: "$6,200,000", num: 6200000, beds: 5, baths: 6, sqft: "6,900", type: "house",
+    tags: ["Historic", "Pool", "Golf nearby", "Guest house"],
+    description: "A restored Mediterranean estate on a canopied Gables street — coral stone detailing, a loggia to a walled garden, and a detached guest house, minutes from Riviera Country Club." },
+  { id: "grove", title: "Coconut Grove Bayfront Villa", location: "Coconut Grove, FL", tag: "Waterfront", price: "$8,900,000", num: 8900000, beds: 5, baths: 6, sqft: "7,300", type: "house",
+    tags: ["Bayfront", "Dock", "Pool", "Gated"],
+    description: "A gated bayfront villa in the Grove with a private dock, mature banyans framing the water, and interiors organized around a shaded central courtyard." },
+  { id: "jupiter", title: "Golf Estate at Old Palm", location: "Palm Beach Gardens, FL", tag: "Golf", price: "$5,400,000", num: 5400000, beds: 5, baths: 6, sqft: "6,100", type: "house",
+    tags: ["Golf community", "Pool", "Club membership"],
+    description: "A fairway estate inside a private golf community — summer kitchen, guest casita, and full club membership with practice facility access." }
+];
+
+const COLLECTIONS = [
+  { name: "Waterfront Living", count: 48, desc: "Deep-water dockage, protected basins, and open bay frontage across Miami-Dade and Broward." },
+  { name: "Luxury Condos", count: 132, desc: "Full-service towers from Brickell to Sunny Isles, with private elevator entries and resort amenities." },
+  { name: "Beachfront Estates", count: 21, desc: "Direct sand residences on the barrier islands, from Golden Beach to Palm Beach's north end." },
+  { name: "Golf Communities", count: 37, desc: "Private club living with fairway frontage in the Gables, Weston, and Palm Beach Gardens." },
+  { name: "Private Islands", count: 6, desc: "Gated island addresses — La Gorce, Star, Hibiscus — with 24-hour patrol and controlled bridges." },
+  { name: "Boating Lifestyle", count: 64, desc: "No-fixed-bridge homes with lifts and dockage sized for sport-fish and motor yachts." }
+];
+
+const DEVELOPMENTS = [
+  { name: "Bentley Residences", location: "Sunny Isles Beach", price: "$4.2M", developer: "Dezer Development" },
+  { name: "St. Regis Residences", location: "Sunny Isles Beach", price: "$5.1M", developer: "Fortune International" },
+  { name: "Villa Miami", location: "Edgewater, Miami", price: "$3.6M", developer: "Terra & One Thousand Museum" },
+  { name: "Ombelle Residences", location: "Fort Lauderdale", price: "$2.9M", developer: "DiFilippo & Related" }
+];
+
+const COMMUNITIES = [
+  { name: "Palm Beach", county: "Palm Beach County", lat: 26.705, lon: -80.037, price: "$4.9M", activity: "Steady", inventory: "5.4 mo", dom: "68 days", profile: "Old-guard oceanfront and lakefront estates, seasonal residency, and the region's tightest luxury supply." },
+  { name: "Fort Lauderdale", county: "Broward County", lat: 26.122, lon: -80.137, price: "$1.35M", activity: "Active", inventory: "3.1 mo", dom: "44 days", profile: "The boating capital — dockage-driven values, a strengthening downtown, and steady relocation demand." },
+  { name: "Las Olas", county: "Broward County", lat: 26.118, lon: -80.121, price: "$2.4M", activity: "Active", inventory: "2.8 mo", dom: "39 days", profile: "Isles homes with deep-water dockage steps from Las Olas Boulevard dining and the beach." },
+  { name: "Victoria Park", county: "Broward County", lat: 26.13, lon: -80.131, price: "$1.1M", activity: "Brisk", inventory: "2.2 mo", dom: "31 days", profile: "Walkable in-town neighborhood of renovated bungalows and new infill, minutes from downtown." },
+  { name: "Tarpon River", county: "Broward County", lat: 26.108, lon: -80.146, price: "$980K", activity: "Brisk", inventory: "2.0 mo", dom: "29 days", profile: "Riverfront pocket with a small-town feel, drawing buyers priced out of Las Olas." },
+  { name: "Aventura", county: "Miami-Dade County", lat: 25.956, lon: -80.139, price: "$820K", activity: "Steady", inventory: "4.6 mo", dom: "58 days", profile: "Country-club condos and marina towers with school-driven family demand." },
+  { name: "Sunny Isles", county: "Miami-Dade County", lat: 25.949, lon: -80.122, price: "$1.9M", activity: "Active", inventory: "6.2 mo", dom: "72 days", profile: "Branded oceanfront towers — the deepest new-development pipeline in the county." },
+  { name: "Miami Beach", county: "Miami-Dade County", lat: 25.79, lon: -80.13, price: "$3.2M", activity: "Active", inventory: "5.0 mo", dom: "62 days", profile: "Island estates and historic districts, from La Gorce to South of Fifth." },
+  { name: "Miami", county: "Miami-Dade County", lat: 25.775, lon: -80.194, price: "$1.42M", activity: "Brisk", inventory: "2.1 mo", dom: "38 days", profile: "The regional core — arts districts, waterfront towers, and the strongest international demand." },
+  { name: "Brickell", county: "Miami-Dade County", lat: 25.759, lon: -80.194, price: "$1.05M", activity: "Brisk", inventory: "2.4 mo", dom: "34 days", profile: "The financial district's vertical neighborhood: full-service towers and a dense dining scene." },
+  { name: "Coconut Grove", county: "Miami-Dade County", lat: 25.727, lon: -80.243, price: "$2.6M", activity: "Steady", inventory: "3.4 mo", dom: "47 days", profile: "Sailing village character, tree canopy, and bayfront villas on Miami's oldest streets." },
+  { name: "Coral Gables", county: "Miami-Dade County", lat: 25.721, lon: -80.268, price: "$2.1M", activity: "Steady", inventory: "3.8 mo", dom: "52 days", profile: "Mediterranean estates, strict architectural review, and golf-club living inside the city." }
+];
+
+const COAST = [[-80.03,26.75],[-80.045,26.55],[-80.06,26.34],[-80.09,26.16],[-80.105,26.02],[-80.115,25.90],[-80.125,25.80],[-80.15,25.74],[-80.19,25.70]];
+
+const MARKETS = [
+  { name: "Miami", price: "$1,420,000", priceDelta: "+12%", dom: "38 days", domDelta: "-4", inv: "2.1 mo", invDelta: "-0.3", yoy: "+12%", yoyDelta: "YoY", series: [0.42,0.46,0.5,0.56,0.66,0.78] },
+  { name: "Fort Lauderdale", price: "$1,090,000", priceDelta: "+8%", dom: "44 days", domDelta: "-2", inv: "3.1 mo", invDelta: "+0.2", yoy: "+8%", yoyDelta: "YoY", series: [0.38,0.4,0.45,0.47,0.55,0.62] },
+  { name: "Palm Beach", price: "$4,900,000", priceDelta: "+15%", dom: "68 days", domDelta: "+6", inv: "5.4 mo", invDelta: "-0.6", yoy: "+15%", yoyDelta: "YoY", series: [0.3,0.36,0.44,0.52,0.6,0.74] }
+];
+
+const STORIES = [
+  { quote: "\u201CMiguel delivered an outcome I didn't think was possible. His command of the South Florida market is simply unmatched.\u201D", name: "Jonathan & Elena R.", detail: "Sold in Coconut Grove" },
+  { quote: "\u201CWe relocated from London with two weeks on the ground. Miguel had the shortlist, the dockage measured, and the offer structured before we landed.\u201D", name: "The Whitfield Family", detail: "Purchased in Las Olas Isles" },
+  { quote: "\u201CHe told us to wait ninety days. That advice was worth seven figures at closing.\u201D", name: "D. Alvarez", detail: "Sold in Sunny Isles Beach" }
+];
+
+const PROMPTS = [
+  "Waterfront condo in Miami under $2.5M with ocean views",
+  "Modern Fort Lauderdale home with a private dock under $5M",
+  "Golf community estate near Palm Beach"
+];
+
+// Scroll-mapping primitives — the useTransform equivalent for this runtime.
+const clamp01 = (v) => v < 0 ? 0 : v > 1 ? 1 : v;
+// Normalise progress across a sub-range of the timeline.
+const seg = (p, a, b) => clamp01((p - a) / (b - a));
+// easeInOutCubic — keeps the push-in feeling like a camera move, not a lerp.
+const ease = (t) => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+// The hero film. Point this at the optimised asset once it exists — everything
+// else is already wired. Empty means the image-slot carries the hero alone.
+// Expected: ~8–12s silent loop, H.264 MP4 (+ WebM), long edge 1920, upright,
+// no recording UI in frame. See assets/README-hero-video.md.
+const HERO_VIDEO_SRC = "assets/hero-south-florida.mp4";
+const HERO_VIDEO_SRC_WEBM = "assets/hero-south-florida.webm";
+
+class Component extends DCLogic {
+  state = {
+    menuOpen: false, collection: 0, dev: 0, market: 0, story: 0, community: 8,
+    query: "", phase: "idle", results: [], summary: "", open: null, chartIn: false, valuationSent: false
+  };
+
+  // ---------------------------------------------------------------------
+  // HERO — scroll-driven cinematic push-in.
+  //
+  // Same interaction model as a Motion useScroll/useTransform hero: progress is
+  // derived from the sticky container's own geometry (equivalent to useScroll
+  // with offset ["start start", "end end"]), then mapped through segment ranges
+  // (the useTransform equivalent) onto transform/opacity only. One shared
+  // passive rAF-throttled listener drives the whole page — no per-element
+  // handlers, no layout-property writes, no React re-render per frame.
+  // ---------------------------------------------------------------------
+  heroRefs() {
+    if (!this._hero) {
+      this._hero = {
+        sec: document.querySelector("[data-sfe-hero]"),
+        media: document.querySelector("[data-sfe-heromedia]"),
+        video: document.querySelector("[data-sfe-herovideo]"),
+        copy: document.querySelector("[data-sfe-herocopy]"),
+        sub: document.querySelector("[data-sfe-herosub]"),
+        scrim: document.querySelector("[data-sfe-heroscrim]"),
+        cue: document.querySelector("[data-sfe-heroindicator]"),
+        next: document.querySelector("[data-sfe-overlap]")
+      };
+    }
+    return this._hero;
+  }
+
+  driveHero(vh) {
+    const h = this.heroRefs();
+    if (!h.sec) return;
+
+    // Reduced motion: settle everything at rest, animate nothing.
+    if (this.reduceMotion) {
+      if (h.media) h.media.style.transform = "scale(1)";
+      if (h.copy) { h.copy.style.transform = "none"; h.copy.style.opacity = "1"; }
+      if (h.sub) h.sub.style.opacity = "1";
+      if (h.cue) h.cue.style.opacity = "1";
+      if (h.next) h.next.style.transform = "none";
+      return;
+    }
+
+    const span = h.sec.offsetHeight - vh;           // sticky travel distance
+    if (span <= 0) return;
+    const p = clamp01(-h.sec.getBoundingClientRect().top / span);
+
+    // Mobile: gentler push-in, less parallax — recomposed, not just scaled down.
+    const sm = this.heroCompact;
+    const zoomA = sm ? 0.03 : 0.05;                 // 0 → 40%
+    const zoomB = sm ? 0.06 : 0.12;                 // 40% → 70%
+    const drift = sm ? 1.4 : 3.2;                   // vertical parallax, %
+
+    // 0–40% ease into 1.05, 40–70% continue to ~1.12, then hold.
+    const scale = 1 + zoomA * ease(seg(p, 0, 0.40)) + (zoomB - zoomA) * ease(seg(p, 0.40, 0.70));
+    const shift = -drift * ease(seg(p, 0.18, 1));
+    h.media.style.transform = "scale(" + scale.toFixed(4) + ") translate3d(0," + shift.toFixed(3) + "%,0)";
+
+    // 70–100%: the hero recedes as the next section climbs over it.
+    const exit = ease(seg(p, 0.70, 1));
+    h.media.style.opacity = (1 - exit * 0.55).toFixed(3);
+
+    // Headline drifts up and scales back — a camera settling, not a slide.
+    const lift = (sm ? 70 : 130) * ease(seg(p, 0.15, 0.85));
+    const shrink = 1 - 0.06 * ease(seg(p, 0.20, 0.80));
+    h.copy.style.transform = "translate3d(0,-" + lift.toFixed(1) + "px,0) scale(" + shrink.toFixed(4) + ")";
+    h.copy.style.opacity = (1 - ease(seg(p, 0.45, 0.78))).toFixed(3);
+
+    // Supporting copy and CTA release earlier, so the headline is alone at the end.
+    if (h.sub) h.sub.style.opacity = (1 - ease(seg(p, 0.12, 0.42))).toFixed(3);
+    if (h.cue) h.cue.style.opacity = (1 - ease(seg(p, 0.02, 0.16))).toFixed(3);
+    if (h.scrim) h.scrim.style.opacity = (0.62 + 0.38 * ease(seg(p, 0.30, 1))).toFixed(3);
+
+    // The handoff: next section rises the last stretch rather than cutting in.
+    if (h.next) {
+      const rise = (1 - ease(seg(p, 0.62, 1))) * (sm ? 6 : 11);
+      h.next.style.transform = "translate3d(0," + rise.toFixed(2) + "vh,0)";
+    }
+  }
+
+  componentDidMount() {
+    this.reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    this.heroCompact = window.matchMedia("(max-width: 860px)").matches;
+
+    // Attach the hero film only when there is one. Left empty, the image-slot
+    // carries the hero on its own and the console stays clean (no 404).
+    this.mountHeroVideo();
+
+    this.onScroll = () => {
+      if (this.ticking) return;
+      this.ticking = true;
+      requestAnimationFrame(() => {
+        this.ticking = false;
+        const y = window.scrollY || 0;
+        const nav = document.querySelector("[data-sfe-nav]");
+        if (nav) {
+          const on = y > 60;
+          nav.style.background = on ? "rgba(17,17,17,.86)" : "transparent";
+          nav.style.backdropFilter = on ? "blur(18px)" : "blur(0px)";
+          nav.style.borderBottomColor = on ? "rgba(255,244,229,.14)" : "rgba(255,244,229,0)";
+          nav.style.padding = on ? "14px 5%" : "22px 5%";
+        }
+        const vh = window.innerHeight || 1;
+        this.driveHero(vh);
+        const ctabg = document.querySelector("[data-sfe-ctabg]");
+        if (ctabg) {
+          const r = ctabg.getBoundingClientRect();
+          if (r.top < vh && r.bottom > 0) ctabg.style.transform = "translateY(" + ((r.top - vh / 2) * -0.05) + "px)";
+        }
+        const portrait = document.querySelector("[data-sfe-portrait]");
+        if (portrait) {
+          const r = portrait.getBoundingClientRect();
+          if (r.top < vh && r.bottom > 0) portrait.style.transform = "translateY(" + ((r.top - vh / 2) * -0.04) + "px)";
+        }
+      });
+    };
+    window.addEventListener("scroll", this.onScroll, { passive: true });
+    this.onScroll();
+
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.style.opacity = "1";
+        e.target.style.transform = "none";
+        if (e.target.hasAttribute("data-sfe-chart")) this.setState({ chartIn: true });
+        this.io.unobserve(e.target);
+      });
+    }, { threshold: 0.18 });
+    this.observe();
+
+    const fine = window.matchMedia("(pointer:fine)").matches;
+    if (fine) {
+      this.cursor = document.querySelector("[data-sfe-cursor]");
+      this.onMove = (ev) => {
+        if (!this.cursor) return;
+        this.cursor.style.opacity = "1";
+        this.cursor.style.left = ev.clientX + "px";
+        this.cursor.style.top = ev.clientY + "px";
+        const t = ev.target.closest ? ev.target.closest("[data-cursor],a,button") : null;
+        const label = t && t.getAttribute ? t.getAttribute("data-cursor") : null;
+        if (label) { this.cursor.style.width = "62px"; this.cursor.style.height = "62px"; this.cursor.textContent = label; this.cursor.style.background = "rgba(217,179,130,.92)"; }
+        else if (t) { this.cursor.style.width = "26px"; this.cursor.style.height = "26px"; this.cursor.textContent = ""; this.cursor.style.background = "rgba(217,179,130,.55)"; }
+        else { this.cursor.style.width = "8px"; this.cursor.style.height = "8px"; this.cursor.textContent = ""; this.cursor.style.background = GOLD; }
+      };
+      window.addEventListener("mousemove", this.onMove, { passive: true });
+    }
+
+    const wide = () => {
+      const w = window.innerWidth;
+      const links = document.querySelector("[data-sfe-navlinks]");
+      const burger = document.querySelector("[data-sfe-burger]");
+      const cta = document.querySelector("[data-sfe-cta]");
+      if (links) links.style.display = w >= 1180 ? "flex" : "none";
+      if (burger) burger.style.display = w >= 1180 ? "none" : "block";
+      if (cta) cta.style.display = w >= 900 ? "inline-block" : "none";
+      // Hero recomposes at the breakpoint rather than merely scaling down.
+      this.heroCompact = w <= 860;
+      this.driveHero(window.innerHeight || 1);
+    };
+    this.onResize = wide; window.addEventListener("resize", wide); wide();
+  }
+
+  // Reveal the film only once it can actually play, so a missing or slow asset
+  // never leaves a black hole where the hero should be.
+  mountHeroVideo() {
+    if (!HERO_VIDEO_SRC) return;                 // no asset yet — image-slot carries it
+    const v = this.heroRefs().video;
+    if (!v) return;
+    if (this.reduceMotion) return;               // reduced motion keeps the still
+
+    if (HERO_VIDEO_SRC_WEBM) {
+      const webm = document.createElement("source");
+      webm.type = "video/webm"; webm.src = HERO_VIDEO_SRC_WEBM; v.appendChild(webm);
+    }
+    const mp4 = document.createElement("source");
+    mp4.type = "video/mp4"; mp4.src = HERO_VIDEO_SRC; v.appendChild(mp4);
+
+    v.addEventListener("canplay", () => { v.style.opacity = "1"; }, { once: true });
+    v.addEventListener("error", () => { v.style.opacity = "0"; }, { once: true });
+    v.load();
+    const go = v.play();
+    if (go && go.catch) go.catch(() => {});      // autoplay refusal is not fatal
+  }
+
+  componentDidUpdate() { this.observe(); }
+
+  componentWillUnmount() {
+    window.removeEventListener("scroll", this.onScroll);
+    window.removeEventListener("resize", this.onResize);
+    if (this.onMove) window.removeEventListener("mousemove", this.onMove);
+    if (this.io) this.io.disconnect();
+  }
+
+  observe() {
+    if (!this.io) return;
+    document.querySelectorAll("[data-reveal],[data-sfe-chart]").forEach((el) => {
+      if (el.dataset.sfeSeen) return;
+      el.dataset.sfeSeen = "1";
+      if (el.hasAttribute("data-reveal")) {
+        el.style.opacity = "0";
+        el.style.transform = "translateY(28px)";
+        el.style.transition = "opacity .9s cubic-bezier(.4,0,.2,1), transform .9s cubic-bezier(.4,0,.2,1)";
+      }
+      this.io.observe(el);
+    });
+  }
+
+  async runSearch() {
+    const q = (this.state.query || "").trim();
+    if (!q) return;
+    this.setState({ phase: "analyzing", results: [], summary: "" });
+    setTimeout(() => { if (this.state.phase === "analyzing") this.setState({ phase: "matching" }); }, 900);
+    let ids = null, summary = "";
+    try {
+      const brief = LISTINGS.map((l) => ({ id: l.id, title: l.title, location: l.location, tag: l.tag, price: l.price, beds: l.beds, baths: l.baths, sqft: l.sqft, type: l.type, features: l.tags }));
+      const text = await window.claude.complete({
+        system: "You match luxury South Florida property inventory to a buyer's plain-language request. Reply with JSON only: {\"ids\":[listing ids best first, max 3],\"summary\":\"one or two sentences, confident and editorial, describing what you matched and why\"}. Never invent listings outside the provided inventory.",
+        messages: [{ role: "user", content: "Inventory:\n" + JSON.stringify(brief) + "\n\nBuyer request: " + q }]
+      });
+      const m = String(text).match(/\{[\s\S]*\}/);
+      if (m) { const parsed = JSON.parse(m[0]); ids = parsed.ids; summary = parsed.summary || ""; }
+    } catch (e) { ids = null; }
+    if (!Array.isArray(ids) || !ids.length) {
+      const words = q.toLowerCase();
+      const scored = LISTINGS.map((l) => {
+        let s = 0;
+        [l.location, l.tag, l.type].concat(l.tags).forEach((t) => { if (words.includes(String(t).toLowerCase().split(",")[0].toLowerCase())) s += 2; });
+        const cap = words.match(/\$?\s?(\d+(?:\.\d+)?)\s?(m|million)/);
+        if (cap && l.num <= parseFloat(cap[1]) * 1000000) s += 3;
+        return { l: l, s: s };
+      }).sort((a, b) => b.s - a.s);
+      ids = scored.slice(0, 3).map((x) => x.l.id);
+      summary = summary || "Three residences from the current sample inventory that align with your brief.";
+    }
+    const results = ids.map((id) => LISTINGS.find((l) => l.id === id)).filter(Boolean).slice(0, 3);
+    this.setState({ phase: "results", results: results, summary: summary });
+  }
+
+  renderVals() {
+    const s = this.state;
+    const col = COLLECTIONS[s.collection], dev = DEVELOPMENTS[s.dev], mk = MARKETS[s.market], st = STORIES[s.story], cm = COMMUNITIES[s.community];
+    const op = (i, n) => (s[n] === i ? "1" : "0");
+    const proj = (lon, lat) => [((lon + 80.30) / 0.29) * 100, ((26.80 - lat) / 1.18) * 100];
+
+    const series = mk.series;
+    const pts = series.map((v, i) => [(i / (series.length - 1)) * 600, 300 - v * 260]);
+    const line = pts.map((p) => p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" ");
+    const area = "0,300 " + line + " 600,300";
+    const open = s.open ? LISTINGS.find((l) => l.id === s.open) : null;
+
+    const vals = {
+      menuOpen: s.menuOpen,
+      toggleMenu: () => this.setState({ menuOpen: !s.menuOpen }),
+      overlapPlaces: [
+        { n: "01", name: "Miami" },
+        { n: "02", name: "Sunny Isles" },
+        { n: "03", name: "Brickell" },
+        { n: "04", name: "Fort Lauderdale" }
+      ],
+
+      query: s.query,
+      onQuery: (e) => this.setState({ query: e.target.value }),
+      onSearch: () => this.runSearch(),
+      prompts: PROMPTS.map((t) => ({ text: t, use: () => this.setState({ query: t }, () => this.runSearch()) })),
+      isWorking: s.phase === "analyzing" || s.phase === "matching",
+      statusText: s.phase === "analyzing" ? "Analyzing your request" : "Matching South Florida properties",
+      hasResults: s.phase === "results" && s.results.length > 0,
+      aiSummary: s.summary,
+      results: s.results.map((r) => ({ ...r, open: () => this.setState({ open: r.id }) })),
+
+      openLaGorce: () => this.setState({ open: "lagorce" }),
+      openPalmBeach: () => this.setState({ open: "palmbeach" }),
+      hasOpen: !!open,
+      closeProperty: () => this.setState({ open: null }),
+      openTitle: open ? open.title : "",
+      openLocation: open ? open.location.toUpperCase() : "",
+      openTag: open ? open.tag.toUpperCase() + " — PHOTOGRAPHY TO COME" : "",
+      openPrice: open ? open.price : "",
+      openBeds: open ? open.beds : "",
+      openBaths: open ? open.baths : "",
+      openSqft: open ? open.sqft : "",
+      openDescription: open ? open.description : "",
+      openTags: open ? open.tags.map((t) => ({ text: t })) : [],
+
+      collections: COLLECTIONS.map((c, i) => ({
+        name: c.name, index: String(i + 1).padStart(2, "0"),
+        color: i === s.collection ? GOLD : IVORY, num: i === s.collection ? GOLD : DIM,
+        select: () => this.setState({ collection: i })
+      })),
+      collectionName: col.name, collectionCount: col.count, collectionDesc: col.desc,
+      opC1: op(0, "collection"), opC2: op(1, "collection"), opC3: op(2, "collection"),
+      opC4: op(3, "collection"), opC5: op(4, "collection"), opC6: op(5, "collection"),
+
+      developments: DEVELOPMENTS.map((d, i) => ({
+        name: d.name, location: d.location, price: d.price,
+        color: i === s.dev ? "#285C70" : INK, arrow: i === s.dev ? GOLD : "rgba(17,17,17,.25)",
+        select: () => this.setState({ dev: i })
+      })),
+      devName: dev.name, devLocation: dev.location.toUpperCase(), devPrice: dev.price, devDeveloper: dev.developer,
+      opD1: op(0, "dev"), opD2: op(1, "dev"), opD3: op(2, "dev"), opD4: op(3, "dev"),
+
+      communities: COMMUNITIES.map((c, i) => {
+        const xy = proj(c.lon, c.lat);
+        const on = i === s.community;
+        return {
+          name: c.name, x: xy[0].toFixed(1), y: xy[1].toFixed(1),
+          dot: on ? "13px" : "9px", fill: on ? GOLD : "rgba(217,179,130,.18)",
+          glow: on ? "0 0 22px rgba(217,179,130,.55)" : "0 0 12px rgba(40,92,112,.5)",
+          label: on ? GOLD : "rgba(255,244,229,.42)",
+          select: () => this.setState({ community: i })
+        };
+      }),
+      coastline: COAST.map((c) => { const xy = proj(c[0], c[1]); return xy[0].toFixed(1) + "," + xy[1].toFixed(1); }).join(" "),
+      areaName: cm.name, areaCounty: cm.county, areaProfile: cm.profile,
+      areaPrice: cm.price, areaActivity: cm.activity, areaInventory: cm.inventory, areaDom: cm.dom,
+
+      markets: MARKETS.map((m, i) => ({
+        name: m.name, bg: i === s.market ? INK : "transparent", fg: i === s.market ? IVORY : ASH,
+        select: () => this.setState({ market: i, chartIn: false }, () => requestAnimationFrame(() => this.setState({ chartIn: true })))
+      })),
+      mName: mk.name, mPrice: mk.price, mPriceDelta: mk.priceDelta, mDom: mk.dom, mDomDelta: mk.domDelta,
+      mInv: mk.inv, mInvDelta: mk.invDelta, mYoY: mk.yoy, mYoYDelta: mk.yoyDelta,
+      chartLine: line, chartArea: area, chartOffset: s.chartIn ? "0" : "1",
+
+      storyQuote: st.quote, storyName: st.name, storyDetail: st.detail,
+      opS1: op(0, "story"), opS2: op(1, "story"), opS3: op(2, "story"),
+      prevStory: () => this.setState({ story: (s.story + STORIES.length - 1) % STORIES.length }),
+      nextStory: () => this.setState({ story: (s.story + 1) % STORIES.length }),
+
+      valuationLabel: s.valuationSent ? "Request received — Miguel will be in touch" : "Get my home value \u2192",
+      onValuation: () => this.setState({ valuationSent: true })
+    };
+    return vals;
+  }
+}
+
+</script>
+</body>
+</html>
