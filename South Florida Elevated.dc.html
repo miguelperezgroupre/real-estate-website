@@ -71,25 +71,56 @@
     </div>
   </sc-if>
 
-  <section id="top" data-screen-label="Hero" style="position:relative;height:220vh">
-    <div style="position:sticky;top:0;height:100vh;overflow:hidden">
-      <div data-sfe-heroimg style="position:absolute;inset:-6%;transform:scale(1);will-change:transform">
-        <image-slot id="hero-bg" shape="rect" fit="cover" placeholder="Drop the hero image — Miami skyline / Biscayne Bay at sunset"></image-slot>
+  <section id="top" data-sfe-hero data-screen-label="Hero" style="position:relative;height:240vh">
+    <div style="position:sticky;top:0;height:100vh;overflow:hidden;z-index:1">
+
+      <!-- MEDIA LAYER — image-slot is the poster/fallback and stays editor-fillable.
+           The video sits above it and only reveals itself once it can actually play,
+           so the hero is complete with or without the film. -->
+      <div data-sfe-heromedia style="position:absolute;inset:-8%;transform:scale(1);will-change:transform;backface-visibility:hidden">
+        <image-slot id="hero-bg" shape="rect" fit="cover" placeholder="Drop the hero still — Miami skyline / Biscayne Bay at sunset (also the video poster)"></image-slot>
+        <video data-sfe-herovideo muted loop playsinline autoplay preload="metadata" aria-hidden="true"
+               style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:0;transition:opacity 1.1s ease;pointer-events:none"></video>
       </div>
-      <div data-sfe-heroscrim style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg, rgba(17,17,17,.72) 0%, rgba(22,48,61,.30) 42%, rgba(17,17,17,.82) 100%)"></div>
-      <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 80% at 50% 40%, rgba(0,0,0,0) 40%, rgba(0,0,0,.55) 100%)"></div>
-      <div data-sfe-herocopy style="position:absolute;left:5%;right:5%;bottom:16vh;pointer-events:none">
-        <div style="font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:#D9B382;margin-bottom:26px">South Florida Elevated</div>
-        <h1 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(52px,8.4vw,148px);line-height:.9;letter-spacing:-.03em;color:#FFF4E5;margin:0 0 30px;text-wrap:balance">Extraordinary Homes.<br><em style="font-style:italic">Exceptional Results.</em></h1>
-        <p style="max-width:520px;font-size:18px;line-height:1.7;color:rgba(255,244,229,.78);margin:0 0 40px">Where market expertise meets elevated representation across Miami, Fort Lauderdale, and Palm Beach.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:16px;pointer-events:auto">
-          <a href="#collection" data-cursor="VIEW" style="display:inline-flex;align-items:center;gap:14px;background:#D9B382;color:#111111;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Explore Properties <span>&#8594;</span></a>
-          <a href="#contact" style="display:inline-flex;align-items:center;gap:14px;border:1px solid rgba(255,244,229,.4);color:#FFF4E5;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Schedule Consultation</a>
+
+      <!-- Atmospheric depth. Deep-onyx top/bottom for type legibility, a whisper of
+           Florida teal at the waterline. Deliberately light so the sunset stays itself. -->
+      <div data-sfe-heroscrim style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg, rgba(17,17,17,.72) 0%, rgba(22,48,61,.26) 44%, rgba(17,17,17,.84) 100%)"></div>
+      <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 80% at 50% 42%, rgba(0,0,0,0) 42%, rgba(0,0,0,.55) 100%)"></div>
+
+      <div data-sfe-herocopy style="position:absolute;left:5%;right:5%;bottom:16vh;pointer-events:none;transform-origin:0% 100%;will-change:transform,opacity">
+        <div data-sfe-heroeyebrow style="font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:#D9B382;margin-bottom:26px">Miguel Perez</div>
+        <h1 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(52px,9vw,158px);line-height:.88;letter-spacing:-.03em;color:#FFF4E5;margin:0 0 30px;text-wrap:balance">South Florida<br><em style="font-style:italic">Elevated</em></h1>
+        <div data-sfe-herosub>
+          <div style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,244,229,.72);margin-bottom:34px">Miami &middot; Sunny Isles &middot; Fort Lauderdale</div>
+          <div style="display:flex;flex-wrap:wrap;gap:16px;pointer-events:auto">
+            <a href="#collection" data-cursor="VIEW" style="display:inline-flex;align-items:center;gap:14px;background:#D9B382;color:#111111;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Explore South Florida <span>&#8594;</span></a>
+            <a href="#contact" style="display:inline-flex;align-items:center;gap:14px;border:1px solid rgba(255,244,229,.4);color:#FFF4E5;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:20px 34px">Schedule Consultation</a>
+          </div>
         </div>
       </div>
-      <div style="position:absolute;left:50%;bottom:34px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;pointer-events:none">
+
+      <div data-sfe-heroindicator style="position:absolute;left:50%;bottom:34px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;pointer-events:none;will-change:opacity">
         <span style="font-size:10px;letter-spacing:.34em;color:rgba(255,244,229,.5)">SCROLL</span>
         <span style="width:1px;height:54px;background:linear-gradient(180deg,#D9B382,rgba(217,179,130,0))"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL HANDOFF — rises over the hero rather than butting against it.
+       Negative margin puts it inside the hero's final scroll phase; z-index lifts
+       it above the sticky viewport so the hero is covered, not cut. -->
+  <section data-sfe-overlap data-screen-label="South Florida" style="position:relative;z-index:2;margin-top:-50vh;background:#111111;padding:clamp(96px,13vw,190px) 5% clamp(80px,10vw,140px);border-radius:28px 28px 0 0;box-shadow:0 -60px 120px rgba(17,17,17,.92);will-change:transform">
+    <div style="max-width:1180px;margin:0 auto">
+      <div data-reveal style="font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#D9B382;margin-bottom:30px">South Florida</div>
+      <h2 data-reveal style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(38px,5.6vw,92px);line-height:1.04;letter-spacing:-.02em;margin:0 0 clamp(56px,7vw,96px);color:#FFF4E5;max-width:20ch;text-wrap:balance">A different perspective on where you <em style="font-style:italic">live</em>, invest, and move.</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:rgba(255,244,229,.14);border-top:1px solid rgba(255,244,229,.14);border-bottom:1px solid rgba(255,244,229,.14)">
+        <sc-for list="{{ overlapPlaces }}" as="pl" hint-placeholder-count="4">
+          <a href="#map" data-reveal data-cursor="VIEW" style="background:#111111;display:block;padding:clamp(30px,3.4vw,46px) 4px;color:inherit">
+            <div style="font-size:10px;letter-spacing:.26em;color:rgba(255,244,229,.42);margin-bottom:14px">{{ pl.n }}</div>
+            <div style="font-family:'Instrument Serif',serif;font-size:clamp(24px,2.5vw,34px);line-height:1.1;color:#FFF4E5">{{ pl.name }}</div>
+          </a>
+        </sc-for>
       </div>
     </div>
   </section>
@@ -555,13 +586,111 @@ const PROMPTS = [
   "Golf community estate near Palm Beach"
 ];
 
+// Scroll-mapping primitives — the useTransform equivalent for this runtime.
+const clamp01 = (v) => v < 0 ? 0 : v > 1 ? 1 : v;
+// Normalise progress across a sub-range of the timeline.
+const seg = (p, a, b) => clamp01((p - a) / (b - a));
+// easeInOutCubic — keeps the push-in feeling like a camera move, not a lerp.
+const ease = (t) => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+// The hero film. Point this at the optimised asset once it exists — everything
+// else is already wired. Empty means the image-slot carries the hero alone.
+// Expected: ~8–12s silent loop, H.264 MP4 (+ WebM), long edge 1920, upright,
+// no recording UI in frame. See assets/README-hero-video.md.
+const HERO_VIDEO_SRC = "";
+const HERO_VIDEO_SRC_WEBM = "";
+
 class Component extends DCLogic {
   state = {
     menuOpen: false, collection: 0, dev: 0, market: 0, story: 0, community: 8,
     query: "", phase: "idle", results: [], summary: "", open: null, chartIn: false, valuationSent: false
   };
 
+  // ---------------------------------------------------------------------
+  // HERO — scroll-driven cinematic push-in.
+  //
+  // Same interaction model as a Motion useScroll/useTransform hero: progress is
+  // derived from the sticky container's own geometry (equivalent to useScroll
+  // with offset ["start start", "end end"]), then mapped through segment ranges
+  // (the useTransform equivalent) onto transform/opacity only. One shared
+  // passive rAF-throttled listener drives the whole page — no per-element
+  // handlers, no layout-property writes, no React re-render per frame.
+  // ---------------------------------------------------------------------
+  heroRefs() {
+    if (!this._hero) {
+      this._hero = {
+        sec: document.querySelector("[data-sfe-hero]"),
+        media: document.querySelector("[data-sfe-heromedia]"),
+        video: document.querySelector("[data-sfe-herovideo]"),
+        copy: document.querySelector("[data-sfe-herocopy]"),
+        sub: document.querySelector("[data-sfe-herosub]"),
+        scrim: document.querySelector("[data-sfe-heroscrim]"),
+        cue: document.querySelector("[data-sfe-heroindicator]"),
+        next: document.querySelector("[data-sfe-overlap]")
+      };
+    }
+    return this._hero;
+  }
+
+  driveHero(vh) {
+    const h = this.heroRefs();
+    if (!h.sec) return;
+
+    // Reduced motion: settle everything at rest, animate nothing.
+    if (this.reduceMotion) {
+      if (h.media) h.media.style.transform = "scale(1)";
+      if (h.copy) { h.copy.style.transform = "none"; h.copy.style.opacity = "1"; }
+      if (h.sub) h.sub.style.opacity = "1";
+      if (h.cue) h.cue.style.opacity = "1";
+      if (h.next) h.next.style.transform = "none";
+      return;
+    }
+
+    const span = h.sec.offsetHeight - vh;           // sticky travel distance
+    if (span <= 0) return;
+    const p = clamp01(-h.sec.getBoundingClientRect().top / span);
+
+    // Mobile: gentler push-in, less parallax — recomposed, not just scaled down.
+    const sm = this.heroCompact;
+    const zoomA = sm ? 0.03 : 0.05;                 // 0 → 40%
+    const zoomB = sm ? 0.06 : 0.12;                 // 40% → 70%
+    const drift = sm ? 1.4 : 3.2;                   // vertical parallax, %
+
+    // 0–40% ease into 1.05, 40–70% continue to ~1.12, then hold.
+    const scale = 1 + zoomA * ease(seg(p, 0, 0.40)) + (zoomB - zoomA) * ease(seg(p, 0.40, 0.70));
+    const shift = -drift * ease(seg(p, 0.18, 1));
+    h.media.style.transform = "scale(" + scale.toFixed(4) + ") translate3d(0," + shift.toFixed(3) + "%,0)";
+
+    // 70–100%: the hero recedes as the next section climbs over it.
+    const exit = ease(seg(p, 0.70, 1));
+    h.media.style.opacity = (1 - exit * 0.55).toFixed(3);
+
+    // Headline drifts up and scales back — a camera settling, not a slide.
+    const lift = (sm ? 70 : 130) * ease(seg(p, 0.15, 0.85));
+    const shrink = 1 - 0.06 * ease(seg(p, 0.20, 0.80));
+    h.copy.style.transform = "translate3d(0,-" + lift.toFixed(1) + "px,0) scale(" + shrink.toFixed(4) + ")";
+    h.copy.style.opacity = (1 - ease(seg(p, 0.45, 0.78))).toFixed(3);
+
+    // Supporting copy and CTA release earlier, so the headline is alone at the end.
+    if (h.sub) h.sub.style.opacity = (1 - ease(seg(p, 0.12, 0.42))).toFixed(3);
+    if (h.cue) h.cue.style.opacity = (1 - ease(seg(p, 0.02, 0.16))).toFixed(3);
+    if (h.scrim) h.scrim.style.opacity = (0.62 + 0.38 * ease(seg(p, 0.30, 1))).toFixed(3);
+
+    // The handoff: next section rises the last stretch rather than cutting in.
+    if (h.next) {
+      const rise = (1 - ease(seg(p, 0.62, 1))) * (sm ? 6 : 11);
+      h.next.style.transform = "translate3d(0," + rise.toFixed(2) + "vh,0)";
+    }
+  }
+
   componentDidMount() {
+    this.reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    this.heroCompact = window.matchMedia("(max-width: 860px)").matches;
+
+    // Attach the hero film only when there is one. Left empty, the image-slot
+    // carries the hero on its own and the console stays clean (no 404).
+    this.mountHeroVideo();
+
     this.onScroll = () => {
       if (this.ticking) return;
       this.ticking = true;
@@ -576,14 +705,8 @@ class Component extends DCLogic {
           nav.style.borderBottomColor = on ? "rgba(255,244,229,.14)" : "rgba(255,244,229,0)";
           nav.style.padding = on ? "14px 5%" : "22px 5%";
         }
-        const hero = document.querySelector("[data-sfe-heroimg]");
-        const copy = document.querySelector("[data-sfe-herocopy]");
-        const scrim = document.querySelector("[data-sfe-heroscrim]");
         const vh = window.innerHeight || 1;
-        const p = Math.max(0, Math.min(1, y / (vh * 1.2)));
-        if (hero) hero.style.transform = "scale(" + (1 + p * 0.18) + ") translateY(" + (-p * 3) + "%)";
-        if (copy) { copy.style.transform = "translateY(" + (-p * 120) + "px)"; copy.style.opacity = String(Math.max(0, 1 - p * 1.45)); }
-        if (scrim) scrim.style.opacity = String(0.6 + p * 0.4);
+        this.driveHero(vh);
         const ctabg = document.querySelector("[data-sfe-ctabg]");
         if (ctabg) {
           const r = ctabg.getBoundingClientRect();
@@ -635,8 +758,33 @@ class Component extends DCLogic {
       if (links) links.style.display = w >= 1180 ? "flex" : "none";
       if (burger) burger.style.display = w >= 1180 ? "none" : "block";
       if (cta) cta.style.display = w >= 900 ? "inline-block" : "none";
+      // Hero recomposes at the breakpoint rather than merely scaling down.
+      this.heroCompact = w <= 860;
+      this.driveHero(window.innerHeight || 1);
     };
     this.onResize = wide; window.addEventListener("resize", wide); wide();
+  }
+
+  // Reveal the film only once it can actually play, so a missing or slow asset
+  // never leaves a black hole where the hero should be.
+  mountHeroVideo() {
+    if (!HERO_VIDEO_SRC) return;                 // no asset yet — image-slot carries it
+    const v = this.heroRefs().video;
+    if (!v) return;
+    if (this.reduceMotion) return;               // reduced motion keeps the still
+
+    if (HERO_VIDEO_SRC_WEBM) {
+      const webm = document.createElement("source");
+      webm.type = "video/webm"; webm.src = HERO_VIDEO_SRC_WEBM; v.appendChild(webm);
+    }
+    const mp4 = document.createElement("source");
+    mp4.type = "video/mp4"; mp4.src = HERO_VIDEO_SRC; v.appendChild(mp4);
+
+    v.addEventListener("canplay", () => { v.style.opacity = "1"; }, { once: true });
+    v.addEventListener("error", () => { v.style.opacity = "0"; }, { once: true });
+    v.load();
+    const go = v.play();
+    if (go && go.catch) go.catch(() => {});      // autoplay refusal is not fatal
   }
 
   componentDidUpdate() { this.observe(); }
@@ -708,6 +856,12 @@ class Component extends DCLogic {
     const vals = {
       menuOpen: s.menuOpen,
       toggleMenu: () => this.setState({ menuOpen: !s.menuOpen }),
+      overlapPlaces: [
+        { n: "01", name: "Miami" },
+        { n: "02", name: "Sunny Isles" },
+        { n: "03", name: "Brickell" },
+        { n: "04", name: "Fort Lauderdale" }
+      ],
 
       query: s.query,
       onQuery: (e) => this.setState({ query: e.target.value }),
